@@ -1,0 +1,10 @@
+{
+  "label": "दीपावली",
+  "collapsible": true,
+  "collapsed": true,
+  "className": "red",
+  "link": {
+    "type": "generated-index",
+    "title": "दीपावली"
+  }
+}
