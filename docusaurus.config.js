@@ -67,16 +67,59 @@ const config = {
               return 0;
             }
 
+            function groupTithiCategories(items, suffix, label, additionalLabels = []) {
+              const matchingItems = items.filter(
+                (item) =>
+                  item.type === 'category' &&
+                  (item.label.trim().endsWith(suffix) || additionalLabels.includes(item.label.trim())),
+              );
+              if (matchingItems.length < 2) {
+                return items;
+              }
+
+              const matchingSet = new Set(matchingItems);
+              const groupedItem = {
+                type: 'category',
+                label,
+                collapsible: true,
+                collapsed: true,
+                className: 'red',
+                link: {type: 'generated-index', title: label},
+                items: matchingItems.flatMap((item) => item.items),
+              };
+              let inserted = false;
+
+              return items.reduce((result, item) => {
+                if (!matchingSet.has(item)) {
+                  result.push(item);
+                } else if (!inserted) {
+                  result.push(groupedItem);
+                  inserted = true;
+                }
+                return result;
+              }, []);
+            }
+
             // Helper to recursively map categories and append counts
             function processItems(items) {
               return items.map((item) => {
                 if (item.type === 'category') {
                   const count = countDocs(item);
                   const originalLabel = item.label;
+                  let childItems = item.items;
+                  if (originalLabel === 'शास्त्रार्थ') {
+                    childItems = groupTithiCategories(
+                      childItems,
+                      'एकादशी',
+                      'एकादशी व्रते व संबंधित उत्सव',
+                      ['विष्णुपरिवर्तनोत्सव'],
+                    );
+                    childItems = groupTithiCategories(childItems, 'चतुर्थी', 'चतुर्थी व्रते');
+                  }
                   const updatedItem = {
                     ...item,
                     label: `${originalLabel} (${toDevanagari(count)})`,
-                    items: processItems(item.items),
+                    items: processItems(childItems),
                   };
                   // Keep the original slug based on original label to prevent broken links
                   if (item.link && item.link.type === 'generated-index') {
