@@ -1,0 +1,10 @@
+{
+  "label": "बुद्धजयंती",
+  "collapsible": true,
+  "collapsed": true,
+  "className": "red",
+  "link": {
+    "type": "generated-index",
+    "title": "बुद्धजयंती"
+  }
+}
