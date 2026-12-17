@@ -4,6 +4,59 @@
   gap: 8px;
 }
 
+.readingProgress {
+  position: sticky;
+  top: var(--ifm-navbar-height, 60px);
+  z-index: 20;
+  padding: 8px 12px;
+  margin-bottom: 12px;
+  background: #FFFDF8;
+  border: 1px solid #ECE4D8;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+}
+
+[data-theme='dark'] .readingProgress {
+  background: #241f1b;
+  border-color: #3d342d;
+}
+
+.readingProgressText {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #5A5A5A;
+}
+
+[data-theme='dark'] .readingProgressText {
+  color: #ccc;
+}
+
+.readingProgressBg {
+  height: 6px;
+  overflow: hidden;
+  background: #f0e0d2;
+  border-radius: 99px;
+}
+
+[data-theme='dark'] .readingProgressBg {
+  background: #333;
+}
+
+.readingProgressFill {
+  height: 100%;
+  background: #E67E22;
+  border-radius: 99px;
+  transition: width 0.15s ease-out;
+}
+
+[data-theme='dark'] .readingProgressFill {
+  background: #ffa726;
+}
+
 .iconBtn {
   width: 38px;
   height: 38px;

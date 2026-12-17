@@ -49,6 +49,7 @@ export default function DocItemLayoutWrapper(props) {
   const [savedScrollY, setSavedScrollY] = useState(0);
   const [dailyPathList, setDailyPathList] = useState([]);
   const [fontSize, setFontSize] = useState('medium');
+  const [readingProgress, setReadingProgress] = useState(0);
 
   // Font size selector states
   const fontSizes = ['small', 'medium', 'large', 'xlarge'];
@@ -245,6 +246,40 @@ export default function DocItemLayoutWrapper(props) {
     return () => window.removeEventListener('scroll', handleScroll);
   }, [location.pathname]);
 
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+
+    const updateProgress = () => {
+      const article = document.querySelector('article');
+      if (!article) return;
+
+      const articleTop = article.getBoundingClientRect().top + window.scrollY;
+      const scrollableHeight = article.offsetHeight - window.innerHeight;
+      const progress = scrollableHeight <= 0
+        ? 100
+        : Math.min(100, Math.max(0, ((window.scrollY - articleTop) / scrollableHeight) * 100));
+      setReadingProgress(Math.floor(progress));
+    };
+
+    let frameId;
+    const handleScroll = () => {
+      if (frameId) return;
+      frameId = window.requestAnimationFrame(() => {
+        updateProgress();
+        frameId = null;
+      });
+    };
+
+    updateProgress();
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    window.addEventListener('resize', handleScroll);
+    return () => {
+      window.removeEventListener('scroll', handleScroll);
+      window.removeEventListener('resize', handleScroll);
+      if (frameId) window.cancelAnimationFrame(frameId);
+    };
+  }, [location.pathname]);
+
   // Automatically style shlokas containing '॥' (Devanagari double danda)
   useEffect(() => {
     if (typeof window === 'undefined') return;
@@ -343,6 +378,27 @@ export default function DocItemLayoutWrapper(props) {
 
   return (
     <>
+      <div className={styles.readingProgress}>
+        <div className={styles.readingProgressText}>
+          <span>{translateNumbers(readingProgress)}% {t('readProgressComplete')}</span>
+          <span>{translateNumbers(100 - readingProgress)}% {t('readProgressPending')}</span>
+        </div>
+        <div
+          className={styles.readingProgressBg}
+          role="progressbar"
+          aria-label={t('readProgressLabel')}
+          aria-valuemin={0}
+          aria-valuemax={100}
+          aria-valuenow={readingProgress}
+          aria-valuetext={`${translateNumbers(readingProgress)}% ${t('readProgressComplete')}, ${translateNumbers(100 - readingProgress)}% ${t('readProgressPending')}`}
+        >
+          <div
+            className={styles.readingProgressFill}
+            style={{ width: `${readingProgress}%` }}
+          />
+        </div>
+      </div>
+
       {/* Reading Controls Bar */}
       <div className={styles.readingControlsBar}>
         {/* Audio Read & Auto scroll & Actions */}
