@@ -96,8 +96,6 @@ const translations = {
     panchangWidgetBadge: "पंचांग",
     panchangLocation: "स्थान",
     dismissBanner: "बंद करा",
-    muhurtLabel: "मुहूर्त",
-    compassLabel: "दिशादर्शक",
     masa: "मास",
     pakshaLabel: "पक्ष",
     tithiLabel: "तिथी",

@@ -195,8 +195,6 @@ export default function HomePage() {
       { key: 'mantras', mrLabel: 'मंत्र संग्रह', slug: 'मंत्र', icon: '🔔' },
       { key: 'audio bhajan', mrLabel: 'ऑडिओ भजन', slug: 'ऑडियो-भजन', icon: '🎵' },
       { key: 'pravachane', mrLabel: 'प्रवचने', slug: 'प्रवचने', icon: '🧘', specialTo: 'https://pravachane.sangrah.justinclicks.com/' },
-      { key: 'muhurt', mrLabel: 'मुहूर्त', slug: null, icon: '⏳', specialTo: '/muhurt' },
-      { key: 'compass', labelKey: 'compassLabel', icon: '🧭', specialTo: '/compass' },
       { key: 'project-information', mrLabel: 'प्रकल्प माहिती', slug: null, icon: 'ℹ️', specialTo: '/project-information' },
     ];
     
@@ -367,7 +365,6 @@ export default function HomePage() {
             <h2>{t('panchangWidgetTitle')}</h2>
             <div className={styles.sectionLinks}>
               <Link to="/panchang" className={styles.sectionLink}>{t('moreLink')}</Link>
-              <Link to="/muhurt" className={styles.sectionLink}>{t('muhurtLabel')}</Link>
             </div>
           </div>
           <Link to="/panchang" className={styles.panchangWidgetCard}>

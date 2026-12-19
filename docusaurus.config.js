@@ -300,11 +300,6 @@ const config = {
             position: 'right',
           },
           {
-            to:'/muhurt',
-            label:'मुहूर्त',
-            position: 'right',
-          },
-          {
             to:'/project-information',
             label:'प्रकल्प माहिती',
             position: 'right',
