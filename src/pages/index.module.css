@@ -6,6 +6,23 @@
   box-sizing: border-box;
 }
 
+.panchangStatusCard button {
+  min-height: 48px;
+  padding: 10px 18px;
+  border: 0;
+  border-radius: 10px;
+  background: #8a4b0e;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+}
+
+.panchangStatusCard button:hover,
+.panchangStatusCard button:focus-visible {
+  background: #673707;
+}
+
 .sectionBlock {
   margin-bottom: 28px;
 }
@@ -295,6 +312,48 @@
   color: inherit;
 }
 
+.panchangStatusCard {
+  display: flex;
+  min-height: 88px;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  border: 1px solid #d8c5a9;
+  border-radius: 16px;
+  background: #fffdf8;
+}
+
+[data-theme='dark'] .panchangStatusCard {
+  border-color: #4c3b2b;
+  background: #1f1f1f;
+}
+
+.panchangStatusCard p {
+  flex: 1;
+  margin: 0;
+}
+
+.panchangStatusCard button {
+  min-height: 44px;
+  padding: 8px 12px;
+}
+
+.loadingIndicator {
+  width: 20px;
+  height: 20px;
+  flex: 0 0 auto;
+  border: 2px solid #e5d4bc;
+  border-top-color: #8a4b0e;
+  border-radius: 50%;
+  animation: panchang-spin 0.8s linear infinite;
+}
+
+@keyframes panchang-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
 [data-theme='dark'] .panchangWidgetCard {
   background: #1f1f1f;
   border-color: #3a2e24;
@@ -395,7 +454,7 @@
 }
 
 .panchangWidgetItem span {
-  font-size: 10px;
+  font-size: 12px;
   color: #8a6e57;
   text-transform: uppercase;
   letter-spacing: 0.04em;
@@ -407,7 +466,7 @@
 }
 
 .panchangWidgetItem strong {
-  font-size: 11px;
+  font-size: 14px;
   color: #1E1E1E;
   white-space: nowrap;
   overflow: hidden;
@@ -419,6 +478,15 @@
 }
 
 @media (max-width: 480px) {
+  .panchangStatusCard {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .panchangStatusCard p {
+    flex-basis: calc(100% - 36px);
+  }
+
   .festivalBanner {
     align-items: flex-start;
     flex-direction: column;
@@ -439,7 +507,7 @@
   }
 
   .panchangWidgetItem strong {
-    font-size: 10px;
+    font-size: 13px;
   }
 }
 

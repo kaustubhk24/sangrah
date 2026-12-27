@@ -318,7 +318,7 @@ function festivalMarathi(festival) {
   if (name.includes('Pradosh')) {
     return { title: 'प्रदोष व्रत', detail: 'सायंकाळी शिव पूजन व प्रदोष व्रत', href: '/category/शास्त्रार्थ' };
   }
-  return { title: 'शास्त्रीय उत्सव', detail: 'शास्त्रीय विधी व विशेष पूजा', href: '/category/शास्त्रार्थ' };
+  return null;
 }
 
 for (const year of [yearInPune - 1, yearInPune, yearInPune + 1]) {

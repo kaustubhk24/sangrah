@@ -5,10 +5,14 @@ import AutoScrollControl from '@site/src/components/AutoScrollControl';
 import FestivalBanner from '@site/src/components/FestivalBanner';
 
 export default function LayoutWrapper(props) {
+  const { children, ...layoutProps } = props;
+
   return (
     <>
-      <Layout {...props} />
-      <FestivalBanner />
+      <Layout {...layoutProps}>
+        <FestivalBanner />
+        {children}
+      </Layout>
       <BottomNav />
       <AutoScrollControl />
     </>

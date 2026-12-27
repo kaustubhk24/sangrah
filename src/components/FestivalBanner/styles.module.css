@@ -1,15 +1,10 @@
 .bannerStack {
-  position: fixed;
-  top: 76px;
-  left: 50%;
-  z-index: 1200;
+  position: relative;
   width: min(900px, calc(100% - 24px));
-  transform: translateX(-50%);
-  pointer-events: none;
+  margin: 12px auto 16px;
 }
 
 .banner {
-  margin-bottom: 8px;
   padding: 10px 12px;
   display: flex;
   align-items: center;
@@ -20,7 +15,6 @@
   background: #e9f4f1;
   color: #173c34;
   box-shadow: 0 8px 24px rgba(23, 60, 52, 0.16);
-  pointer-events: auto;
 }
 
 [data-theme='dark'] .banner {
@@ -47,6 +41,15 @@
   white-space: nowrap;
 }
 
+.moreEvents {
+  align-self: flex-start;
+  color: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
 .actions {
   display: flex;
   align-items: center;
@@ -55,7 +58,10 @@
 }
 
 .link {
-  padding: 7px 10px;
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  padding: 7px 12px;
   border-radius: 6px;
   background: #246b5a;
   color: #fff;
@@ -72,8 +78,8 @@
 }
 
 .dismiss {
-  width: 32px;
-  height: 32px;
+  width: 44px;
+  height: 44px;
   border: 0;
   border-radius: 50%;
   background: transparent;
@@ -89,10 +95,6 @@
 }
 
 @media (max-width: 480px) {
-  .bannerStack {
-    top: 64px;
-  }
-
   .banner {
     align-items: flex-start;
   }
@@ -106,8 +108,7 @@
   }
 
   .link {
-    max-width: 112px;
-    overflow: hidden;
-    text-overflow: ellipsis;
+    max-width: 140px;
+    white-space: normal;
   }
 }

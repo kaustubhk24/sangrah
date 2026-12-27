@@ -154,6 +154,8 @@ export default function HomePage() {
   const [dailyPath, setDailyPath] = useState([]);
   const [favorites, setFavorites] = useState([]);
   const [panchangWidget, setPanchangWidget] = useState(null);
+  const [panchangStatus, setPanchangStatus] = useState('loading');
+  const [panchangRetry, setPanchangRetry] = useState(0);
   const [panchangLocation, setPanchangLocation] = useState(() => ({ ...DEFAULT_PANCHANG_LOCATION }));
   const [panchangLocationLabel, setPanchangLocationLabel] = useState(() => getPanchangCityName('pune'));
   const [currentTime, setCurrentTime] = useState(() => new Date());
@@ -233,6 +235,7 @@ export default function HomePage() {
   }, []);
 
   useEffect(() => {
+    setPanchangStatus('loading');
     try {
       const observer = new Observer(panchangLocation.lat, panchangLocation.lon, panchangLocation.elevation || 0);
       const data = getPanchangam(new Date(), observer, {
@@ -240,10 +243,12 @@ export default function HomePage() {
         calendarType: 'amanta',
       });
       setPanchangWidget(data);
+      setPanchangStatus('ready');
     } catch {
       setPanchangWidget(null);
+      setPanchangStatus('error');
     }
-  }, [panchangLocation]);
+  }, [panchangLocation, panchangRetry]);
 
   useEffect(() => {
     const timer = window.setInterval(() => setCurrentTime(new Date()), 30000);
@@ -295,34 +300,48 @@ export default function HomePage() {
               <Link to="/panchang" className={styles.sectionLink}>{t('moreLink')}</Link>
             </div>
           </div>
-          <Link to="/panchang" className={styles.panchangWidgetCard}>
-            <div className={styles.panchangWidgetTop}>
-              <div className={styles.panchangWidgetDetails}>
-                <span className={styles.panchangWidgetDate}>{formatWidgetDate()}</span>
-                <span className={styles.panchangWidgetDay}>{dayDisplay}</span>
-                <span className={styles.panchangWidgetLocation}>{panchangLocationLabel}</span>
+          {panchangStatus === 'ready' && panchangWidget ? (
+            <Link to="/panchang" className={styles.panchangWidgetCard}>
+              <div className={styles.panchangWidgetTop}>
+                <div className={styles.panchangWidgetDetails}>
+                  <span className={styles.panchangWidgetDate}>{formatWidgetDate()}</span>
+                  <span className={styles.panchangWidgetDay}>{dayDisplay}</span>
+                  <span className={styles.panchangWidgetLocation}>{panchangLocationLabel}</span>
+                </div>
+                <span className={styles.panchangWidgetBadge}>{t('panchangWidgetBadge')}</span>
               </div>
-              <span className={styles.panchangWidgetBadge}>{t('panchangWidgetBadge')}</span>
+              <div className={styles.panchangWidgetMeta}>
+                <div className={styles.panchangWidgetItem}>
+                  <span>{t('masa')}</span>
+                  <strong>{monthDisplay}</strong>
+                </div>
+                <div className={styles.panchangWidgetItem}>
+                  <span>{t('pakshaLabel')}</span>
+                  <strong>{pakshaDisplay}</strong>
+                </div>
+                <div className={styles.panchangWidgetItem}>
+                  <span>{t('tithiLabel')}</span>
+                  <strong>{tithiDisplay}</strong>
+                </div>
+                <div className={styles.panchangWidgetItem}>
+                  <span>{t('nakshatraLabel')}</span>
+                  <strong>{nakshatraDisplay}</strong>
+                </div>
+              </div>
+            </Link>
+          ) : (
+            <div className={styles.panchangStatusCard} role={panchangStatus === 'error' ? 'alert' : 'status'}>
+              <p>{panchangStatus === 'error' ? 'आजचे पंचांग मिळवता आले नाही.' : 'आजचे पंचांग लोड होत आहे...'}</p>
+              {panchangStatus === 'error' ? (
+                <button type="button" onClick={() => setPanchangRetry((attempt) => attempt + 1)}>
+                  पुन्हा प्रयत्न करा
+                </button>
+              ) : (
+                <span className={styles.loadingIndicator} aria-hidden="true" />
+              )}
+              <Link to="/panchang" className={styles.sectionLink}>पंचांग उघडा</Link>
             </div>
-            <div className={styles.panchangWidgetMeta}>
-              <div className={styles.panchangWidgetItem}>
-                <span>{t('masa')}</span>
-                <strong>{monthDisplay}</strong>
-              </div>
-              <div className={styles.panchangWidgetItem}>
-                <span>{t('pakshaLabel')}</span>
-                <strong>{pakshaDisplay}</strong>
-              </div>
-              <div className={styles.panchangWidgetItem}>
-                <span>{t('tithiLabel')}</span>
-                <strong>{tithiDisplay}</strong>
-              </div>
-              <div className={styles.panchangWidgetItem}>
-                <span>{t('nakshatraLabel')}</span>
-                <strong>{nakshatraDisplay}</strong>
-              </div>
-            </div>
-          </Link>
+          )}
         </section>
 
         {/* My Daily Path */}

@@ -17,12 +17,13 @@ function getIndiaToday() {
 }
 
 function translateCountdown(remainingDays) {
+  if (remainingDays < 0) return 'सध्या सुरू';
   if (remainingDays === 0) return 'आज आहे';
-  if (remainingDays === 1) return '१ दिवसांनंतर';
-  if (remainingDays === 2) return '२ दिवसांनंतर';
+  if (remainingDays === 1) return '१ दिवसात';
+  if (remainingDays === 2) return '२ दिवसांत';
 
   const devanagari = new Intl.NumberFormat('mr-IN', { useGrouping: false }).format(remainingDays);
-  return `${devanagari} दिवसांनंतर`;
+  return `${devanagari} दिवसांत`;
 }
 
 export default function FestivalBanner() {
@@ -70,68 +71,59 @@ export default function FestivalBanner() {
     const endsAt = Date.parse(`${banner.endDate}T23:59:59.999+05:30`);
     return !dismissals.includes(banner.key) && startsAt <= now.getTime() && now.getTime() <= endsAt;
   });
-  const bannerFamily = (banner) => {
-    const title = banner.title?.mr || '';
-    if (title.includes('चतुर्थी')) return 'चतुर्थी';
-    if (title.includes('एकादशी')) return 'एकादशी';
-    if (title.includes('पौर्णिमा')) return 'पौर्णिमा';
-    if (title.includes('अमावस्या')) return 'अमावस्या';
-    if (title.includes('प्रदोष')) return 'प्रदोष';
-    if (title.includes('संक्रांति')) return 'संक्रांति';
-    return banner.id;
-  };
-  const active = activeCandidates
-    .sort((left, right) => left.startDate.localeCompare(right.startDate))
-    .filter((banner, index, banners) => {
-      const family = bannerFamily(banner);
-      const familyBanners = banners.filter((candidate) => bannerFamily(candidate) === family);
-      const todayFamilyBanner = familyBanners.find((candidate) => candidate.startDate === todayKey);
-      if (todayFamilyBanner) return banner.key === todayFamilyBanner.key;
+  if (activeCandidates.length === 0) return null;
 
-      const futureFamilyBanners = familyBanners.filter((candidate) => candidate.startDate >= todayKey);
-      const nearest = futureFamilyBanners[0];
-      return nearest ? banner.key === nearest.key : false;
-    });
-
-  if (active.length === 0) return null;
+  const todayCandidates = activeCandidates.filter((banner) => banner.startDate === todayKey);
+  const eligibleCandidates = todayCandidates.length > 0 ? todayCandidates : activeCandidates;
+  const nearestDate = eligibleCandidates.reduce(
+    (nearest, banner) => (banner.startDate < nearest ? banner.startDate : nearest),
+    eligibleCandidates[0].startDate,
+  );
+  const sameDayCandidates = eligibleCandidates
+    .filter((banner) => banner.startDate === nearestDate)
+    .sort((left, right) => left.title.mr.localeCompare(right.title.mr, 'mr'));
+  const activeBanner = sameDayCandidates[0];
+  const sameDayCount = sameDayCandidates.length;
 
   const dismiss = (key) => {
-    const updated = [...new Set([...dismissals, key])];
+    const sameDateKeys = activeCandidates
+      .filter((banner) => banner.startDate === activeBanner.startDate)
+      .map((banner) => banner.key);
+    const updated = [...new Set([...dismissals, ...sameDateKeys, key])];
     setDismissals(updated);
     window.localStorage.setItem(STORAGE_KEY, JSON.stringify(updated));
   };
 
   return (
-    <div className={styles.bannerStack} role="region" aria-label="शास्त्रार्थ सूचना">
-      {active.map((banner) => {
-        const startDate = new Intl.DateTimeFormat('mr-IN', {
-          day: 'numeric',
-          month: 'short',
-          year: 'numeric',
-          timeZone: 'Asia/Kolkata',
-        }).format(new Date(`${banner.startDate}T12:00:00+05:30`));
-        const today = new Date(`${todayKey}T00:00:00Z`);
-        const start = new Date(`${banner.startDate}T00:00:00Z`);
-        const remainingDays = Math.round((start - today) / 86400000);
-        const countdown = translateCountdown(remainingDays);
-
-        return (
-          <aside key={banner.key} className={styles.banner} aria-labelledby={`festival-banner-title-${banner.key}`}>
-            <div className={styles.copy}>
-              <strong id={`festival-banner-title-${banner.key}`}>{banner.title.mr}</strong>
-              <span>{banner.message.mr} · {countdown} · {startDate}</span>
-            </div>
-            <div className={styles.actions}>
-              <Link className={styles.link} to={banner.href}>
-                {banner.linkLabel.mr} <span aria-hidden="true">→</span>
-              </Link>
-              <button type="button" className={styles.dismiss} onClick={() => dismiss(banner.key)} aria-label="बंद करा">
-                ×
-              </button>
-            </div>
-          </aside>
-        );
-      })}
+    <div className={styles.bannerStack} role="region" aria-label="आगामी उत्सव सूचना" aria-live="polite">
+      <aside className={styles.banner} aria-labelledby={`festival-banner-title-${activeBanner.key}`}>
+        <div className={styles.copy}>
+          <strong id={`festival-banner-title-${activeBanner.key}`}>{activeBanner.title.mr}</strong>
+          <span>
+            {activeBanner.message.mr} · {translateCountdown(
+              Math.round((new Date(`${activeBanner.startDate}T00:00:00Z`) - new Date(`${todayKey}T00:00:00Z`)) / 86400000),
+            )} · {new Intl.DateTimeFormat('mr-IN', {
+              day: 'numeric',
+              month: 'short',
+              year: 'numeric',
+              timeZone: 'Asia/Kolkata',
+            }).format(new Date(`${activeBanner.startDate}T12:00:00+05:30`))}
+          </span>
+          {sameDayCount > 1 && (
+            <Link className={styles.moreEvents} to="/category/शास्त्रार्थ">
+              या दिवशीचे आणखी {new Intl.NumberFormat('mr-IN').format(sameDayCount - 1)} उत्सव
+            </Link>
+          )}
+        </div>
+        <div className={styles.actions}>
+          <Link className={styles.link} to={activeBanner.href}>
+            {activeBanner.linkLabel.mr} <span aria-hidden="true">→</span>
+          </Link>
+          <button type="button" className={styles.dismiss} onClick={() => dismiss(activeBanner.key)} aria-label="उत्सव सूचना बंद करा">
+            ×
+          </button>
+        </div>
+      </aside>
     </div>
   );
 }
