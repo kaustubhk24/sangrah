@@ -70,8 +70,8 @@ const config = {
             function groupTithiCategories(items, suffix, label, additionalLabels = []) {
               const matchingItems = items.filter(
                 (item) =>
-                  item.type === 'category' &&
-                  (item.label.trim().endsWith(suffix) || additionalLabels.includes(item.label.trim())),
+                  (item.type === 'category' || item.type === 'doc') &&
+                  (item.label?.trim().endsWith(suffix) || additionalLabels.includes(item.label?.trim())),
               );
               if (matchingItems.length < 2) {
                 return items;
@@ -85,7 +85,8 @@ const config = {
                 collapsed: true,
                 className: 'red',
                 link: {type: 'generated-index', title: label},
-                items: matchingItems.flatMap((item) => item.items),
+                items: matchingItems.flatMap((item) =>
+                  item.type === 'category' ? item.items : [item]),
               };
               let inserted = false;
 

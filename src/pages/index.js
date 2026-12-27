@@ -7,7 +7,6 @@ import { getPanchangam, Observer, tithiNames, nakshatraNames, dayNames } from '@
 import { useTranslation } from '../utils/translations';
 import { DEFAULT_PANCHANG_LOCATION, getPanchangCityName, getPanchangLocationLabel, readPanchangLocationPreferences } from '../utils/panchangLocation';
 import searchIndex from '../data/searchIndex.json';
-import festivalBannerDates from '../data/festivalBannerDates.json';
 import styles from './index.module.css';
 
 const panchangValueMappings = {
@@ -157,7 +156,6 @@ export default function HomePage() {
   const [panchangWidget, setPanchangWidget] = useState(null);
   const [panchangLocation, setPanchangLocation] = useState(() => ({ ...DEFAULT_PANCHANG_LOCATION }));
   const [panchangLocationLabel, setPanchangLocationLabel] = useState(() => getPanchangCityName('pune'));
-  const [dismissedFestivalBanners, setDismissedFestivalBanners] = useState(null);
   const [currentTime, setCurrentTime] = useState(() => new Date());
 
   const categoryCounts = React.useMemo(() => {
@@ -226,13 +224,6 @@ export default function HomePage() {
     const storedBookmarks = JSON.parse(window.localStorage.getItem('bookmarks') || '[]');
     setFavorites(Array.isArray(storedBookmarks) ? storedBookmarks : []);
 
-    try {
-      const dismissals = JSON.parse(window.localStorage.getItem('festival-banner-dismissals') || '[]');
-      setDismissedFestivalBanners(Array.isArray(dismissals) ? dismissals : []);
-    } catch {
-      setDismissedFestivalBanners([]);
-    }
-
   }, []);
 
   useEffect(() => {
@@ -259,27 +250,6 @@ export default function HomePage() {
     return () => window.clearInterval(timer);
   }, []);
 
-  useEffect(() => {
-    if (dismissedFestivalBanners === null || typeof window === 'undefined') return;
-
-    const now = currentTime.getTime();
-    const validDismissals = [...new Set(dismissedFestivalBanners.filter((key) => {
-      const banner = festivalBannerDates.find((item) => item.key === key);
-      return banner && Date.parse(`${banner.endDate}T23:59:59.999+05:30`) >= now;
-    }))];
-    const serializedDismissals = JSON.stringify(validDismissals);
-    const storedDismissals = window.localStorage.getItem('festival-banner-dismissals');
-
-    if (JSON.stringify(dismissedFestivalBanners) !== serializedDismissals) {
-      setDismissedFestivalBanners(validDismissals);
-    }
-    if (storedDismissals !== null && storedDismissals !== serializedDismissals) {
-      window.localStorage.setItem('festival-banner-dismissals', serializedDismissals);
-    } else if (storedDismissals === null && validDismissals.length > 0) {
-      window.localStorage.setItem('festival-banner-dismissals', serializedDismissals);
-    }
-  }, [currentTime, dismissedFestivalBanners]);
-
   const handleRecentClick = (item) => {
     if (typeof window !== 'undefined' && item.scrollPosition) {
       window.localStorage.setItem('resumeScroll', item.scrollPosition.toString());
@@ -291,23 +261,6 @@ export default function HomePage() {
     setDailyPath(updated);
     window.localStorage.setItem('dailyPath', JSON.stringify(updated));
   };
-
-  const dismissFestivalBanner = (key) => {
-    setDismissedFestivalBanners((current) => {
-      const updated = [...new Set([...(current || []), key])];
-      window.localStorage.setItem('festival-banner-dismissals', JSON.stringify(updated));
-      return updated;
-    });
-  };
-
-  const activeFestivalBanners = dismissedFestivalBanners === null ? [] : festivalBannerDates
-    .filter((banner) => {
-      const startsAt = Date.parse(`${banner.showFromDate}T00:01:00+05:30`);
-      const endsAt = Date.parse(`${banner.endDate}T23:59:59.999+05:30`);
-      return !dismissedFestivalBanners.includes(banner.key)
-        && startsAt <= currentTime.getTime()
-        && currentTime.getTime() <= endsAt;
-    });
 
   const formatWidgetDate = () => {
     if (!panchangWidget) return '—';
@@ -336,31 +289,6 @@ export default function HomePage() {
       <main className={styles.pageWrapper}>
         <PwaInstallButton />
         <section className={styles.sectionBlock}>
-          {activeFestivalBanners.map((banner) => {
-            const startDate = new Intl.DateTimeFormat('mr-IN', {
-              day: 'numeric',
-              month: 'short',
-              year: 'numeric',
-              timeZone: 'Asia/Kolkata',
-            }).format(new Date(`${banner.startDate}T12:00:00+05:30`));
-
-            return (
-              <aside key={banner.key} className={styles.festivalBanner} aria-labelledby={`festival-banner-title-${banner.key}`}>
-                <div className={styles.pitrupakshaBannerCopy}>
-                  <strong id={`festival-banner-title-${banner.key}`}>{banner.title.mr}</strong>
-                  <span>{banner.message.mr} {translateNumbers(startDate)}</span>
-                </div>
-                <div className={styles.pitrupakshaBannerActions}>
-                  <Link className={styles.festivalBannerLink} to={banner.href}>
-                    {banner.linkLabel.mr} <span aria-hidden="true">→</span>
-                  </Link>
-                  <button type="button" className={styles.pitrupakshaBannerDismiss} onClick={() => dismissFestivalBanner(banner.key)} aria-label={t('dismissBanner')}>
-                    ×
-                  </button>
-                </div>
-              </aside>
-            );
-          })}
           <div className={styles.sectionHeader}>
             <h2>{t('panchangWidgetTitle')}</h2>
             <div className={styles.sectionLinks}>
