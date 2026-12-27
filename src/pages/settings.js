@@ -91,6 +91,7 @@ export default function Settings() {
     setTheme(key);
     window.localStorage.setItem('site-theme', key);
     document.documentElement.setAttribute('data-theme', key);
+    window.dispatchEvent(new Event('sangrah-theme-change'));
   };
 
   const handleScrollSpeedChange = (key) => {

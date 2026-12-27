@@ -77,7 +77,7 @@
 }
 
 .install-banner__cta {
-  background: linear-gradient(135deg, #f57c00 0%, #e65100 100%);
+  background: var(--app-button-gradient);
   color: #ffffff;
   border: none;
   padding: 10px 18px;
@@ -85,14 +85,15 @@
   font-weight: 600;
   font-size: 13px;
   cursor: pointer;
-  box-shadow: 0 4px 12px rgba(245, 124, 0, 0.2);
+  box-shadow: var(--app-button-shadow);
   transition: all 0.2s ease-in-out;
   white-space: nowrap;
 }
 
 .install-banner__cta:hover {
+  background: var(--app-button-gradient-hover);
   transform: translateY(-1px);
-  box-shadow: 0 6px 16px rgba(245, 124, 0, 0.3);
+  box-shadow: var(--app-button-shadow-hover);
 }
 
 .install-banner__dismiss {

@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import FontSizeControl from '../FontSizeControl';
+import ThemeToggle from '../ThemeToggle';
 import styles from './styles.module.css';
 
 export default function AutoScrollControl() {
@@ -70,6 +71,7 @@ export default function AutoScrollControl() {
 
   return (
     <div className={styles.container} aria-label="स्वयंचलित पान स्क्रोल">
+      <ThemeToggle className={styles.themeButton} />
       <FontSizeControl />
       <button
         className={`${styles.mainBtn} ${isScrolling ? styles.active : ''}`}

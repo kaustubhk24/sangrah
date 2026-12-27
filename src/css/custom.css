@@ -11,6 +11,10 @@
   --ifm-color-background: #fdfbf7;
   --ifm-color-text: #2c2a29;
   --ifm-color-muted: #6b6865;
+  --app-button-gradient: linear-gradient(135deg, #f57c00 0%, #e65100 100%);
+  --app-button-gradient-hover: linear-gradient(135deg, #ef6c00 0%, #d84315 100%);
+  --app-button-shadow: 0 4px 12px rgba(245, 124, 0, 0.2);
+  --app-button-shadow-hover: 0 6px 16px rgba(245, 124, 0, 0.3);
   --ifm-code-font-size: 95%;
   --ifm-font-family-base: "Mukta", "Noto Sans Devanagari", sans-serif;
   --ifm-font-size-base: 16px;
@@ -367,6 +371,19 @@ a:focus-visible {
   min-width: 0 !important;
 }
 
+button {
+  background: var(--app-button-gradient) !important;
+  color: #fff !important;
+  border-color: transparent !important;
+  box-shadow: var(--app-button-shadow) !important;
+}
 
+button:hover:not(:disabled) {
+  background: var(--app-button-gradient-hover) !important;
+  box-shadow: var(--app-button-shadow-hover) !important;
+  transform: translateY(-1px);
+}
 
-
+button:disabled {
+  cursor: not-allowed;
+}

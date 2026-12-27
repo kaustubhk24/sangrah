@@ -5,49 +5,62 @@
 }
 
 .banner {
-  padding: 10px 12px;
+  padding: 16px 20px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
-  border: 1px solid #77a99c;
-  border-radius: 8px;
-  background: #e9f4f1;
-  color: #173c34;
-  box-shadow: 0 8px 24px rgba(23, 60, 52, 0.16);
+  gap: 16px;
+  border: 1px solid #ffd180;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #fff3e0 0%, #ffe0b2 100%);
+  color: #5d4037;
+  box-shadow: 0 10px 25px rgba(245, 124, 0, 0.12);
 }
 
 [data-theme='dark'] .banner {
-  border-color: #456e63;
-  background: #1e302c;
-  color: #e0f2ec;
+  border-color: #4a3319;
+  background: linear-gradient(135deg, #1e1b18 0%, #2b221a 100%);
+  color: #bcaaa4;
 }
 
 .copy {
   display: flex;
+  flex: 1;
   min-width: 0;
   flex-direction: column;
-  gap: 3px;
+  gap: 4px;
 }
 
 .copy strong {
-  font-size: 0.95rem;
+  color: #e65100;
+  font-size: 0.9375rem;
+  font-weight: 700;
+}
+
+[data-theme='dark'] .copy strong {
+  color: #ffa726;
 }
 
 .copy span {
-  overflow: hidden;
-  font-size: 0.84rem;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  font-size: 0.8125rem;
+  line-height: 1.4;
+}
+
+[data-theme='dark'] .copy span {
+  color: #bcaaa4;
 }
 
 .moreEvents {
   align-self: flex-start;
-  color: inherit;
-  font-size: 0.82rem;
+  color: #e65100;
+  font-size: 0.8125rem;
   font-weight: 700;
   text-decoration: underline;
   text-underline-offset: 2px;
+}
+
+[data-theme='dark'] .moreEvents {
+  color: #ffa726;
 }
 
 .actions {
@@ -61,20 +74,24 @@
   display: inline-flex;
   min-height: 44px;
   align-items: center;
-  padding: 7px 12px;
-  border-radius: 6px;
-  background: #246b5a;
+  padding: 10px 18px;
+  border-radius: 99px;
+  background: var(--app-button-gradient);
   color: #fff;
   font-weight: 700;
   text-decoration: none;
   white-space: nowrap;
+  box-shadow: var(--app-button-shadow);
+  transition: all 0.2s ease-in-out;
 }
 
 .link:hover,
 .link:focus-visible {
-  background: #194f42;
+  background: var(--app-button-gradient-hover);
   color: #fff;
   text-decoration: none;
+  transform: translateY(-1px);
+  box-shadow: var(--app-button-shadow-hover);
 }
 
 .dismiss {
@@ -83,7 +100,7 @@
   border: 0;
   border-radius: 50%;
   background: transparent;
-  color: inherit;
+  color: #b0bec5;
   cursor: pointer;
   font-size: 1.3rem;
   line-height: 1;
@@ -91,12 +108,24 @@
 
 .dismiss:hover,
 .dismiss:focus-visible {
-  background: rgba(23, 60, 52, 0.12);
+  background: rgba(230, 81, 0, 0.1);
+  color: #e65100;
+}
+
+[data-theme='dark'] .dismiss {
+  color: #bcaaa4;
+}
+
+[data-theme='dark'] .dismiss:hover,
+[data-theme='dark'] .dismiss:focus-visible {
+  background: rgba(255, 167, 38, 0.12);
+  color: #ffa726;
 }
 
 @media (max-width: 480px) {
   .banner {
     align-items: flex-start;
+    padding: 16px;
   }
 
   .copy span {
@@ -104,11 +133,13 @@
   }
 
   .actions {
-    align-self: flex-end;
+    align-self: center;
+    gap: 4px;
   }
 
   .link {
-    max-width: 140px;
+    max-width: 150px;
     white-space: normal;
+    padding: 10px 14px;
   }
 }
