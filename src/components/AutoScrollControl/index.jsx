@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
+import FontSizeControl from '../FontSizeControl';
 import styles from './styles.module.css';
 
 export default function AutoScrollControl() {
@@ -69,6 +70,7 @@ export default function AutoScrollControl() {
 
   return (
     <div className={styles.container} aria-label="स्वयंचलित पान स्क्रोल">
+      <FontSizeControl />
       <button
         className={`${styles.mainBtn} ${isScrolling ? styles.active : ''}`}
         onClick={toggleScroll}

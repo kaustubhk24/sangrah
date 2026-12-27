@@ -2,7 +2,6 @@ import React, { useEffect, useState, useMemo } from 'react';
 import Layout from '@theme-original/DocItem/Layout';
 import ReadingActions, { useReadingActions } from '@site/src/components/ReadingActions';
 import ShareButton from '@site/src/components/ShareButton';
-import AutoScrollControl from '@site/src/components/AutoScrollControl';
 import CustomAudioPlayer from '@site/src/components/CustomAudioPlayer';
 import ThemeToggle from '@site/src/components/ThemeToggle';
 import { useTranslation } from '@site/src/utils/translations';
@@ -48,16 +47,7 @@ export default function DocItemLayoutWrapper(props) {
   const [showResumeToast, setShowResumeToast] = useState(false);
   const [savedScrollY, setSavedScrollY] = useState(0);
   const [dailyPathList, setDailyPathList] = useState([]);
-  const [fontSize, setFontSize] = useState('medium');
   const [readingProgress, setReadingProgress] = useState(0);
-
-  // Font size selector states
-  const fontSizes = ['small', 'medium', 'large', 'xlarge'];
-
-  const getFontSizeLabel = (key) => {
-    const labels = { small: 'लहान', medium: 'मध्यम', large: 'मोठा', xlarge: 'अतिमोठा' };
-    return labels[key] || key;
-  };
 
   const cleanPath = location.pathname.split('?')[0].split('#')[0];
 
@@ -184,7 +174,6 @@ export default function DocItemLayoutWrapper(props) {
     setDailyPathList(storedDaily);
 
     const storedFont = window.localStorage.getItem('site-font-size') || 'medium';
-    setFontSize(storedFont);
     document.documentElement.setAttribute('data-font-size', storedFont);
   }, [location.pathname]);
 
@@ -305,14 +294,6 @@ export default function DocItemLayoutWrapper(props) {
     }
   };
 
-  const changeFontSize = (size) => {
-    setFontSize(size);
-    if (typeof window !== 'undefined') {
-      window.localStorage.setItem('site-font-size', size);
-      document.documentElement.setAttribute('data-font-size', size);
-    }
-  };
-
   // Chapter metadata parser for books (pothi, guru-charitra, satyanarayan)
   const isPothi = cleanPath.includes('/pothi/');
   const bookInfo = useMemo(() => {
@@ -404,7 +385,6 @@ export default function DocItemLayoutWrapper(props) {
         {/* Audio Read & Auto scroll & Actions */}
         <div className={styles.controlsRow}>
           <div className={styles.leftControls}>
-            <AutoScrollControl />
             <div 
               className={`${styles.verificationBadge} ${isVerified ? styles.verifiedBadge : styles.unverifiedBadge}`}
               onClick={() => setShowVerificationModal(true)}

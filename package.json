@@ -1,6 +1,6 @@
 {
-  "name": "aarati-sangrah",
-  "version": "15.0.15",
+  "name": "shri-sangrah",
+  "version": "21.0.1",
   "private": true,
   "scripts": {
     "docusaurus": "docusaurus",

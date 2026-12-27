@@ -1,51 +1,59 @@
 import React, { useState, useEffect } from 'react';
 import styles from './styles.module.css';
 
+const fontSizes = ['small', 'medium', 'large', 'xlarge'];
+const fontSizePixels = {
+  small: 12,
+  medium: 16,
+  large: 18,
+  xlarge: 30,
+};
+
 export default function FontSizeControl() {
-  const [fontSize, setFontSize] = useState(16);
+  const [fontSize, setFontSize] = useState('medium');
 
   useEffect(() => {
-    const saved = localStorage.getItem('docFontSize');
-    if (saved) {
-      const s = parseInt(saved, 10);
-      setFontSize(s);
-      applyFontSize(s);
-    } else {
-      applyFontSize(fontSize);
-    }
+    const saved = window.localStorage.getItem('site-font-size');
+    const initialSize = fontSizes.includes(saved) ? saved : 'medium';
+    setFontSize(initialSize);
+    document.documentElement.setAttribute('data-font-size', initialSize);
   }, []);
 
-  const applyFontSize = (size) => {
-    try {
-      document.documentElement.style.setProperty('--ifm-font-size-base', `${size}px`);
-    } catch (e) {
-      document.documentElement.style.fontSize = `${size}px`;
-    }
+  const changeFontSize = (direction) => {
+    const currentIndex = fontSizes.indexOf(fontSize);
+    const nextSize = fontSizes[currentIndex + direction];
+    if (!nextSize) return;
+
+    setFontSize(nextSize);
+    window.localStorage.setItem('site-font-size', nextSize);
+    document.documentElement.setAttribute('data-font-size', nextSize);
   };
 
-  const increase = () => {
-    setFontSize((prev) => {
-      const next = Math.min(50, prev + 2);
-      localStorage.setItem('docFontSize', next);
-      applyFontSize(next);
-      return next;
-    });
-  };
-
-  const decrease = () => {
-    setFontSize((prev) => {
-      const next = Math.max(2, prev - 2);
-      localStorage.setItem('docFontSize', next);
-      applyFontSize(next);
-      return next;
-    });
-  };
+  const fontSizeIndex = fontSizes.indexOf(fontSize);
 
   return (
     <div className={styles.container} aria-label="अक्षरांचा आकार">
-      <button className={styles.btn} onClick={decrease} aria-label="अक्षरांचा आकार लहान करा">A−</button>
-      <div className={styles.label}>{fontSize}px</div>
-      <button className={styles.btn} onClick={increase} aria-label="अक्षरांचा आकार मोठा करा">A+</button>
+      <button
+        type="button"
+        className={styles.btn}
+        onClick={() => changeFontSize(-1)}
+        disabled={fontSizeIndex === 0}
+        aria-label="अक्षरांचा आकार लहान करा"
+        title="अक्षरांचा आकार लहान करा"
+      >
+        A−
+      </button>
+      <div className={styles.label} aria-live="polite">{fontSizePixels[fontSize]}px</div>
+      <button
+        type="button"
+        className={styles.btn}
+        onClick={() => changeFontSize(1)}
+        disabled={fontSizeIndex === fontSizes.length - 1}
+        aria-label="अक्षरांचा आकार मोठा करा"
+        title="अक्षरांचा आकार मोठा करा"
+      >
+        A+
+      </button>
     </div>
   );
 }

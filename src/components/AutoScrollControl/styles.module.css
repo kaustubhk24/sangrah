@@ -5,8 +5,13 @@
   z-index: 9998;
   display: flex;
   flex-direction: column;
+  align-items: flex-end;
   gap: 8px;
   user-select: none;
+}
+
+.container > :global(div) {
+  flex-shrink: 0;
 }
 
 .mainBtn {
