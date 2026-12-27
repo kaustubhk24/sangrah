@@ -410,6 +410,7 @@ export default function PanchangSection() {
 
     const yogaMap = {
       mr: {
+        Vishkambha: 'विष्कुम्भ',
         Vishkumbha: 'विष्कुम्भ',
         Preeti: 'प्रीति',
         Priti: 'प्रीति',
@@ -420,6 +421,7 @@ export default function PanchangSection() {
         Sukarma: 'सुकर्मा',
         Sukarman: 'सुकर्मा',
         Dhriti: 'धृती',
+        Shula: 'शूल',
         Shoola: 'शूल',
         Ganda: 'गण्ड',
         Vriddhi: 'वृद्धि',
@@ -429,6 +431,7 @@ export default function PanchangSection() {
         Vajra: 'वज्र',
         Siddhi: 'सिद्धी',
         Vyatipata: 'व्यतीपात',
+        Variyana: 'वारियान',
         Variyan: 'वारियान',
         Parigha: 'परिघ',
         Shiva: 'शिव',

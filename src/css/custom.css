@@ -158,6 +158,49 @@ html.elder-mode a {
   border-radius: 20px !important;
 }
 
+.navbar {
+  background: var(--app-button-gradient) !important;
+  box-shadow: 0 2px 12px rgba(245, 124, 0, 0.22);
+  color: #ffffff;
+}
+
+.navbar__title,
+.navbar__item,
+.navbar__link,
+.navbar__toggle {
+  color: #ffffff !important;
+}
+
+.navbar__toggle,
+.navbar__toggle:hover {
+  background: transparent !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+.navbar__link {
+  border-radius: 8px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.navbar__link:hover,
+.navbar__link--active {
+  background: rgba(255, 255, 255, 0.14) !important;
+  color: #ffffff !important;
+}
+
+.navbar-sidebar__brand {
+  background: var(--app-button-gradient) !important;
+}
+
+.navbar-sidebar__brand .navbar__title,
+.navbar-sidebar__brand .navbar__link,
+.navbar-sidebar__brand .navbar__toggle,
+.navbar-sidebar__close {
+  color: #ffffff !important;
+}
+
 /* Sidebar menu customization matching the saffron theme and standard readability */
 .menu__link {
   color: var(--ifm-color-text) !important;
