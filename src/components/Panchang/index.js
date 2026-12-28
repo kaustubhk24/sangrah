@@ -1,7 +1,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import Layout from '@theme/Layout';
 import { useTranslation } from '../../utils/translations';
-import { DEFAULT_PANCHANG_LOCATION, PANCHANG_LOCATION_STORAGE_KEY, getPanchangCityName, getPanchangLocationLabel, readPanchangLocationPreferences } from '../../utils/panchangLocation';
+import { DEFAULT_PANCHANG_LOCATION, PANCHANG_LOCATION_STORAGE_KEY, getDefaultPanchangLocationPreferences, getPanchangCityName, getPanchangLocationLabel, readPanchangLocationPreferences } from '../../utils/panchangLocation';
 import { getPanchangam, Observer, tithiNames, nakshatraNames, rashiNames, dayNames, yogaNames, karanaNames } from '@ishubhamx/panchangam-js';
 import styles from './panchang.module.css';
 
@@ -207,13 +207,11 @@ export default function PanchangSection() {
 
   useEffect(() => {
     if (!locationLoaded || typeof window === 'undefined') return;
-    window.localStorage.setItem(PANCHANG_LOCATION_STORAGE_KEY, JSON.stringify({
-      location,
-      locationMode,
-      selectedCity,
-      customCoords,
-    }));
-  }, [customCoords, location, locationLoaded, locationMode, selectedCity]);
+    const safePreferences = locationMode === 'preset'
+      ? { location, locationMode, selectedCity, customCoords: { lat: '', lon: '' } }
+      : getDefaultPanchangLocationPreferences();
+    window.localStorage.setItem(PANCHANG_LOCATION_STORAGE_KEY, JSON.stringify(safePreferences));
+  }, [location, locationLoaded, locationMode, selectedCity]);
 
   const resolveTithiName = (value) => {
     if (value === undefined || value === null || value === '') return value;

@@ -89,16 +89,24 @@ export function readPanchangLocationPreferences() {
 
   try {
     const saved = JSON.parse(window.localStorage.getItem(PANCHANG_LOCATION_STORAGE_KEY) || 'null');
+    const defaults = getDefaultPanchangLocationPreferences();
+    if (!saved) return defaults;
+
+    if (saved.locationMode !== 'preset') {
+      window.localStorage.setItem(PANCHANG_LOCATION_STORAGE_KEY, JSON.stringify(defaults));
+      return defaults;
+    }
+
     const latitude = Number(saved?.location?.lat);
     const longitude = Number(saved?.location?.lon);
     if (!Number.isFinite(latitude) || !Number.isFinite(longitude)) {
-      return getDefaultPanchangLocationPreferences();
+      window.localStorage.setItem(PANCHANG_LOCATION_STORAGE_KEY, JSON.stringify(defaults));
+      return defaults;
     }
 
-    const defaults = getDefaultPanchangLocationPreferences();
     const timezoneOffset = Number(saved.location.timezoneOffset);
 
-    return {
+    const preferences = {
       location: {
         ...defaults.location,
         ...saved.location,
@@ -109,13 +117,12 @@ export function readPanchangLocationPreferences() {
         timezone: typeof saved.location.timezone === 'string' ? saved.location.timezone : defaults.location.timezone,
         timezoneOffset: Number.isFinite(timezoneOffset) ? timezoneOffset : defaults.location.timezoneOffset,
       },
-      locationMode: ['preset', 'geo', 'custom'].includes(saved.locationMode) ? saved.locationMode : 'preset',
+      locationMode: 'preset',
       selectedCity: typeof saved.selectedCity === 'string' ? saved.selectedCity : defaults.selectedCity,
-      customCoords: {
-        lat: typeof saved.customCoords?.lat === 'string' ? saved.customCoords.lat : '',
-        lon: typeof saved.customCoords?.lon === 'string' ? saved.customCoords.lon : '',
-      },
+      customCoords: defaults.customCoords,
     };
+    window.localStorage.setItem(PANCHANG_LOCATION_STORAGE_KEY, JSON.stringify(preferences));
+    return preferences;
   } catch {
     return getDefaultPanchangLocationPreferences();
   }
