@@ -1,7 +1,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import Layout from '@theme/Layout';
 import { useTranslation } from '../../utils/translations';
-import { DEFAULT_PANCHANG_LOCATION, PANCHANG_LOCATION_STORAGE_KEY, getDefaultPanchangLocationPreferences, getPanchangCityName, getPanchangLocationLabel, readPanchangLocationPreferences } from '../../utils/panchangLocation';
+import { DEFAULT_PANCHANG_LOCATION, PANCHANG_CITIES, PANCHANG_LOCATION_STORAGE_KEY, getPanchangCityName, getPanchangLocationLabel, readPanchangLocationPreferences } from '../../utils/panchangLocation';
 import { getPanchangam, Observer, tithiNames, nakshatraNames, rashiNames, dayNames, yogaNames, karanaNames } from '@ishubhamx/panchangam-js';
 import styles from './panchang.module.css';
 
@@ -50,52 +50,6 @@ const translations = {
   
   
 };
-
-const majorIndianCities = [
-  { id: 'pune', lat: 18.5204, lon: 73.8567, timezone: 'Asia/Kolkata' },
-  { id: 'mumbai', lat: 19.0760, lon: 72.8777, timezone: 'Asia/Kolkata' },
-  { id: 'nagpur', lat: 21.1458, lon: 79.0882, timezone: 'Asia/Kolkata' },
-  { id: 'delhi', lat: 28.6139, lon: 77.2090, timezone: 'Asia/Kolkata' },
-  { id: 'bangalore', lat: 12.9716, lon: 77.5946, timezone: 'Asia/Kolkata' },
-  { id: 'chennai', lat: 13.0827, lon: 80.2707, timezone: 'Asia/Kolkata' },
-  { id: 'hyderabad', lat: 17.3850, lon: 78.4867, timezone: 'Asia/Kolkata' },
-  { id: 'kolkata', lat: 22.5726, lon: 88.3639, timezone: 'Asia/Kolkata' },
-  { id: 'ahmedabad', lat: 23.0225, lon: 72.5714, timezone: 'Asia/Kolkata' },
-  { id: 'jaipur', lat: 26.9124, lon: 75.7873, timezone: 'Asia/Kolkata' },
-  { id: 'lucknow', lat: 26.8467, lon: 80.9462, timezone: 'Asia/Kolkata' },
-  { id: 'kanpur', lat: 26.4499, lon: 80.3319, timezone: 'Asia/Kolkata' },
-  { id: 'varanasi', lat: 25.3176, lon: 82.9739, timezone: 'Asia/Kolkata' },
-  { id: 'bhopal', lat: 23.2599, lon: 77.4126, timezone: 'Asia/Kolkata' },
-  { id: 'indore', lat: 22.7196, lon: 75.8577, timezone: 'Asia/Kolkata' },
-  { id: 'raipur', lat: 21.2514, lon: 81.6296, timezone: 'Asia/Kolkata' },
-  { id: 'patna', lat: 25.5941, lon: 85.1376, timezone: 'Asia/Kolkata' },
-  { id: 'ranchi', lat: 23.3441, lon: 85.3096, timezone: 'Asia/Kolkata' },
-  { id: 'guwahati', lat: 26.1445, lon: 91.7362, timezone: 'Asia/Kolkata' },
-  { id: 'dispur', lat: 26.1445, lon: 91.7362, timezone: 'Asia/Kolkata' },
-  { id: 'imphal', lat: 24.8170, lon: 93.9368, timezone: 'Asia/Kolkata' },
-  { id: 'shillong', lat: 25.5788, lon: 91.8933, timezone: 'Asia/Kolkata' },
-  { id: 'aizawl', lat: 23.7271, lon: 92.7176, timezone: 'Asia/Kolkata' },
-  { id: 'kohima', lat: 25.6740, lon: 94.1109, timezone: 'Asia/Kolkata' },
-  { id: 'itanagar', lat: 27.0844, lon: 93.6053, timezone: 'Asia/Kolkata' },
-  { id: 'gangtok', lat: 27.3389, lon: 88.6065, timezone: 'Asia/Kolkata' },
-  { id: 'panaji', lat: 15.4909, lon: 73.8278, timezone: 'Asia/Kolkata' },
-  { id: 'thiruvananthapuram', lat: 8.5241, lon: 76.9366, timezone: 'Asia/Kolkata' },
-  { id: 'kochi', lat: 9.9312, lon: 76.2673, timezone: 'Asia/Kolkata' },
-  { id: 'bhubaneswar', lat: 20.2961, lon: 85.8245, timezone: 'Asia/Kolkata' },
-  { id: 'visakhapatnam', lat: 17.6868, lon: 83.2185, timezone: 'Asia/Kolkata' },
-  { id: 'amaravati', lat: 16.5072, lon: 80.5151, timezone: 'Asia/Kolkata' },
-  { id: 'gurgaon', lat: 28.4595, lon: 77.0266, timezone: 'Asia/Kolkata' },
-  { id: 'agartala', lat: 23.8315, lon: 91.2868, timezone: 'Asia/Kolkata' },
-  { id: 'chandigarh', lat: 30.7333, lon: 76.7794, timezone: 'Asia/Kolkata' },
-  { id: 'shimla', lat: 31.1048, lon: 77.1734, timezone: 'Asia/Kolkata' },
-  { id: 'dehradun', lat: 30.3165, lon: 78.0322, timezone: 'Asia/Kolkata' },
-  { id: 'srinagar', lat: 34.0837, lon: 74.7973, timezone: 'Asia/Kolkata' },
-  { id: 'leh', lat: 34.1526, lon: 77.5771, timezone: 'Asia/Kolkata' },
-  { id: 'portblair', lat: 11.6234, lon: 92.7265, timezone: 'Asia/Kolkata' },
-  { id: 'puducherry', lat: 11.9416, lon: 79.8083, timezone: 'Asia/Kolkata' },
-  { id: 'daman', lat: 20.3974, lon: 72.8328, timezone: 'Asia/Kolkata' },
-  { id: 'kavaratti', lat: 10.5667, lon: 72.6167, timezone: 'Asia/Kolkata' },
-];
 
 const getText = (key) => translations.mr[key] || key;
 
@@ -207,11 +161,14 @@ export default function PanchangSection() {
 
   useEffect(() => {
     if (!locationLoaded || typeof window === 'undefined') return;
-    const safePreferences = locationMode === 'preset'
-      ? { location, locationMode, selectedCity, customCoords: { lat: '', lon: '' } }
-      : getDefaultPanchangLocationPreferences();
-    window.localStorage.setItem(PANCHANG_LOCATION_STORAGE_KEY, JSON.stringify(safePreferences));
-  }, [location, locationLoaded, locationMode, selectedCity]);
+    const safeCity = locationMode === 'preset' && PANCHANG_CITIES.some((city) => city.id === selectedCity)
+      ? selectedCity
+      : 'pune';
+    window.localStorage.setItem(PANCHANG_LOCATION_STORAGE_KEY, JSON.stringify({
+      locationMode: 'preset',
+      selectedCity: safeCity,
+    }));
+  }, [locationLoaded, locationMode, selectedCity]);
 
   const resolveTithiName = (value) => {
     if (value === undefined || value === null || value === '') return value;
@@ -300,7 +257,7 @@ export default function PanchangSection() {
       return;
     }
 
-    const city = majorIndianCities.find((item) => item.id === value);
+    const city = PANCHANG_CITIES.find((item) => item.id === value);
     if (!city) return;
 
     setLocationMode('preset');
@@ -839,7 +796,7 @@ export default function PanchangSection() {
                   <span>{label('cityLabel')}</span>
                   <select className={styles.locationSelect} value={selectedCity} onChange={(e) => handleCityChange(e.target.value)}>
                     {locationMode === 'geo' && <option value="current">{getPanchangLocationLabel({ location, locationMode, selectedCity })}</option>}
-                    {majorIndianCities.map((city) => (
+                    {PANCHANG_CITIES.map((city) => (
                       <option key={city.id} value={city.id}>
                         {getPanchangCityName(city.id)}
                       </option>
