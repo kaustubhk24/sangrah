@@ -1,12 +1,10 @@
 import React, { useEffect } from 'react';
 import Link from '@docusaurus/Link';
 import ThemeToggle from '@site/src/components/ThemeToggle';
-import { useTranslation } from '@site/src/utils/translations';
+import NotificationBell from '@site/src/components/NotificationBell';
 import styles from './styles.module.css';
 
 export default function SearchBar() {
-  const { t } = useTranslation();
-
   useEffect(() => {
     if (typeof window === 'undefined') return;
     // Prefetch settings page aggressively to prevent clicking lag
@@ -25,9 +23,7 @@ export default function SearchBar() {
       <Link to="/settings" className={styles.settingsBtn} aria-label="सेटिंग्ज" title="सेटिंग्ज">
         ⚙
       </Link>
-      <Link to="/updates" className={styles.updatesBtn} aria-label={t('updatesTab')} title={t('updatesTab')}>
-        🔔
-      </Link>
+      <NotificationBell buttonClassName={styles.updatesBtn} />
     </div>
   );
 }

@@ -1,4 +1,5 @@
 const { test, expect } = require('@playwright/test');
+const festivalBannerDates = require('../../src/data/festivalBannerDates.json');
 
 const primaryRoutes = [
   { path: '/', heading: 'आजचे पंचांग', level: 2 },
@@ -14,7 +15,7 @@ const primaryRoutes = [
 
 for (const route of primaryRoutes) {
   test(`production route ${route.path} renders`, async ({ page }) => {
-    const response = await page.goto(route.path);
+    const response = await page.goto(route.path, { waitUntil: 'domcontentloaded' });
     expect(response?.status()).toBeLessThan(400);
     const heading = route.heading
       ? page.getByRole('heading', { name: route.heading, level: route.level })
@@ -116,4 +117,42 @@ test('geolocation works in-session but is not persisted', async ({ page, context
 
   await page.reload();
   await expect(page.getByLabel('शहर / स्थान')).toHaveValue('pune');
+});
+
+test('festival notifications are read from the bell and hidden from the homepage banner', async ({ page }) => {
+  const firstNotification = festivalBannerDates[0];
+  const notificationDate = firstNotification.showFromDate;
+  const activeNotifications = festivalBannerDates
+    .filter((notification) => (
+      notification.showFromDate <= notificationDate
+      && notification.endDate >= notificationDate
+    ))
+    .sort((left, right) => (
+      left.startDate.localeCompare(right.startDate)
+      || left.title.mr.localeCompare(right.title.mr, 'mr')
+    ));
+  expect(activeNotifications.length).toBeGreaterThan(0);
+
+  await page.clock.install({ time: new Date(`${notificationDate}T12:00:00+05:30`) });
+  await page.goto('/');
+  await expect(page.getByRole('region', { name: 'आगामी उत्सव सूचना' })).toHaveCount(0);
+
+  const unreadCount = activeNotifications.length;
+  const bellLabel = unreadCount > 0 ? `अपडेट्स, ${unreadCount} नवीन` : 'अपडेट्स';
+  const bell = page.getByRole('button', { name: bellLabel });
+  await bell.click();
+
+  const panel = page.getByRole('dialog', { name: 'सूचना' });
+  const firstLink = panel.getByRole('link', {
+    name: `${activeNotifications[0].title.mr}, नवीन सूचना`,
+  });
+  await firstLink.click();
+
+  await expect.poll(() => page.evaluate(() => (
+    JSON.parse(localStorage.getItem('festival-banner-dismissals') || '[]')
+  ))).toContain(activeNotifications[0].key);
+  const remainingLabel = unreadCount > 1
+    ? `अपडेट्स, ${unreadCount - 1} नवीन`
+    : 'अपडेट्स';
+  await expect(page.getByRole('button', { name: remainingLabel })).toBeVisible();
 });

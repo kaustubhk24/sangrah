@@ -1,20 +1,16 @@
 import React, { useEffect, useState } from 'react';
 import Link from '@docusaurus/Link';
 import { useLocation } from '@docusaurus/router';
-import festivalBannerDates from '../../data/festivalBannerDates.json';
 import searchIndex from '../../data/searchIndex.json';
+import {
+  FESTIVAL_NOTIFICATION_CHANGE_EVENT,
+  getActiveFestivalNotifications,
+  getFestivalToday,
+  getUnexpiredFestivalNotificationReadKeys,
+  readFestivalNotificationReadKeys,
+  writeFestivalNotificationReadKeys,
+} from '../../utils/festivalNotifications';
 import styles from './styles.module.css';
-
-const STORAGE_KEY = 'festival-banner-dismissals';
-
-function getIndiaToday() {
-  return new Intl.DateTimeFormat('en-CA', {
-    timeZone: 'Asia/Kolkata',
-    year: 'numeric',
-    month: '2-digit',
-    day: '2-digit',
-  }).format(new Date());
-}
 
 function translateCountdown(remainingDays) {
   if (remainingDays < 0) return 'सध्या सुरू';
@@ -33,27 +29,24 @@ export default function FestivalBanner() {
   const [loaded, setLoaded] = useState(false);
 
   useEffect(() => {
-    try {
-      const saved = JSON.parse(window.localStorage.getItem(STORAGE_KEY) || '[]');
-      setDismissals(Array.isArray(saved) ? saved : []);
-    } catch {
-      setDismissals([]);
-    }
+    const syncDismissals = () => setDismissals(readFestivalNotificationReadKeys());
+    syncDismissals();
     setLoaded(true);
 
     const timer = window.setInterval(() => setNow(new Date()), 30000);
-    return () => window.clearInterval(timer);
+    window.addEventListener(FESTIVAL_NOTIFICATION_CHANGE_EVENT, syncDismissals);
+    return () => {
+      window.clearInterval(timer);
+      window.removeEventListener(FESTIVAL_NOTIFICATION_CHANGE_EVENT, syncDismissals);
+    };
   }, []);
 
   useEffect(() => {
     if (!loaded) return;
-    const valid = [...new Set(dismissals.filter((key) => {
-      const banner = festivalBannerDates.find((item) => item.key === key);
-      return banner && Date.parse(`${banner.endDate}T23:59:59.999+05:30`) >= now.getTime();
-    }))];
+    const valid = getUnexpiredFestivalNotificationReadKeys(dismissals, now);
     if (JSON.stringify(valid) !== JSON.stringify(dismissals)) {
       setDismissals(valid);
-      window.localStorage.setItem(STORAGE_KEY, JSON.stringify(valid));
+      writeFestivalNotificationReadKeys(valid);
     }
   }, [dismissals, loaded, now]);
 
@@ -63,14 +56,11 @@ export default function FestivalBanner() {
     || pathname === '/category/चतुर्थी-व्रते'
     || searchIndex.some((item) => item.category === 'shastrarth' && item.slug === pathname);
 
-  if (!loaded || (pathname !== '/' && !isShastrarthPage)) return null;
+  if (!loaded || pathname === '/' || !isShastrarthPage) return null;
 
-  const todayKey = getIndiaToday();
-  const activeCandidates = festivalBannerDates.filter((banner) => {
-    const startsAt = Date.parse(`${banner.showFromDate}T00:01:00+05:30`);
-    const endsAt = Date.parse(`${banner.endDate}T23:59:59.999+05:30`);
-    return !dismissals.includes(banner.key) && startsAt <= now.getTime() && now.getTime() <= endsAt;
-  });
+  const todayKey = getFestivalToday(now);
+  const activeCandidates = getActiveFestivalNotifications(now)
+    .filter((banner) => !dismissals.includes(banner.key));
   if (activeCandidates.length === 0) return null;
 
   const todayCandidates = activeCandidates.filter((banner) => banner.startDate === todayKey);
@@ -91,7 +81,7 @@ export default function FestivalBanner() {
       .map((banner) => banner.key);
     const updated = [...new Set([...dismissals, ...sameDateKeys, key])];
     setDismissals(updated);
-    window.localStorage.setItem(STORAGE_KEY, JSON.stringify(updated));
+    writeFestivalNotificationReadKeys(updated);
   };
 
   return (
