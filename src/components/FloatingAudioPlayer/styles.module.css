@@ -157,38 +157,48 @@
 
 /* Dark mode support */
 [data-theme='dark'] .floatingPlayer {
-  background: linear-gradient(135deg, #3a3024 0%, #4a4030 100%);
-  border-color: #6b5543;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  background: linear-gradient(135deg, #24211e 0%, #1f1c19 100%);
+  border-color: #3a2e24;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
 }
 
 [data-theme='dark'] .progressBar {
-  background: #6b5543;
+  background: #3a2e24;
 }
 
 [data-theme='dark'] .progressFill {
-  background: linear-gradient(90deg, #ffa726, #ff8c00);
+  background: linear-gradient(90deg, #ffb266, #e06b00);
 }
 
 [data-theme='dark'] .songTitle {
-  color: transparent;
-  background-image: var(--app-orange-text-gradient);
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
+  color: #f2ede9;
 }
 
 [data-theme='dark'] .time {
-  color: #d4c4b4;
+  color: #b8aea4;
+}
+
+[data-theme='dark'] .playBtn {
+  background: linear-gradient(135deg, #ffb266, #ff9f43) !important;
+  color: #1a1613 !important;
+  box-shadow: 0 2px 10px rgba(255, 159, 67, 0.24) !important;
+}
+
+[data-theme='dark'] .playBtn:hover:not(:disabled) {
+  background: linear-gradient(135deg, #ffc285, #ffb266) !important;
+  box-shadow: 0 4px 14px rgba(255, 159, 67, 0.32) !important;
 }
 
 [data-theme='dark'] .closeBtn {
-  background: rgba(255, 167, 38, 0.15);
-  color: #ffa726;
+  background: rgba(255, 159, 67, 0.12) !important;
+  color: #ffb266 !important;
+  box-shadow: none !important;
 }
 
-[data-theme='dark'] .closeBtn:hover {
-  background: rgba(255, 167, 38, 0.25);
+[data-theme='dark'] .closeBtn:hover:not(:disabled) {
+  background: rgba(255, 159, 67, 0.2) !important;
+  color: #ffc285 !important;
+  box-shadow: none !important;
 }
 
 /* Mobile responsiveness */
@@ -263,16 +273,16 @@
 
 /* Dark mode support */
 [data-theme='dark'] .speedLabel {
-  color: #d4c4b4;
+  color: #b8aea4;
 }
 
 [data-theme='dark'] .speedSelect {
-  border-color: #6b5543;
-  background-color: #4a4030;
-  color: #ffa726;
+  border-color: #4a3b2e;
+  background-color: #2b2621;
+  color: #f2ede9;
 }
 
 [data-theme='dark'] .speedSelect:hover {
-  border-color: #ffa726;
-  background-color: #5c4e3c;
+  border-color: #ff9f43;
+  background-color: #33291f;
 }
