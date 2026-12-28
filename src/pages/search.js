@@ -136,7 +136,7 @@ export default function SearchPage() {
     setSearchResults(matchingItems.filter(
       (item) => item.isSection || !documentsWithSectionMatches.has(item.slug),
     ));
-  }, [searchTerm]);
+  }, [searchIndex, searchTerm]);
 
   const handleInputChange = (e) => {
     const val = e.target.value;

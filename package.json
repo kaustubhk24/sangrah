@@ -6,6 +6,7 @@
     "docusaurus": "docusaurus",
     "start": "node scripts/generate-festival-banners.js && node scripts/generate-search-index.js && docusaurus start",
     "build": "node scripts/generate-festival-banners.js && node scripts/generate-search-index.js && docusaurus build",
+    "test:preprod": "npm run build && playwright test",
     "swizzle": "docusaurus swizzle",
     "deploy": "docusaurus deploy",
     "clear": "docusaurus clear",
@@ -29,6 +30,7 @@
   "devDependencies": {
     "@docusaurus/module-type-aliases": "^3.10.2",
     "@docusaurus/types": "^3.10.2",
+    "@playwright/test": "^1.66.1",
     "typescript": "^5.8.4"
   },
   "browserslist": {
