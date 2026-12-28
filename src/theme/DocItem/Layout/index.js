@@ -3,6 +3,7 @@ import Layout from '@theme-original/DocItem/Layout';
 import ReadingActions, { useReadingActions } from '@site/src/components/ReadingActions';
 import ShareButton from '@site/src/components/ShareButton';
 import CustomAudioPlayer from '@site/src/components/CustomAudioPlayer';
+import PdfViewer from '@site/src/components/PdfViewer';
 import ThemeToggle from '@site/src/components/ThemeToggle';
 import { useTranslation } from '@site/src/utils/translations';
 import { useLocation, useHistory } from '@docusaurus/router';
@@ -482,6 +483,16 @@ export default function DocItemLayoutWrapper(props) {
 
       <CustomAudioPlayer />
       <Layout {...props} />
+      {frontMatter?.pdfUrl && frontMatter?.pdfCacheId && (
+        <div className="container">
+          <PdfViewer
+            key={frontMatter.pdfCacheId}
+            cacheId={frontMatter.pdfCacheId}
+            title={metadata?.title || 'PDF'}
+            url={frontMatter.pdfUrl}
+          />
+        </div>
+      )}
 
       {playlistBar(true)}
 

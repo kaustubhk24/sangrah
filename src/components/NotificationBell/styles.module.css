@@ -28,20 +28,24 @@
 }
 
 .panel {
-  position: absolute;
+  position: fixed;
   z-index: 1200;
-  top: calc(100% + 10px);
-  right: 0;
+  top: calc(var(--ifm-navbar-height, 60px) + 8px);
+  left: 12px;
   width: min(360px, calc(100vw - 24px));
   max-height: min(70vh, 480px);
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  border: 1px solid var(--ifm-color-emphasis-300, #ddd);
+  border: 1px solid var(--ifm-color-emphasis-300, #d8cfc4);
   border-radius: 14px;
-  background: var(--ifm-background-color, #fff);
-  color: var(--ifm-font-color-base, #222);
-  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.2);
+  background-color: var(
+    --ifm-background-surface-color,
+    var(--ifm-color-background, #fdfbf7)
+  );
+  color: var(--ifm-font-color-base, var(--ifm-color-text, #2c2a29));
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+  isolation: isolate;
 }
 
 .panelHeader {

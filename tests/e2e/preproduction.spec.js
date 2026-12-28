@@ -24,6 +24,28 @@ for (const route of primaryRoutes) {
   });
 }
 
+async function expectNotificationPanelToFollowTheme(panel) {
+  const colors = await panel.evaluate((element) => {
+    const probe = document.createElement('div');
+    probe.style.backgroundColor = 'var(--ifm-background-surface-color)';
+    probe.style.color = 'var(--ifm-font-color-base)';
+    document.body.appendChild(probe);
+    const themeStyles = getComputedStyle(probe);
+    const panelStyles = getComputedStyle(element);
+    const result = {
+      background: panelStyles.backgroundColor,
+      themeBackground: themeStyles.backgroundColor,
+      color: panelStyles.color,
+      themeText: themeStyles.color,
+    };
+    probe.remove();
+    return result;
+  });
+
+  expect(colors.background).toBe(colors.themeBackground);
+  expect(colors.color).toBe(colors.themeText);
+}
+
 test('search results can be bookmarked and added to the daily path', async ({ page }) => {
   await page.goto('/search?q=ganpati');
   const resultLink = page.getByRole('link', { name: /गणप/i }).first();
@@ -143,6 +165,14 @@ test('festival notifications are read from the bell and hidden from the homepage
   await bell.click();
 
   const panel = page.getByRole('dialog', { name: 'सूचना' });
+  await expect(panel).toBeVisible();
+  const desktopPanelBounds = await panel.boundingBox();
+  expect(desktopPanelBounds.x).toBeGreaterThanOrEqual(0);
+  const desktopViewportWidth = await page.evaluate(() => window.innerWidth);
+  expect(desktopPanelBounds.x + desktopPanelBounds.width).toBeLessThanOrEqual(desktopViewportWidth);
+  const panelBackground = await panel.evaluate((element) => getComputedStyle(element).backgroundColor);
+  expect(panelBackground).not.toBe('rgba(0, 0, 0, 0)');
+  await expectNotificationPanelToFollowTheme(panel);
   const firstLink = panel.getByRole('link', {
     name: `${activeNotifications[0].title.mr}, नवीन सूचना`,
   });
@@ -155,4 +185,55 @@ test('festival notifications are read from the bell and hidden from the homepage
     ? `अपडेट्स, ${unreadCount - 1} नवीन`
     : 'अपडेट्स';
   await expect(page.getByRole('button', { name: remainingLabel })).toBeVisible();
+});
+
+test('notification panel has an opaque background and fits on mobile', async ({ page }) => {
+  const firstNotification = festivalBannerDates[0];
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.clock.install({
+    time: new Date(`${firstNotification.showFromDate}T12:00:00+05:30`),
+  });
+  await page.goto('/');
+  await page.getByRole('button', { name: 'रंगरूप बदला' }).first().click();
+  await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
+  await page.locator('button[aria-controls="festival-notifications"]').click();
+
+  const panel = page.getByRole('dialog', { name: 'सूचना' });
+  await expect(panel).toBeVisible();
+  const bounds = await panel.boundingBox();
+  expect(bounds.x).toBeGreaterThanOrEqual(0);
+  expect(bounds.x + bounds.width).toBeLessThanOrEqual(390);
+  const background = await panel.evaluate((element) => getComputedStyle(element).backgroundColor);
+  expect(background).not.toBe('rgba(0, 0, 0, 0)');
+  await expectNotificationPanelToFollowTheme(panel);
+});
+
+test('PDF is cached only on request and can be removed', async ({ page }) => {
+  await page.route(
+    'https://cdn2.justinclicks.com/Public%20CDN/public_books/geeta/Geeta.pdf',
+    (route) => route.fulfill({
+      status: 200,
+      contentType: 'application/pdf',
+      headers: { 'Access-Control-Allow-Origin': '*' },
+      body: '%PDF-1.4\n%%EOF',
+    }),
+  );
+
+  await page.goto('/bhagvatgeeta');
+  await expect(page.getByTitle('श्रीमद् - भगवद् -गीता')).toBeVisible();
+  const hasCachedPdf = () => page.evaluate(async () => (
+    Boolean(await caches.match(new URL(
+      '/__sangrah_offline_pdfs/bhagvadgita.pdf',
+      window.location.origin,
+    ).toString()))
+  ));
+  await expect.poll(hasCachedPdf).toBe(false);
+
+  await page.getByRole('button', { name: 'ऑफलाइन वाचनासाठी जतन करा' }).click();
+  await expect(page.getByRole('button', { name: 'ऑफलाइन संग्रहातून काढा' })).toBeVisible();
+  await expect.poll(hasCachedPdf).toBe(true);
+
+  await page.getByRole('button', { name: 'ऑफलाइन संग्रहातून काढा' }).click();
+  await expect.poll(hasCachedPdf).toBe(false);
+  await expect(page.getByRole('button', { name: 'ऑफलाइन वाचनासाठी जतन करा' })).toBeVisible();
 });
