@@ -56,13 +56,21 @@
 .install-banner__copy strong {
   display: block;
   font-size: 15px;
-  color: #e65100;
+  color: transparent;
+  background-image: var(--app-orange-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
   margin-bottom: 4px;
   font-weight: 700;
 }
 
 [data-theme='dark'] .install-banner__copy strong {
-  color: #ffa726;
+  color: transparent;
+  background-image: var(--app-orange-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 .install-banner__copy p {
@@ -97,24 +105,43 @@
 }
 
 .install-banner__dismiss {
-  background: none;
+  background: none !important;
   border: none;
   font-size: 15px;
-  color: #b0bec5;
+  color: #b0bec5 !important;
   cursor: pointer;
   padding: 4px;
   transition: color 0.2s;
   display: flex;
   align-items: center;
   justify-content: center;
+  box-shadow: none !important;
 }
 
 .install-banner__dismiss:hover {
-  color: #e65100;
+  background: none !important;
+  box-shadow: none !important;
+  transform: none;
+  color: transparent;
+  background-image: var(--app-orange-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.install-banner__dismiss:hover:not(:disabled) {
+  background: none !important;
+  background-image: var(--app-orange-text-gradient) !important;
+  box-shadow: none !important;
+  transform: none !important;
 }
 
 [data-theme='dark'] .install-banner__dismiss:hover {
-  color: #ffa726;
+  color: transparent;
+  background-image: var(--app-orange-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 /* Modal dialog for iOS users */
@@ -148,14 +175,22 @@
 
 .pwa-ios-modal-content h3 {
   margin-top: 0;
-  color: #e65100;
+  color: transparent;
+  background-image: var(--app-orange-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
   font-size: 18px;
   font-weight: 700;
   margin-bottom: 12px;
 }
 
 [data-theme='dark'] .pwa-ios-modal-content h3 {
-  color: #ffa726;
+  color: transparent;
+  background-image: var(--app-orange-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 .pwa-ios-modal-content p {

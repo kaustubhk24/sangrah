@@ -23,13 +23,21 @@
 h1 {
   margin: 0 0 20px;
   font-size: 26px;
-  color: #c75d00;
+  color: transparent;
+  background-image: var(--app-orange-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
   border-bottom: 2px solid #fff4e5;
   padding-bottom: 8px;
 }
 
 [data-theme='dark'] h1 {
-  color: #ffa726;
+  color: transparent;
+  background-image: var(--app-orange-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
   border-bottom-color: #3a2e24;
 }
 
@@ -45,18 +53,30 @@ h1 {
 }
 
 [data-theme='dark'] .settingLabel {
-  color: #ffa726;
+  color: transparent;
+  background-image: var(--app-orange-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 .settingLabelSub {
   margin: 18px 0 10px;
   font-size: 15px;
   font-weight: 600;
-  color: #c75d00;
+  color: transparent;
+  background-image: var(--app-orange-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 [data-theme='dark'] .settingLabelSub {
-  color: #ffa726;
+  color: transparent;
+  background-image: var(--app-orange-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 .optionList {

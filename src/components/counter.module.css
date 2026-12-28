@@ -21,7 +21,11 @@
 .title {
   font-size: 24px;
   font-weight: 700;
-  color: #c75d00;
+  color: transparent;
+  background-image: var(--app-orange-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
   margin-top: 0;
   margin-bottom: 18px;
   border-bottom: 2px solid #fff4e5;
@@ -29,7 +33,11 @@
 }
 
 [data-theme='dark'] .title {
-  color: #ffa726;
+  color: transparent;
+  background-image: var(--app-orange-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
   border-bottom-color: #3a2e24;
 }
 
@@ -41,7 +49,11 @@
 }
 
 [data-theme='dark'] .settingLabel {
-  color: #ffa726;
+  color: transparent;
+  background-image: var(--app-orange-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 /* Mantra selector */
@@ -219,12 +231,20 @@
 .currentCount {
   font-size: 48px;
   font-weight: 800;
-  color: #C75D00;
+  color: transparent;
+  background-image: var(--app-orange-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
   line-height: 1;
 }
 
 [data-theme='dark'] .currentCount {
-  color: #ffa726;
+  color: transparent;
+  background-image: var(--app-orange-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 .targetCount {
@@ -333,12 +353,20 @@
 
 .supportBtn:hover {
   border-color: #E67E22;
-  color: #C75D00;
+  color: transparent;
+  background-image: var(--app-orange-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 [data-theme='dark'] .supportBtn:hover {
   border-color: #ffa726;
-  color: #ffa726;
+  color: transparent;
+  background-image: var(--app-orange-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 /* Dashboard statistics */
@@ -364,12 +392,20 @@
 .dashValue {
   font-size: 22px;
   font-weight: 800;
-  color: #C75D00;
+  color: transparent;
+  background-image: var(--app-orange-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
   margin-bottom: 4px;
 }
 
 [data-theme='dark'] .dashValue {
-  color: #ffa726;
+  color: transparent;
+  background-image: var(--app-orange-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 .dashLabel {
@@ -409,7 +445,11 @@
 }
 
 [data-theme='dark'] .historyTable th {
-  color: #ffa726;
+  color: transparent;
+  background-image: var(--app-orange-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 /* Streak card styling */
@@ -430,12 +470,20 @@
 .streakCount {
   font-size: 28px;
   font-weight: 800;
-  color: #E67E22;
+  color: transparent;
+  background-image: var(--app-orange-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
   margin-bottom: 6px;
 }
 
 [data-theme='dark'] .streakCount {
-  color: #ffa726;
+  color: transparent;
+  background-image: var(--app-orange-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 .streakQuote {

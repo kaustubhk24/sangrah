@@ -22,7 +22,11 @@
 }
 
 .eyebrow {
-  color: var(--ifm-color-primary);
+  color: transparent;
+  background-image: var(--app-orange-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -320,5 +324,9 @@
 }
 
 [data-theme='dark'] .mantraText {
-  color: #ffb266;
+  color: transparent;
+  background-image: var(--app-orange-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
 }

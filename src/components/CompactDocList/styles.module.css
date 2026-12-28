@@ -40,7 +40,11 @@
 
 .searchButton:hover,
 .searchButton:focus-visible {
-  color: var(--ifm-color-primary);
+  color: transparent;
+  background-image: var(--app-orange-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
   border-color: var(--ifm-color-primary);
 }
 
@@ -97,7 +101,11 @@
 }
 
 .link:hover .title {
-  color: var(--ifm-color-primary);
+  color: transparent;
+  background-image: var(--app-orange-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 .title {

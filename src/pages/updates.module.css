@@ -9,7 +9,11 @@
   font-weight: 800;
   text-align: center;
   margin-bottom: 3rem;
-  color: var(--ifm-color-primary);
+  color: transparent;
+  background-image: var(--app-orange-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
   position: relative;
   letter-spacing: -0.5px;
 }
@@ -85,7 +89,11 @@
 
 .subTitle:hover::before {
   transform: scale(1.2);
-  color: var(--ifm-color-primary-dark);
+  color: transparent;
+  background-image: var(--app-orange-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 .sectionHeader {
@@ -131,7 +139,11 @@
   content: '✓';
   position: absolute;
   left: 0;
-  color: var(--ifm-color-primary);
+  color: transparent;
+  background-image: var(--app-orange-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
   font-weight: bold;
 }
 
@@ -197,7 +209,11 @@
 }
 
 .statusTextOrange {
-  color: #d35400;
+  color: transparent;
+  background-image: var(--app-orange-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
   font-weight: 600;
   font-size: 1.05rem;
 }

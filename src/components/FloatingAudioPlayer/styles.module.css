@@ -171,7 +171,11 @@
 }
 
 [data-theme='dark'] .songTitle {
-  color: #ffa726;
+  color: transparent;
+  background-image: var(--app-orange-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 [data-theme='dark'] .time {

@@ -27,7 +27,11 @@
 .playerTitle {
   font-size: 1rem;
   font-weight: 600;
-  color: #8b3d00;
+  color: transparent;
+  background-image: var(--app-orange-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 .loadingSpinner {

@@ -7,14 +7,22 @@
 .title {
   font-size: 26px;
   font-weight: 700;
-  color: #c75d00;
+  color: transparent;
+  background-image: var(--app-orange-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
   margin-bottom: 20px;
   border-bottom: 2px solid #fff4e5;
   padding-bottom: 8px;
 }
 
 [data-theme='dark'] .title {
-  color: #ffa726;
+  color: transparent;
+  background-image: var(--app-orange-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
   border-bottom-color: #3a2e24;
 }
 

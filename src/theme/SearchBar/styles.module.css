@@ -31,7 +31,11 @@
 }
 
 .searchBar:focus-within .searchIcon {
-  color: #f57c00;
+  color: transparent;
+  background-image: var(--app-orange-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 .searchInput {
@@ -114,7 +118,11 @@
 
 .resultCategory {
   font-size: 11px;
-  color: #d35400;
+  color: transparent;
+  background-image: var(--app-orange-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
   margin-top: 4px;
   text-transform: uppercase;
   font-weight: 500;

@@ -32,13 +32,21 @@
 }
 
 .copy strong {
-  color: #e65100;
+  color: transparent;
+  background-image: var(--app-orange-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
   font-size: 0.9375rem;
   font-weight: 700;
 }
 
 [data-theme='dark'] .copy strong {
-  color: #ffa726;
+  color: transparent;
+  background-image: var(--app-orange-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 .copy span {
@@ -52,7 +60,11 @@
 
 .moreEvents {
   align-self: flex-start;
-  color: #e65100;
+  color: transparent;
+  background-image: var(--app-orange-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
   font-size: 0.8125rem;
   font-weight: 700;
   text-decoration: underline;
@@ -60,7 +72,11 @@
 }
 
 [data-theme='dark'] .moreEvents {
-  color: #ffa726;
+  color: transparent;
+  background-image: var(--app-orange-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 .actions {

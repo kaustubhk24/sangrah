@@ -24,7 +24,11 @@
 .playerBadge {
   font-size: 0.9rem;
   font-weight: 700;
-  color: #c75d00;
+  color: transparent;
+  background-image: var(--app-orange-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 .playerHint {
@@ -73,7 +77,11 @@
 
 .activeLine {
   font-weight: 700;
-  color: #8b3d00;
+  color: transparent;
+  background-image: var(--app-orange-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
   margin-bottom: 8px;
   min-height: 1.6em;
 }

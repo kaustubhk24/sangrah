@@ -270,7 +270,11 @@
 }
 
 [data-theme='dark'] .playlistProgress {
-  color: #ffa726;
+  color: transparent;
+  background-image: var(--app-orange-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 .playlistProgressBg {
@@ -501,11 +505,19 @@
   margin: 0;
   font-size: 18px;
   font-weight: 700;
-  color: #c75d00;
+  color: transparent;
+  background-image: var(--app-orange-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 [data-theme='dark'] .drawerHeader h3 {
-  color: #ffa726;
+  color: transparent;
+  background-image: var(--app-orange-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 .closeDrawerBtn {
@@ -631,12 +643,20 @@ main article audio,
 .pravachanSelectorTitle {
   font-size: 14px;
   font-weight: 700;
-  color: #C75D00;
+  color: transparent;
+  background-image: var(--app-orange-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
   margin: 0;
 }
 
 [data-theme='dark'] .pravachanSelectorTitle {
-  color: #ffa726;
+  color: transparent;
+  background-image: var(--app-orange-text-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 .pravachanSelectsGroup {
