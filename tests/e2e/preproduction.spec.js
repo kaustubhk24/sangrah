@@ -187,6 +187,45 @@ test('festival notifications are read from the bell and hidden from the homepage
   await expect(page.getByRole('button', { name: remainingLabel })).toBeVisible();
 });
 
+test('festival banner shows the countdown', async ({ page }) => {
+  const firstNotification = festivalBannerDates[0];
+  const showFrom = new Date(`${firstNotification.showFromDate}T12:00:00+05:30`);
+
+  await page.clock.install({ time: showFrom });
+  await page.goto('/category/शास्त्रार्थ');
+  const banner = page.getByRole('region', { name: 'आगामी उत्सव सूचना' });
+
+  await expect(banner.getByRole('status')).toHaveText('२ दिवसांत');
+  await page.clock.setFixedTime(new Date(showFrom.getTime() + 86400000));
+  await page.reload();
+  await expect(banner.getByRole('status')).toHaveText('१ दिवसात');
+  await page.clock.setFixedTime(new Date(showFrom.getTime() + 2 * 86400000));
+  await page.reload();
+  await expect(banner.getByRole('status')).toHaveText('आज');
+});
+
+test('dismissing a festival banner two days early keeps it hidden through the event', async ({ page }) => {
+  const firstNotification = festivalBannerDates[0];
+  const showFrom = new Date(`${firstNotification.showFromDate}T12:00:00+05:30`);
+
+  await page.clock.install({ time: showFrom });
+  await page.goto('/category/शास्त्रार्थ');
+  const banner = page.getByRole('region', { name: 'आगामी उत्सव सूचना' });
+  await expect(banner.getByRole('status')).toHaveText('२ दिवसांत');
+
+  await page.getByRole('button', { name: 'उत्सव सूचना बंद करा' }).click();
+  await expect(banner).toHaveCount(0);
+  await expect.poll(() => page.evaluate(() => (
+    JSON.parse(localStorage.getItem('festival-banner-dismissals') || '[]')
+  ))).toContain(firstNotification.key);
+
+  for (const daysAfterShowFrom of [1, 2]) {
+    await page.clock.setFixedTime(new Date(showFrom.getTime() + daysAfterShowFrom * 86400000));
+    await page.reload();
+    await expect(banner).toHaveCount(0);
+  }
+});
+
 test('notification panel has an opaque background and fits on mobile', async ({ page }) => {
   const firstNotification = festivalBannerDates[0];
   await page.setViewportSize({ width: 390, height: 844 });

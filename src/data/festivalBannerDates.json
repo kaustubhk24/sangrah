@@ -1,2201 +1,5 @@
 [
   {
-    "id": "vinayaka-chaturthi",
-    "key": "vinayaka-chaturthi-2025-2025-01-03",
-    "year": 2025,
-    "title": {
-      "mr": "चतुर्थी व्रत"
-    },
-    "message": {
-      "mr": "गणेश पूजन व चतुर्थी व्रत"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/चतुर्थी-व्रते",
-    "startDate": "2025-01-03",
-    "endDate": "2025-01-03",
-    "showFromDate": "2025-01-01"
-  },
-  {
-    "id": "pausha-putrada-ekadashi",
-    "key": "pausha-putrada-ekadashi-2025-2025-01-10",
-    "year": 2025,
-    "title": {
-      "mr": "एकादशी व्रत"
-    },
-    "message": {
-      "mr": "विष्णू पूजन व एकादशी उपवास"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/एकादशी-व्रते-व-संबंधित-उत्सव",
-    "startDate": "2025-01-10",
-    "endDate": "2025-01-10",
-    "showFromDate": "2025-01-08"
-  },
-  {
-    "id": "pradosham-shukla",
-    "key": "pradosham-shukla-2025-2025-01-11",
-    "year": 2025,
-    "title": {
-      "mr": "शुक्ल प्रदोष व्रत"
-    },
-    "message": {
-      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/शास्त्रार्थ",
-    "startDate": "2025-01-11",
-    "endDate": "2025-01-11",
-    "showFromDate": "2025-01-09"
-  },
-  {
-    "id": "makar-sankranti",
-    "key": "makar-sankranti-2025-2025-01-14",
-    "year": 2025,
-    "title": {
-      "mr": "मकर संक्रांति"
-    },
-    "message": {
-      "mr": "सूर्याचे उत्तरायण आणि तिळगुळदानाची संक्रांति"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/शास्त्रार्थ",
-    "startDate": "2025-01-14",
-    "endDate": "2025-01-14",
-    "showFromDate": "2025-01-12"
-  },
-  {
-    "id": "purnima",
-    "key": "purnima-2025-2025-01-14",
-    "year": 2025,
-    "title": {
-      "mr": "पौर्णिमा"
-    },
-    "message": {
-      "mr": "पौर्णिमा उत्सव व विशेष पूजा"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/शास्त्रार्थ",
-    "startDate": "2025-01-14",
-    "endDate": "2025-01-14",
-    "showFromDate": "2025-01-12"
-  },
-  {
-    "id": "sankashti-chaturthi",
-    "key": "sankashti-chaturthi-2025-2025-01-17",
-    "year": 2025,
-    "title": {
-      "mr": "संकष्टी चतुर्थी"
-    },
-    "message": {
-      "mr": "गणेश उपवास व चंद्रदर्शनपूर्व पूजन"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/Sankashti-Chaturthi",
-    "startDate": "2025-01-17",
-    "endDate": "2025-01-17",
-    "showFromDate": "2025-01-15"
-  },
-  {
-    "id": "sankashti-chaturthi",
-    "key": "sankashti-chaturthi-2025-2025-01-19",
-    "year": 2025,
-    "title": {
-      "mr": "संकष्टी चतुर्थी"
-    },
-    "message": {
-      "mr": "चंद्रदर्शनपूर्वी गणेश उपवास व व्रत"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/Sankashti-Chaturthi",
-    "startDate": "2025-01-19",
-    "endDate": "2025-01-19",
-    "showFromDate": "2025-01-17"
-  },
-  {
-    "id": "shattila-ekadashi",
-    "key": "shattila-ekadashi-2025-2025-01-25",
-    "year": 2025,
-    "title": {
-      "mr": "षट्तिला एकादशी"
-    },
-    "message": {
-      "mr": "तिळदान व विष्णू उपवास"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/shattila-ekadashi",
-    "startDate": "2025-01-25",
-    "endDate": "2025-01-25",
-    "showFromDate": "2025-01-23"
-  },
-  {
-    "id": "pradosham-krishna",
-    "key": "pradosham-krishna-2025-2025-01-27",
-    "year": 2025,
-    "title": {
-      "mr": "कृष्ण प्रदोष व्रत"
-    },
-    "message": {
-      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/शास्त्रार्थ",
-    "startDate": "2025-01-27",
-    "endDate": "2025-01-27",
-    "showFromDate": "2025-01-25"
-  },
-  {
-    "id": "vinayaka-chaturthi",
-    "key": "vinayaka-chaturthi-2025-2025-02-02",
-    "year": 2025,
-    "title": {
-      "mr": "चतुर्थी व्रत"
-    },
-    "message": {
-      "mr": "गणेश पूजन व चतुर्थी व्रत"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/चतुर्थी-व्रते",
-    "startDate": "2025-02-02",
-    "endDate": "2025-02-02",
-    "showFromDate": "2025-01-31"
-  },
-  {
-    "id": "vasant-panchami-shri-panchami",
-    "key": "vasant-panchami-shri-panchami-2025-2025-02-02",
-    "year": 2025,
-    "title": {
-      "mr": "वसंत पंचमी"
-    },
-    "message": {
-      "mr": "सरस्वती पूजन, विद्याभ्यास आणि पीत वस्त्र"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/vasant-panchami",
-    "startDate": "2025-02-02",
-    "endDate": "2025-02-02",
-    "showFromDate": "2025-01-31"
-  },
-  {
-    "id": "jaya-ekadashi",
-    "key": "jaya-ekadashi-2025-2025-02-08",
-    "year": 2025,
-    "title": {
-      "mr": "जय एकादशी"
-    },
-    "message": {
-      "mr": "विष्णू पूजन व एकादशी उपवास"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/jaya-ekadashi",
-    "startDate": "2025-02-08",
-    "endDate": "2025-02-08",
-    "showFromDate": "2025-02-06"
-  },
-  {
-    "id": "pradosham-shukla",
-    "key": "pradosham-shukla-2025-2025-02-10",
-    "year": 2025,
-    "title": {
-      "mr": "शुक्ल प्रदोष व्रत"
-    },
-    "message": {
-      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/शास्त्रार्थ",
-    "startDate": "2025-02-10",
-    "endDate": "2025-02-10",
-    "showFromDate": "2025-02-08"
-  },
-  {
-    "id": "purnima",
-    "key": "purnima-2025-2025-02-13",
-    "year": 2025,
-    "title": {
-      "mr": "पौर्णिमा"
-    },
-    "message": {
-      "mr": "पौर्णिमा उत्सव व विशेष पूजा"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/शास्त्रार्थ",
-    "startDate": "2025-02-13",
-    "endDate": "2025-02-13",
-    "showFromDate": "2025-02-11"
-  },
-  {
-    "id": "sankashti-chaturthi",
-    "key": "sankashti-chaturthi-2025-2025-02-16",
-    "year": 2025,
-    "title": {
-      "mr": "संकष्टी चतुर्थी"
-    },
-    "message": {
-      "mr": "गणेश उपवास व चंद्रदर्शनपूर्व पूजन"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/Sankashti-Chaturthi",
-    "startDate": "2025-02-16",
-    "endDate": "2025-02-16",
-    "showFromDate": "2025-02-14"
-  },
-  {
-    "id": "vijaya-ekadashi",
-    "key": "vijaya-ekadashi-2025-2025-02-24",
-    "year": 2025,
-    "title": {
-      "mr": "विजया एकादशी"
-    },
-    "message": {
-      "mr": "विजयप्राप्तीसाठी विष्णू उपवास"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/vijaya-ekadashi",
-    "startDate": "2025-02-24",
-    "endDate": "2025-02-24",
-    "showFromDate": "2025-02-22"
-  },
-  {
-    "id": "pradosham-krishna",
-    "key": "pradosham-krishna-2025-2025-02-26",
-    "year": 2025,
-    "title": {
-      "mr": "कृष्ण प्रदोष व्रत"
-    },
-    "message": {
-      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/शास्त्रार्थ",
-    "startDate": "2025-02-26",
-    "endDate": "2025-02-26",
-    "showFromDate": "2025-02-24"
-  },
-  {
-    "id": "maha-shivaratri",
-    "key": "maha-shivaratri-2025-2025-02-26",
-    "year": 2025,
-    "title": {
-      "mr": "महाशिवरात्रि"
-    },
-    "message": {
-      "mr": "रात्रभर शिवपूजन, बिल्वपत्र अर्पण व उपवास"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/maha-shivaratri",
-    "startDate": "2025-02-26",
-    "endDate": "2025-02-26",
-    "showFromDate": "2025-02-24"
-  },
-  {
-    "id": "vinayaka-chaturthi",
-    "key": "vinayaka-chaturthi-2025-2025-03-03",
-    "year": 2025,
-    "title": {
-      "mr": "चतुर्थी व्रत"
-    },
-    "message": {
-      "mr": "गणेश पूजन व चतुर्थी व्रत"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/चतुर्थी-व्रते",
-    "startDate": "2025-03-03",
-    "endDate": "2025-03-03",
-    "showFromDate": "2025-03-01"
-  },
-  {
-    "id": "amalaki-ekadashi",
-    "key": "amalaki-ekadashi-2025-2025-03-10",
-    "year": 2025,
-    "title": {
-      "mr": "आमलकी एकादशी"
-    },
-    "message": {
-      "mr": "आमलकी वृक्षपूजन व विष्णू पूजा"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/amalaki-ekadashi",
-    "startDate": "2025-03-10",
-    "endDate": "2025-03-10",
-    "showFromDate": "2025-03-08"
-  },
-  {
-    "id": "pradosham-shukla",
-    "key": "pradosham-shukla-2025-2025-03-12",
-    "year": 2025,
-    "title": {
-      "mr": "शुक्ल प्रदोष व्रत"
-    },
-    "message": {
-      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/शास्त्रार्थ",
-    "startDate": "2025-03-12",
-    "endDate": "2025-03-12",
-    "showFromDate": "2025-03-10"
-  },
-  {
-    "id": "purnima",
-    "key": "purnima-2025-2025-03-15",
-    "year": 2025,
-    "title": {
-      "mr": "पौर्णिमा"
-    },
-    "message": {
-      "mr": "पौर्णिमा उत्सव व विशेष पूजा"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/शास्त्रार्थ",
-    "startDate": "2025-03-15",
-    "endDate": "2025-03-15",
-    "showFromDate": "2025-03-13"
-  },
-  {
-    "id": "sankashti-chaturthi",
-    "key": "sankashti-chaturthi-2025-2025-03-18",
-    "year": 2025,
-    "title": {
-      "mr": "संकष्टी चतुर्थी"
-    },
-    "message": {
-      "mr": "गणेश उपवास व चंद्रदर्शनपूर्व पूजन"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/Sankashti-Chaturthi",
-    "startDate": "2025-03-18",
-    "endDate": "2025-03-18",
-    "showFromDate": "2025-03-16"
-  },
-  {
-    "id": "papmochani-ekadashi",
-    "key": "papmochani-ekadashi-2025-2025-03-25",
-    "year": 2025,
-    "title": {
-      "mr": "पापमोचनी एकादशी"
-    },
-    "message": {
-      "mr": "पापक्षालनार्थ विष्णू पूजन आणि उपवास"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/papamochani-ekadashi",
-    "startDate": "2025-03-25",
-    "endDate": "2025-03-25",
-    "showFromDate": "2025-03-23"
-  },
-  {
-    "id": "pradosham-krishna",
-    "key": "pradosham-krishna-2025-2025-03-27",
-    "year": 2025,
-    "title": {
-      "mr": "कृष्ण प्रदोष व्रत"
-    },
-    "message": {
-      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/शास्त्रार्थ",
-    "startDate": "2025-03-27",
-    "endDate": "2025-03-27",
-    "showFromDate": "2025-03-25"
-  },
-  {
-    "id": "vinayaka-chaturthi",
-    "key": "vinayaka-chaturthi-2025-2025-04-01",
-    "year": 2025,
-    "title": {
-      "mr": "चतुर्थी व्रत"
-    },
-    "message": {
-      "mr": "गणेश पूजन व चतुर्थी व्रत"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/चतुर्थी-व्रते",
-    "startDate": "2025-04-01",
-    "endDate": "2025-04-01",
-    "showFromDate": "2025-03-30"
-  },
-  {
-    "id": "rama-navami",
-    "key": "rama-navami-2025-2025-04-06",
-    "year": 2025,
-    "title": {
-      "mr": "राम नवमी"
-    },
-    "message": {
-      "mr": "श्रीराम जन्मोत्सव आणि मध्याह्न पूजा"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/ram-navami",
-    "startDate": "2025-04-06",
-    "endDate": "2025-04-06",
-    "showFromDate": "2025-04-04"
-  },
-  {
-    "id": "kamada-ekadashi",
-    "key": "kamada-ekadashi-2025-2025-04-08",
-    "year": 2025,
-    "title": {
-      "mr": "कामदा एकादशी"
-    },
-    "message": {
-      "mr": "कामनापूर्ति व विष्णू उपवासव्रत"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/kamada-ekadashi",
-    "startDate": "2025-04-08",
-    "endDate": "2025-04-08",
-    "showFromDate": "2025-04-06"
-  },
-  {
-    "id": "pradosham-shukla",
-    "key": "pradosham-shukla-2025-2025-04-10",
-    "year": 2025,
-    "title": {
-      "mr": "शुक्ल प्रदोष व्रत"
-    },
-    "message": {
-      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/शास्त्रार्थ",
-    "startDate": "2025-04-10",
-    "endDate": "2025-04-10",
-    "showFromDate": "2025-04-08"
-  },
-  {
-    "id": "purnima",
-    "key": "purnima-2025-2025-04-13",
-    "year": 2025,
-    "title": {
-      "mr": "पौर्णिमा"
-    },
-    "message": {
-      "mr": "पौर्णिमा उत्सव व विशेष पूजा"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/शास्त्रार्थ",
-    "startDate": "2025-04-13",
-    "endDate": "2025-04-13",
-    "showFromDate": "2025-04-11"
-  },
-  {
-    "id": "sankashti-chaturthi",
-    "key": "sankashti-chaturthi-2025-2025-04-17",
-    "year": 2025,
-    "title": {
-      "mr": "संकष्टी चतुर्थी"
-    },
-    "message": {
-      "mr": "गणेश उपवास व चंद्रदर्शनपूर्व पूजन"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/Sankashti-Chaturthi",
-    "startDate": "2025-04-17",
-    "endDate": "2025-04-17",
-    "showFromDate": "2025-04-15"
-  },
-  {
-    "id": "varuthini-ekadashi",
-    "key": "varuthini-ekadashi-2025-2025-04-24",
-    "year": 2025,
-    "title": {
-      "mr": "वरूथिनी एकादशी"
-    },
-    "message": {
-      "mr": "विष्णू व्रत आणि संरक्षणासाठी पूजा"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/varuthini-ekadashi",
-    "startDate": "2025-04-24",
-    "endDate": "2025-04-24",
-    "showFromDate": "2025-04-22"
-  },
-  {
-    "id": "pradosham-krishna",
-    "key": "pradosham-krishna-2025-2025-04-26",
-    "year": 2025,
-    "title": {
-      "mr": "कृष्ण प्रदोष व्रत"
-    },
-    "message": {
-      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/शास्त्रार्थ",
-    "startDate": "2025-04-26",
-    "endDate": "2025-04-26",
-    "showFromDate": "2025-04-24"
-  },
-  {
-    "id": "parashurama-jayanti",
-    "key": "parashurama-jayanti-2025-2025-04-30",
-    "year": 2025,
-    "title": {
-      "mr": "परशुराम जयंती"
-    },
-    "message": {
-      "mr": "भगवान परशुराम जन्मोत्सव व विष्णू पूजन"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/parashurama-jayanti",
-    "startDate": "2025-04-30",
-    "endDate": "2025-04-30",
-    "showFromDate": "2025-04-28"
-  },
-  {
-    "id": "vinayaka-chaturthi",
-    "key": "vinayaka-chaturthi-2025-2025-05-01",
-    "year": 2025,
-    "title": {
-      "mr": "चतुर्थी व्रत"
-    },
-    "message": {
-      "mr": "गणेश पूजन व चतुर्थी व्रत"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/चतुर्थी-व्रते",
-    "startDate": "2025-05-01",
-    "endDate": "2025-05-01",
-    "showFromDate": "2025-04-29"
-  },
-  {
-    "id": "mohini-ekadashi",
-    "key": "mohini-ekadashi-2025-2025-05-08",
-    "year": 2025,
-    "title": {
-      "mr": "मोहिनी एकादशी"
-    },
-    "message": {
-      "mr": "विष्णूच्या मोहीनी रूपाची पूजा व उपवास"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/mohini-ekadashi",
-    "startDate": "2025-05-08",
-    "endDate": "2025-05-08",
-    "showFromDate": "2025-05-06"
-  },
-  {
-    "id": "pradosham-shukla",
-    "key": "pradosham-shukla-2025-2025-05-10",
-    "year": 2025,
-    "title": {
-      "mr": "शुक्ल प्रदोष व्रत"
-    },
-    "message": {
-      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/शास्त्रार्थ",
-    "startDate": "2025-05-10",
-    "endDate": "2025-05-10",
-    "showFromDate": "2025-05-08"
-  },
-  {
-    "id": "narasimha-jayanti",
-    "key": "narasimha-jayanti-2025-2025-05-11",
-    "year": 2025,
-    "title": {
-      "mr": "नृसिंह जयंती"
-    },
-    "message": {
-      "mr": "भगवान नरसिंह अवताराची जयंती पूजा"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/narasimha-jayanti",
-    "startDate": "2025-05-11",
-    "endDate": "2025-05-11",
-    "showFromDate": "2025-05-09"
-  },
-  {
-    "id": "kurma-jayanti",
-    "key": "kurma-jayanti-2025-2025-05-12",
-    "year": 2025,
-    "title": {
-      "mr": "कूर्म जयंती"
-    },
-    "message": {
-      "mr": "भगवान कूर्म अवताराचा स्मरणोत्सव"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/kurma-jayanti",
-    "startDate": "2025-05-12",
-    "endDate": "2025-05-12",
-    "showFromDate": "2025-05-10"
-  },
-  {
-    "id": "purnima",
-    "key": "purnima-2025-2025-05-13",
-    "year": 2025,
-    "title": {
-      "mr": "पौर्णिमा"
-    },
-    "message": {
-      "mr": "पौर्णिमा उत्सव व विशेष पूजा"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/शास्त्रार्थ",
-    "startDate": "2025-05-13",
-    "endDate": "2025-05-13",
-    "showFromDate": "2025-05-11"
-  },
-  {
-    "id": "sankashti-chaturthi",
-    "key": "sankashti-chaturthi-2025-2025-05-16",
-    "year": 2025,
-    "title": {
-      "mr": "संकष्टी चतुर्थी"
-    },
-    "message": {
-      "mr": "गणेश उपवास व चंद्रदर्शनपूर्व पूजन"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/Sankashti-Chaturthi",
-    "startDate": "2025-05-16",
-    "endDate": "2025-05-16",
-    "showFromDate": "2025-05-14"
-  },
-  {
-    "id": "apara-ekadashi",
-    "key": "apara-ekadashi-2025-2025-05-23",
-    "year": 2025,
-    "title": {
-      "mr": "अपरा एकादशी"
-    },
-    "message": {
-      "mr": "पापक्षालनार्थ विष्णू उपवास"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/apara-ekadashi",
-    "startDate": "2025-05-23",
-    "endDate": "2025-05-23",
-    "showFromDate": "2025-05-21"
-  },
-  {
-    "id": "pradosham-krishna",
-    "key": "pradosham-krishna-2025-2025-05-25",
-    "year": 2025,
-    "title": {
-      "mr": "कृष्ण प्रदोष व्रत"
-    },
-    "message": {
-      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/शास्त्रार्थ",
-    "startDate": "2025-05-25",
-    "endDate": "2025-05-25",
-    "showFromDate": "2025-05-23"
-  },
-  {
-    "id": "vinayaka-chaturthi",
-    "key": "vinayaka-chaturthi-2025-2025-05-30",
-    "year": 2025,
-    "title": {
-      "mr": "चतुर्थी व्रत"
-    },
-    "message": {
-      "mr": "गणेश पूजन व चतुर्थी व्रत"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/चतुर्थी-व्रते",
-    "startDate": "2025-05-30",
-    "endDate": "2025-05-30",
-    "showFromDate": "2025-05-28"
-  },
-  {
-    "id": "nirjala-ekadashi",
-    "key": "nirjala-ekadashi-2025-2025-06-06",
-    "year": 2025,
-    "title": {
-      "mr": "निर्जला एकादशी"
-    },
-    "message": {
-      "mr": "जलमात्राविरहित कठोर विष्णू व्रत"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/nirjala-ekadashi",
-    "startDate": "2025-06-06",
-    "endDate": "2025-06-06",
-    "showFromDate": "2025-06-04"
-  },
-  {
-    "id": "ekadashi-parana",
-    "key": "ekadashi-parana-2025-2025-06-08",
-    "year": 2025,
-    "title": {
-      "mr": "एकादशी व्रत"
-    },
-    "message": {
-      "mr": "विष्णू पूजन व एकादशी उपवास"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/एकादशी-व्रते-व-संबंधित-उत्सव",
-    "startDate": "2025-06-08",
-    "endDate": "2025-06-08",
-    "showFromDate": "2025-06-06"
-  },
-  {
-    "id": "pradosham-shukla",
-    "key": "pradosham-shukla-2025-2025-06-09",
-    "year": 2025,
-    "title": {
-      "mr": "शुक्ल प्रदोष व्रत"
-    },
-    "message": {
-      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/शास्त्रार्थ",
-    "startDate": "2025-06-09",
-    "endDate": "2025-06-09",
-    "showFromDate": "2025-06-07"
-  },
-  {
-    "id": "purnima",
-    "key": "purnima-2025-2025-06-12",
-    "year": 2025,
-    "title": {
-      "mr": "पौर्णिमा"
-    },
-    "message": {
-      "mr": "पौर्णिमा उत्सव व विशेष पूजा"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/शास्त्रार्थ",
-    "startDate": "2025-06-12",
-    "endDate": "2025-06-12",
-    "showFromDate": "2025-06-10"
-  },
-  {
-    "id": "sankashti-chaturthi",
-    "key": "sankashti-chaturthi-2025-2025-06-15",
-    "year": 2025,
-    "title": {
-      "mr": "संकष्टी चतुर्थी"
-    },
-    "message": {
-      "mr": "गणेश उपवास व चंद्रदर्शनपूर्व पूजन"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/Sankashti-Chaturthi",
-    "startDate": "2025-06-15",
-    "endDate": "2025-06-15",
-    "showFromDate": "2025-06-13"
-  },
-  {
-    "id": "yogini-ekadashi",
-    "key": "yogini-ekadashi-2025-2025-06-21",
-    "year": 2025,
-    "title": {
-      "mr": "योगिनी एकादशी"
-    },
-    "message": {
-      "mr": "योगिनी व्रत व विष्णू उपवास"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/yogini-ekadashi",
-    "startDate": "2025-06-21",
-    "endDate": "2025-06-21",
-    "showFromDate": "2025-06-19"
-  },
-  {
-    "id": "pradosham-krishna",
-    "key": "pradosham-krishna-2025-2025-06-23",
-    "year": 2025,
-    "title": {
-      "mr": "कृष्ण प्रदोष व्रत"
-    },
-    "message": {
-      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/शास्त्रार्थ",
-    "startDate": "2025-06-23",
-    "endDate": "2025-06-23",
-    "showFromDate": "2025-06-21"
-  },
-  {
-    "id": "vat-savitri-vrat",
-    "key": "vat-savitri-vrat-2025-2025-06-25",
-    "year": 2025,
-    "title": {
-      "mr": "वट सावित्री व्रत"
-    },
-    "message": {
-      "mr": "वटवृक्ष पूजा आणि सावित्री-सत्यवान कथा"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/vat-savitri-vrat",
-    "startDate": "2025-06-25",
-    "endDate": "2025-06-25",
-    "showFromDate": "2025-06-23"
-  },
-  {
-    "id": "vinayaka-chaturthi",
-    "key": "vinayaka-chaturthi-2025-2025-06-29",
-    "year": 2025,
-    "title": {
-      "mr": "चतुर्थी व्रत"
-    },
-    "message": {
-      "mr": "गणेश पूजन व चतुर्थी व्रत"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/चतुर्थी-व्रते",
-    "startDate": "2025-06-29",
-    "endDate": "2025-06-29",
-    "showFromDate": "2025-06-27"
-  },
-  {
-    "id": "devshayani-ekadashi",
-    "key": "devshayani-ekadashi-2025-2025-07-06",
-    "year": 2025,
-    "title": {
-      "mr": "देवशयनी एकादशी"
-    },
-    "message": {
-      "mr": "चातुर्मास्याची सुरुवात आणि विष्णू उपवास"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/devshayani-ekadashi",
-    "startDate": "2025-07-06",
-    "endDate": "2025-07-06",
-    "showFromDate": "2025-07-04"
-  },
-  {
-    "id": "pradosham-shukla",
-    "key": "pradosham-shukla-2025-2025-07-08",
-    "year": 2025,
-    "title": {
-      "mr": "शुक्ल प्रदोष व्रत"
-    },
-    "message": {
-      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/शास्त्रार्थ",
-    "startDate": "2025-07-08",
-    "endDate": "2025-07-08",
-    "showFromDate": "2025-07-06"
-  },
-  {
-    "id": "purnima",
-    "key": "purnima-2025-2025-07-11",
-    "year": 2025,
-    "title": {
-      "mr": "पौर्णिमा"
-    },
-    "message": {
-      "mr": "पौर्णिमा उत्सव व विशेष पूजा"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/शास्त्रार्थ",
-    "startDate": "2025-07-11",
-    "endDate": "2025-07-11",
-    "showFromDate": "2025-07-09"
-  },
-  {
-    "id": "sankashti-chaturthi",
-    "key": "sankashti-chaturthi-2025-2025-07-14",
-    "year": 2025,
-    "title": {
-      "mr": "संकष्टी चतुर्थी"
-    },
-    "message": {
-      "mr": "गणेश उपवास व चंद्रदर्शनपूर्व पूजन"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/Sankashti-Chaturthi",
-    "startDate": "2025-07-14",
-    "endDate": "2025-07-14",
-    "showFromDate": "2025-07-12"
-  },
-  {
-    "id": "kamika-ekadashi",
-    "key": "kamika-ekadashi-2025-2025-07-21",
-    "year": 2025,
-    "title": {
-      "mr": "कामिका एकादशी"
-    },
-    "message": {
-      "mr": "तुलसी पूजन व विष्णू उपवास"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/kamika-ekadashi",
-    "startDate": "2025-07-21",
-    "endDate": "2025-07-21",
-    "showFromDate": "2025-07-19"
-  },
-  {
-    "id": "pradosham-krishna",
-    "key": "pradosham-krishna-2025-2025-07-22",
-    "year": 2025,
-    "title": {
-      "mr": "कृष्ण प्रदोष व्रत"
-    },
-    "message": {
-      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/शास्त्रार्थ",
-    "startDate": "2025-07-22",
-    "endDate": "2025-07-22",
-    "showFromDate": "2025-07-20"
-  },
-  {
-    "id": "vinayaka-chaturthi",
-    "key": "vinayaka-chaturthi-2025-2025-07-28",
-    "year": 2025,
-    "title": {
-      "mr": "चतुर्थी व्रत"
-    },
-    "message": {
-      "mr": "गणेश पूजन व चतुर्थी व्रत"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/चतुर्थी-व्रते",
-    "startDate": "2025-07-28",
-    "endDate": "2025-07-28",
-    "showFromDate": "2025-07-26"
-  },
-  {
-    "id": "kalki-jayanti",
-    "key": "kalki-jayanti-2025-2025-07-30",
-    "year": 2025,
-    "title": {
-      "mr": "कल्कि जयंती"
-    },
-    "message": {
-      "mr": "भगवान कल्कि अवताराची स्मरण पूजा"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/kalki-jayanti",
-    "startDate": "2025-07-30",
-    "endDate": "2025-07-30",
-    "showFromDate": "2025-07-28"
-  },
-  {
-    "id": "shravana-putrada-ekadashi",
-    "key": "shravana-putrada-ekadashi-2025-2025-08-05",
-    "year": 2025,
-    "title": {
-      "mr": "एकादशी व्रत"
-    },
-    "message": {
-      "mr": "विष्णू पूजन व एकादशी उपवास"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/एकादशी-व्रते-व-संबंधित-उत्सव",
-    "startDate": "2025-08-05",
-    "endDate": "2025-08-05",
-    "showFromDate": "2025-08-03"
-  },
-  {
-    "id": "pradosham-shukla",
-    "key": "pradosham-shukla-2025-2025-08-07",
-    "year": 2025,
-    "title": {
-      "mr": "शुक्ल प्रदोष व्रत"
-    },
-    "message": {
-      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/शास्त्रार्थ",
-    "startDate": "2025-08-07",
-    "endDate": "2025-08-07",
-    "showFromDate": "2025-08-05"
-  },
-  {
-    "id": "raksha-bandhan",
-    "key": "raksha-bandhan-2025-2025-08-08",
-    "year": 2025,
-    "title": {
-      "mr": "रक्षाबंधन"
-    },
-    "message": {
-      "mr": "बहिणीची राखी व भावाचे संरक्षणासाठी संकल्प"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/raksha-bandhan",
-    "startDate": "2025-08-08",
-    "endDate": "2025-08-08",
-    "showFromDate": "2025-08-06"
-  },
-  {
-    "id": "purnima",
-    "key": "purnima-2025-2025-08-10",
-    "year": 2025,
-    "title": {
-      "mr": "पौर्णिमा"
-    },
-    "message": {
-      "mr": "पौर्णिमा उत्सव व विशेष पूजा"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/शास्त्रार्थ",
-    "startDate": "2025-08-10",
-    "endDate": "2025-08-10",
-    "showFromDate": "2025-08-08"
-  },
-  {
-    "id": "sankashti-chaturthi",
-    "key": "sankashti-chaturthi-2025-2025-08-13",
-    "year": 2025,
-    "title": {
-      "mr": "संकष्टी चतुर्थी"
-    },
-    "message": {
-      "mr": "गणेश उपवास व चंद्रदर्शनपूर्व पूजन"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/Sankashti-Chaturthi",
-    "startDate": "2025-08-13",
-    "endDate": "2025-08-13",
-    "showFromDate": "2025-08-11"
-  },
-  {
-    "id": "janmashtami-vaishnava",
-    "key": "janmashtami-vaishnava-2025-2025-08-15",
-    "year": 2025,
-    "title": {
-      "mr": "जन्माष्टमी"
-    },
-    "message": {
-      "mr": "श्रीकृष्ण जन्मोत्सव आणि मध्यरात्रि पूजन"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/janmashtami",
-    "startDate": "2025-08-15",
-    "endDate": "2025-08-15",
-    "showFromDate": "2025-08-13"
-  },
-  {
-    "id": "janmashtami-smarta",
-    "key": "janmashtami-smarta-2025-2025-08-16",
-    "year": 2025,
-    "title": {
-      "mr": "जन्माष्टमी"
-    },
-    "message": {
-      "mr": "श्रीकृष्ण जन्मोत्सव आणि मध्यरात्रि पूजन"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/janmashtami",
-    "startDate": "2025-08-16",
-    "endDate": "2025-08-16",
-    "showFromDate": "2025-08-14"
-  },
-  {
-    "id": "aja-ekadashi",
-    "key": "aja-ekadashi-2025-2025-08-19",
-    "year": 2025,
-    "title": {
-      "mr": "अजा एकादशी"
-    },
-    "message": {
-      "mr": "विष्णूंचे स्मरण व उपवासाचे व्रत"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/aja-ekadashi",
-    "startDate": "2025-08-19",
-    "endDate": "2025-08-19",
-    "showFromDate": "2025-08-17"
-  },
-  {
-    "id": "pradosham-krishna",
-    "key": "pradosham-krishna-2025-2025-08-21",
-    "year": 2025,
-    "title": {
-      "mr": "कृष्ण प्रदोष व्रत"
-    },
-    "message": {
-      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/शास्त्रार्थ",
-    "startDate": "2025-08-21",
-    "endDate": "2025-08-21",
-    "showFromDate": "2025-08-19"
-  },
-  {
-    "id": "hartalika-teej",
-    "key": "hartalika-teej-2025-2025-08-26",
-    "year": 2025,
-    "title": {
-      "mr": "हरितालिका तीज"
-    },
-    "message": {
-      "mr": "पार्वती पूजा, स्त्रीसौभाग्य व्रत आणि कथा"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/haritalika-vrat",
-    "startDate": "2025-08-26",
-    "endDate": "2025-08-26",
-    "showFromDate": "2025-08-24"
-  },
-  {
-    "id": "ganesh-chaturthi",
-    "key": "ganesh-chaturthi-2025-2025-08-27",
-    "year": 2025,
-    "title": {
-      "mr": "गणेश चतुर्थी"
-    },
-    "message": {
-      "mr": "श्रीगणेश स्थापना, पूजा आणि नैवैद्य"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/ganesh-chaturthi",
-    "startDate": "2025-08-27",
-    "endDate": "2025-08-27",
-    "showFromDate": "2025-08-25"
-  },
-  {
-    "id": "rishi-panchami",
-    "key": "rishi-panchami-2025-2025-08-28",
-    "year": 2025,
-    "title": {
-      "mr": "ऋषि पंचमी"
-    },
-    "message": {
-      "mr": "सप्तऋषींची पूजा व पंचमी स्नानव्रत"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/rishi-panchami",
-    "startDate": "2025-08-28",
-    "endDate": "2025-08-28",
-    "showFromDate": "2025-08-26"
-  },
-  {
-    "id": "shashthi-day-3",
-    "key": "shashthi-day-3-2025-2025-08-29",
-    "year": 2025,
-    "title": {
-      "mr": "चंपा षष्ठी"
-    },
-    "message": {
-      "mr": "खांडोबा/मार्तंडभैरव षष्ठी पूजा"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/champa-shashthi",
-    "startDate": "2025-08-29",
-    "endDate": "2025-08-29",
-    "showFromDate": "2025-08-27"
-  },
-  {
-    "id": "saptami-day-4",
-    "key": "saptami-day-4-2025-2025-08-30",
-    "year": 2025,
-    "title": {
-      "mr": "रथसप्तमी"
-    },
-    "message": {
-      "mr": "सूर्यपूजन, स्नानदान आणि रथारूढ सूर्य स्मरण"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/ratha-saptami",
-    "startDate": "2025-08-30",
-    "endDate": "2025-08-30",
-    "showFromDate": "2025-08-28"
-  },
-  {
-    "id": "ashtami-day-5",
-    "key": "ashtami-day-5-2025-2025-08-31",
-    "year": 2025,
-    "title": {
-      "mr": "भीष्माष्टमी"
-    },
-    "message": {
-      "mr": "भीष्मांचे तर्पण आणि जलदान"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/bhishma-ashtami",
-    "startDate": "2025-08-31",
-    "endDate": "2025-08-31",
-    "showFromDate": "2025-08-29"
-  },
-  {
-    "id": "navami-day-6",
-    "key": "navami-day-6-2025-2025-09-01",
-    "year": 2025,
-    "title": {
-      "mr": "राम नवमी"
-    },
-    "message": {
-      "mr": "श्रीराम जन्मोत्सव आणि मध्याह्न पूजा"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/ram-navami",
-    "startDate": "2025-09-01",
-    "endDate": "2025-09-01",
-    "showFromDate": "2025-08-30"
-  },
-  {
-    "id": "parsva-ekadashi-parivartini",
-    "key": "parsva-ekadashi-parivartini-2025-2025-09-03",
-    "year": 2025,
-    "title": {
-      "mr": "परिवर्तिनी एकादशी"
-    },
-    "message": {
-      "mr": "वामन/विष्णू योगनिद्रा पूजा आणि व्रत"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/parivartini-ekadashi",
-    "startDate": "2025-09-03",
-    "endDate": "2025-09-03",
-    "showFromDate": "2025-09-01"
-  },
-  {
-    "id": "vamana-jayanti",
-    "key": "vamana-jayanti-2025-2025-09-04",
-    "year": 2025,
-    "title": {
-      "mr": "वामन जयंती"
-    },
-    "message": {
-      "mr": "भगवान वामन अवताराचा जन्मोत्सव"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/vamana-jayanti",
-    "startDate": "2025-09-04",
-    "endDate": "2025-09-04",
-    "showFromDate": "2025-09-02"
-  },
-  {
-    "id": "dwadashi-day-9",
-    "key": "dwadashi-day-9-2025-2025-09-04",
-    "year": 2025,
-    "title": {
-      "mr": "गोवत्स द्वादशी"
-    },
-    "message": {
-      "mr": "गाय-बछडा पूजन आणि धेनू व्रत"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/govatsa-dwadashi",
-    "startDate": "2025-09-04",
-    "endDate": "2025-09-04",
-    "showFromDate": "2025-09-02"
-  },
-  {
-    "id": "pradosham-shukla",
-    "key": "pradosham-shukla-2025-2025-09-05",
-    "year": 2025,
-    "title": {
-      "mr": "शुक्ल प्रदोष व्रत"
-    },
-    "message": {
-      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/शास्त्रार्थ",
-    "startDate": "2025-09-05",
-    "endDate": "2025-09-05",
-    "showFromDate": "2025-09-03"
-  },
-  {
-    "id": "anant-chaturdashi-day-10",
-    "key": "anant-chaturdashi-day-10-2025-2025-09-05",
-    "year": 2025,
-    "title": {
-      "mr": "अनंत चतुर्दशी"
-    },
-    "message": {
-      "mr": "अनंत सूत्र बांधणे आणि विष्णू पूजा"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/anant-chaturdashi",
-    "startDate": "2025-09-05",
-    "endDate": "2025-09-05",
-    "showFromDate": "2025-09-03"
-  },
-  {
-    "id": "anant-chaturdashi",
-    "key": "anant-chaturdashi-2025-2025-09-06",
-    "year": 2025,
-    "title": {
-      "mr": "अनंत चतुर्दशी"
-    },
-    "message": {
-      "mr": "अनंतसूत्र बांधणे आणि विष्णू पूजा"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/anant-chaturdashi",
-    "startDate": "2025-09-06",
-    "endDate": "2025-09-06",
-    "showFromDate": "2025-09-04"
-  },
-  {
-    "id": "pitru-paksha",
-    "title": {
-      "mr": "पितृपक्ष"
-    },
-    "message": {
-      "mr": "आरंभ"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/pitrupaksha",
-    "startRule": {
-      "masa": "Bhadrapada",
-      "paksha": "Krishna",
-      "tithi": "Pratipada"
-    },
-    "endRule": {
-      "masa": "Bhadrapada",
-      "paksha": "Krishna",
-      "tithi": "Amavasya"
-    },
-    "key": "pitru-paksha-2025",
-    "year": 2025,
-    "startDate": "2025-09-08",
-    "endDate": "2025-09-21",
-    "showFromDate": "2025-09-06"
-  },
-  {
-    "id": "purnima",
-    "key": "purnima-2025-2025-09-08",
-    "year": 2025,
-    "title": {
-      "mr": "पौर्णिमा"
-    },
-    "message": {
-      "mr": "पौर्णिमा उत्सव व विशेष पूजा"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/शास्त्रार्थ",
-    "startDate": "2025-09-08",
-    "endDate": "2025-09-08",
-    "showFromDate": "2025-09-06"
-  },
-  {
-    "id": "sankashti-chaturthi",
-    "key": "sankashti-chaturthi-2025-2025-09-11",
-    "year": 2025,
-    "title": {
-      "mr": "संकष्टी चतुर्थी"
-    },
-    "message": {
-      "mr": "गणेश उपवास व चंद्रदर्शनपूर्व पूजन"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/Sankashti-Chaturthi",
-    "startDate": "2025-09-11",
-    "endDate": "2025-09-11",
-    "showFromDate": "2025-09-09"
-  },
-  {
-    "id": "indira-ekadashi",
-    "key": "indira-ekadashi-2025-2025-09-17",
-    "year": 2025,
-    "title": {
-      "mr": "इंदिरा एकादशी"
-    },
-    "message": {
-      "mr": "पितरांची शांति व विष्णू उपवास"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/indira-ekadashi",
-    "startDate": "2025-09-17",
-    "endDate": "2025-09-17",
-    "showFromDate": "2025-09-15"
-  },
-  {
-    "id": "pradosham-krishna",
-    "key": "pradosham-krishna-2025-2025-09-19",
-    "year": 2025,
-    "title": {
-      "mr": "कृष्ण प्रदोष व्रत"
-    },
-    "message": {
-      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/शास्त्रार्थ",
-    "startDate": "2025-09-19",
-    "endDate": "2025-09-19",
-    "showFromDate": "2025-09-17"
-  },
-  {
-    "id": "sharad-navaratri",
-    "title": {
-      "mr": "शारदीय नवरात्र"
-    },
-    "message": {
-      "mr": "आरंभ"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/sharad-navaratri",
-    "startRule": {
-      "festival": "Navaratri Ghatasthapana"
-    },
-    "endRule": {
-      "masa": "Ashwina",
-      "paksha": "Shukla",
-      "tithi": "Dashami"
-    },
-    "key": "sharad-navaratri-2025",
-    "year": 2025,
-    "startDate": "2025-09-22",
-    "endDate": "2025-10-02",
-    "showFromDate": "2025-09-20"
-  },
-  {
-    "id": "navaratri-ghatasthapana",
-    "key": "navaratri-ghatasthapana-2025-2025-09-22",
-    "year": 2025,
-    "title": {
-      "mr": "शारदीय नवरात्र"
-    },
-    "message": {
-      "mr": "घटस्थापना, देवी पूजन आणि नवरात्र आरंभ"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/sharad-navaratri",
-    "startDate": "2025-09-22",
-    "endDate": "2025-09-22",
-    "showFromDate": "2025-09-20"
-  },
-  {
-    "id": "vinayaka-chaturthi",
-    "key": "vinayaka-chaturthi-2025-2025-09-26",
-    "year": 2025,
-    "title": {
-      "mr": "चतुर्थी व्रत"
-    },
-    "message": {
-      "mr": "गणेश पूजन व चतुर्थी व्रत"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/चतुर्थी-व्रते",
-    "startDate": "2025-09-26",
-    "endDate": "2025-09-26",
-    "showFromDate": "2025-09-24"
-  },
-  {
-    "id": "panchami-day-5",
-    "key": "panchami-day-5-2025-2025-09-27",
-    "year": 2025,
-    "title": {
-      "mr": "नागपंचमी"
-    },
-    "message": {
-      "mr": "नागदेवतेची पूजा आणि क्षीर-फुले अर्पण"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/nag-panchami",
-    "startDate": "2025-09-27",
-    "endDate": "2025-09-27",
-    "showFromDate": "2025-09-25"
-  },
-  {
-    "id": "shashthi-day-6",
-    "key": "shashthi-day-6-2025-2025-09-28",
-    "year": 2025,
-    "title": {
-      "mr": "चंपा षष्ठी"
-    },
-    "message": {
-      "mr": "खांडोबा/मार्तंडभैरव षष्ठी पूजा"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/champa-shashthi",
-    "startDate": "2025-09-28",
-    "endDate": "2025-09-28",
-    "showFromDate": "2025-09-26"
-  },
-  {
-    "id": "saptami-day-7",
-    "key": "saptami-day-7-2025-2025-09-29",
-    "year": 2025,
-    "title": {
-      "mr": "रथसप्तमी"
-    },
-    "message": {
-      "mr": "सूर्यपूजन, स्नानदान आणि रथारूढ सूर्य स्मरण"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/ratha-saptami",
-    "startDate": "2025-09-29",
-    "endDate": "2025-09-29",
-    "showFromDate": "2025-09-27"
-  },
-  {
-    "id": "papankusha-ekadashi",
-    "key": "papankusha-ekadashi-2025-2025-10-03",
-    "year": 2025,
-    "title": {
-      "mr": "पापांकुशा एकादशी"
-    },
-    "message": {
-      "mr": "पापांपासून मुक्तीसाठी विष्णू पूजन"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/papankusha-ekadashi",
-    "startDate": "2025-10-03",
-    "endDate": "2025-10-03",
-    "showFromDate": "2025-10-01"
-  },
-  {
-    "id": "pradosham-shukla",
-    "key": "pradosham-shukla-2025-2025-10-05",
-    "year": 2025,
-    "title": {
-      "mr": "शुक्ल प्रदोष व्रत"
-    },
-    "message": {
-      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/शास्त्रार्थ",
-    "startDate": "2025-10-05",
-    "endDate": "2025-10-05",
-    "showFromDate": "2025-10-03"
-  },
-  {
-    "id": "sankashti-chaturthi",
-    "key": "sankashti-chaturthi-2025-2025-10-10",
-    "year": 2025,
-    "title": {
-      "mr": "संकष्टी चतुर्थी"
-    },
-    "message": {
-      "mr": "गणेश उपवास व चंद्रदर्शनपूर्व पूजन"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/Sankashti-Chaturthi",
-    "startDate": "2025-10-10",
-    "endDate": "2025-10-10",
-    "showFromDate": "2025-10-08"
-  },
-  {
-    "id": "rama-ekadashi",
-    "key": "rama-ekadashi-2025-2025-10-17",
-    "year": 2025,
-    "title": {
-      "mr": "रमा एकादशी"
-    },
-    "message": {
-      "mr": "विष्णू पूजन व एकादशी उपवास"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/rama-ekadashi",
-    "startDate": "2025-10-17",
-    "endDate": "2025-10-17",
-    "showFromDate": "2025-10-15"
-  },
-  {
-    "id": "dhanteras-dhanatrayodashi",
-    "key": "dhanteras-dhanatrayodashi-2025-2025-10-18",
-    "year": 2025,
-    "title": {
-      "mr": "धनत्रयोदशी"
-    },
-    "message": {
-      "mr": "धन्वंतरी पूजा, लक्ष्मी पूजन व धातूखरेदी"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/deepavali",
-    "startDate": "2025-10-18",
-    "endDate": "2025-10-18",
-    "showFromDate": "2025-10-16"
-  },
-  {
-    "id": "pradosham-krishna",
-    "key": "pradosham-krishna-2025-2025-10-19",
-    "year": 2025,
-    "title": {
-      "mr": "कृष्ण प्रदोष व्रत"
-    },
-    "message": {
-      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/शास्त्रार्थ",
-    "startDate": "2025-10-19",
-    "endDate": "2025-10-19",
-    "showFromDate": "2025-10-17"
-  },
-  {
-    "id": "naraka-chaturdashi-choti-diwali",
-    "key": "naraka-chaturdashi-choti-diwali-2025-2025-10-20",
-    "year": 2025,
-    "title": {
-      "mr": "नरक चतुर्दशी"
-    },
-    "message": {
-      "mr": "अभ्यंग स्नान, दिव्यांची प्रज्वलना व दीपावलीपूर्व कृत्ये"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/deepavali",
-    "startDate": "2025-10-20",
-    "endDate": "2025-10-20",
-    "showFromDate": "2025-10-18"
-  },
-  {
-    "id": "diwali-lakshmi-puja",
-    "key": "diwali-lakshmi-puja-2025-2025-10-20",
-    "year": 2025,
-    "title": {
-      "mr": "दिवाळी / लक्ष्मीपूजन"
-    },
-    "message": {
-      "mr": "लक्ष्मी-गणेश पूजन, दिवे व मिठाईचे आदानप्रदान"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/deepavali",
-    "startDate": "2025-10-20",
-    "endDate": "2025-10-20",
-    "showFromDate": "2025-10-18"
-  },
-  {
-    "id": "govardhan-puja",
-    "key": "govardhan-puja-2025-2025-10-22",
-    "year": 2025,
-    "title": {
-      "mr": "गोवर्धन पूजा"
-    },
-    "message": {
-      "mr": "गोवर्धन महाराज आणि अन्नकूट पूजा"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/govardhan-puja",
-    "startDate": "2025-10-22",
-    "endDate": "2025-10-22",
-    "showFromDate": "2025-10-20"
-  },
-  {
-    "id": "bali-pratipada",
-    "key": "bali-pratipada-2025-2025-10-22",
-    "year": 2025,
-    "title": {
-      "mr": "बलिप्रतिपदा"
-    },
-    "message": {
-      "mr": "राजा बलीची पूजा व पाडवा नववर्षाचा उत्सव"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/deepavali",
-    "startDate": "2025-10-22",
-    "endDate": "2025-10-22",
-    "showFromDate": "2025-10-20"
-  },
-  {
-    "id": "bhai-dooj-yama-dwitiya",
-    "key": "bhai-dooj-yama-dwitiya-2025-2025-10-23",
-    "year": 2025,
-    "title": {
-      "mr": "भाऊबीज"
-    },
-    "message": {
-      "mr": "भाऊ-बहिणीचा प्रेम दिवस व यम द्वितीयाची पूजा"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/deepavali",
-    "startDate": "2025-10-23",
-    "endDate": "2025-10-23",
-    "showFromDate": "2025-10-21"
-  },
-  {
-    "id": "vinayaka-chaturthi",
-    "key": "vinayaka-chaturthi-2025-2025-10-25",
-    "year": 2025,
-    "title": {
-      "mr": "चतुर्थी व्रत"
-    },
-    "message": {
-      "mr": "गणेश पूजन व चतुर्थी व्रत"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/चतुर्थी-व्रते",
-    "startDate": "2025-10-25",
-    "endDate": "2025-10-25",
-    "showFromDate": "2025-10-23"
-  },
-  {
-    "id": "devutthana-ekadashi-prabodhini",
-    "key": "devutthana-ekadashi-prabodhini-2025-2025-11-02",
-    "year": 2025,
-    "title": {
-      "mr": "प्रबोधिनी एकादशी"
-    },
-    "message": {
-      "mr": "विष्णू जागरण आणि तुलसीविवाह पूर्वव्रत"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/prabodhini-ekadashi",
-    "startDate": "2025-11-02",
-    "endDate": "2025-11-02",
-    "showFromDate": "2025-10-31"
-  },
-  {
-    "id": "pradosham-shukla",
-    "key": "pradosham-shukla-2025-2025-11-03",
-    "year": 2025,
-    "title": {
-      "mr": "शुक्ल प्रदोष व्रत"
-    },
-    "message": {
-      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/शास्त्रार्थ",
-    "startDate": "2025-11-03",
-    "endDate": "2025-11-03",
-    "showFromDate": "2025-11-01"
-  },
-  {
-    "id": "purnima",
-    "key": "purnima-2025-2025-11-06",
-    "year": 2025,
-    "title": {
-      "mr": "पौर्णिमा"
-    },
-    "message": {
-      "mr": "पौर्णिमा उत्सव व विशेष पूजा"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/शास्त्रार्थ",
-    "startDate": "2025-11-06",
-    "endDate": "2025-11-06",
-    "showFromDate": "2025-11-04"
-  },
-  {
-    "id": "sankashti-chaturthi",
-    "key": "sankashti-chaturthi-2025-2025-11-08",
-    "year": 2025,
-    "title": {
-      "mr": "संकष्टी चतुर्थी"
-    },
-    "message": {
-      "mr": "गणेश उपवास व चंद्रदर्शनपूर्व पूजन"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/Sankashti-Chaturthi",
-    "startDate": "2025-11-08",
-    "endDate": "2025-11-08",
-    "showFromDate": "2025-11-06"
-  },
-  {
-    "id": "utpanna-ekadashi",
-    "key": "utpanna-ekadashi-2025-2025-11-15",
-    "year": 2025,
-    "title": {
-      "mr": "उत्पन्ना एकादशी"
-    },
-    "message": {
-      "mr": "एकादशी व्रताची सुरुवात व विष्णू पूजन"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/utpanna-ekadashi",
-    "startDate": "2025-11-15",
-    "endDate": "2025-11-15",
-    "showFromDate": "2025-11-13"
-  },
-  {
-    "id": "pradosham-krishna",
-    "key": "pradosham-krishna-2025-2025-11-17",
-    "year": 2025,
-    "title": {
-      "mr": "कृष्ण प्रदोष व्रत"
-    },
-    "message": {
-      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/शास्त्रार्थ",
-    "startDate": "2025-11-17",
-    "endDate": "2025-11-17",
-    "showFromDate": "2025-11-15"
-  },
-  {
-    "id": "vinayaka-chaturthi",
-    "key": "vinayaka-chaturthi-2025-2025-11-24",
-    "year": 2025,
-    "title": {
-      "mr": "चतुर्थी व्रत"
-    },
-    "message": {
-      "mr": "गणेश पूजन व चतुर्थी व्रत"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/चतुर्थी-व्रते",
-    "startDate": "2025-11-24",
-    "endDate": "2025-11-24",
-    "showFromDate": "2025-11-22"
-  },
-  {
-    "id": "mokshada-ekadashi",
-    "key": "mokshada-ekadashi-2025-2025-12-01",
-    "year": 2025,
-    "title": {
-      "mr": "मोक्षदा एकादशी"
-    },
-    "message": {
-      "mr": "गीता जयंतीच्या निमित्ताने विष्णू उपवास"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/mokshada-ekadashi",
-    "startDate": "2025-12-01",
-    "endDate": "2025-12-01",
-    "showFromDate": "2025-11-29"
-  },
-  {
-    "id": "pradosham-shukla",
-    "key": "pradosham-shukla-2025-2025-12-03",
-    "year": 2025,
-    "title": {
-      "mr": "शुक्ल प्रदोष व्रत"
-    },
-    "message": {
-      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/शास्त्रार्थ",
-    "startDate": "2025-12-03",
-    "endDate": "2025-12-03",
-    "showFromDate": "2025-12-01"
-  },
-  {
-    "id": "purnima",
-    "key": "purnima-2025-2025-12-05",
-    "year": 2025,
-    "title": {
-      "mr": "पौर्णिमा"
-    },
-    "message": {
-      "mr": "पौर्णिमा उत्सव व विशेष पूजा"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/शास्त्रार्थ",
-    "startDate": "2025-12-05",
-    "endDate": "2025-12-05",
-    "showFromDate": "2025-12-03"
-  },
-  {
-    "id": "sankashti-chaturthi",
-    "key": "sankashti-chaturthi-2025-2025-12-08",
-    "year": 2025,
-    "title": {
-      "mr": "संकष्टी चतुर्थी"
-    },
-    "message": {
-      "mr": "गणेश उपवास व चंद्रदर्शनपूर्व पूजन"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/Sankashti-Chaturthi",
-    "startDate": "2025-12-08",
-    "endDate": "2025-12-08",
-    "showFromDate": "2025-12-06"
-  },
-  {
-    "id": "saphala-ekadashi",
-    "key": "saphala-ekadashi-2025-2025-12-15",
-    "year": 2025,
-    "title": {
-      "mr": "सफला एकादशी"
-    },
-    "message": {
-      "mr": "सफलतेकरिता विष्णू पूजन व उपवास"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/saphala-ekadashi",
-    "startDate": "2025-12-15",
-    "endDate": "2025-12-15",
-    "showFromDate": "2025-12-13"
-  },
-  {
-    "id": "pradosham-krishna",
-    "key": "pradosham-krishna-2025-2025-12-17",
-    "year": 2025,
-    "title": {
-      "mr": "कृष्ण प्रदोष व्रत"
-    },
-    "message": {
-      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/शास्त्रार्थ",
-    "startDate": "2025-12-17",
-    "endDate": "2025-12-17",
-    "showFromDate": "2025-12-15"
-  },
-  {
-    "id": "vinayaka-chaturthi",
-    "key": "vinayaka-chaturthi-2025-2025-12-24",
-    "year": 2025,
-    "title": {
-      "mr": "चतुर्थी व्रत"
-    },
-    "message": {
-      "mr": "गणेश पूजन व चतुर्थी व्रत"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/चतुर्थी-व्रते",
-    "startDate": "2025-12-24",
-    "endDate": "2025-12-24",
-    "showFromDate": "2025-12-22"
-  },
-  {
-    "id": "pausha-putrada-ekadashi",
-    "key": "pausha-putrada-ekadashi-2025-2025-12-30",
-    "year": 2025,
-    "title": {
-      "mr": "एकादशी व्रत"
-    },
-    "message": {
-      "mr": "विष्णू पूजन व एकादशी उपवास"
-    },
-    "linkLabel": {
-      "mr": "माहिती पहा"
-    },
-    "href": "/category/एकादशी-व्रते-व-संबंधित-उत्सव",
-    "startDate": "2025-12-30",
-    "endDate": "2025-12-30",
-    "showFromDate": "2025-12-28"
-  },
-  {
     "id": "pradosham-shukla",
     "key": "pradosham-shukla-2026-2026-01-01",
     "year": 2026,
@@ -6676,5 +4480,2255 @@
     "startDate": "2027-12-25",
     "endDate": "2027-12-25",
     "showFromDate": "2027-12-23"
+  },
+  {
+    "id": "vinayaka-chaturthi",
+    "key": "vinayaka-chaturthi-2028-2028-01-01",
+    "year": 2028,
+    "title": {
+      "mr": "चतुर्थी व्रत"
+    },
+    "message": {
+      "mr": "गणेश पूजन व चतुर्थी व्रत"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/चतुर्थी-व्रते",
+    "startDate": "2028-01-01",
+    "endDate": "2028-01-01",
+    "showFromDate": "2027-12-30"
+  },
+  {
+    "id": "pausha-putrada-ekadashi",
+    "key": "pausha-putrada-ekadashi-2028-2028-01-08",
+    "year": 2028,
+    "title": {
+      "mr": "एकादशी व्रत"
+    },
+    "message": {
+      "mr": "विष्णू पूजन व एकादशी उपवास"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/एकादशी-व्रते-व-संबंधित-उत्सव",
+    "startDate": "2028-01-08",
+    "endDate": "2028-01-08",
+    "showFromDate": "2028-01-06"
+  },
+  {
+    "id": "pradosham-shukla",
+    "key": "pradosham-shukla-2028-2028-01-10",
+    "year": 2028,
+    "title": {
+      "mr": "शुक्ल प्रदोष व्रत"
+    },
+    "message": {
+      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/शास्त्रार्थ",
+    "startDate": "2028-01-10",
+    "endDate": "2028-01-10",
+    "showFromDate": "2028-01-08"
+  },
+  {
+    "id": "sankashti-chaturthi",
+    "key": "sankashti-chaturthi-2028-2028-01-15",
+    "year": 2028,
+    "title": {
+      "mr": "संकष्टी चतुर्थी"
+    },
+    "message": {
+      "mr": "गणेश उपवास व चंद्रदर्शनपूर्व पूजन"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/Sankashti-Chaturthi",
+    "startDate": "2028-01-15",
+    "endDate": "2028-01-15",
+    "showFromDate": "2028-01-13"
+  },
+  {
+    "id": "makar-sankranti",
+    "key": "makar-sankranti-2028-2028-01-15",
+    "year": 2028,
+    "title": {
+      "mr": "मकर संक्रांति"
+    },
+    "message": {
+      "mr": "सूर्याचे उत्तरायण आणि तिळगुळदानाची संक्रांति"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/शास्त्रार्थ",
+    "startDate": "2028-01-15",
+    "endDate": "2028-01-15",
+    "showFromDate": "2028-01-13"
+  },
+  {
+    "id": "shattila-ekadashi",
+    "key": "shattila-ekadashi-2028-2028-01-22",
+    "year": 2028,
+    "title": {
+      "mr": "षट्तिला एकादशी"
+    },
+    "message": {
+      "mr": "तिळदान व विष्णू उपवास"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/shattila-ekadashi",
+    "startDate": "2028-01-22",
+    "endDate": "2028-01-22",
+    "showFromDate": "2028-01-20"
+  },
+  {
+    "id": "pradosham-krishna",
+    "key": "pradosham-krishna-2028-2028-01-24",
+    "year": 2028,
+    "title": {
+      "mr": "कृष्ण प्रदोष व्रत"
+    },
+    "message": {
+      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/शास्त्रार्थ",
+    "startDate": "2028-01-24",
+    "endDate": "2028-01-24",
+    "showFromDate": "2028-01-22"
+  },
+  {
+    "id": "vinayaka-chaturthi",
+    "key": "vinayaka-chaturthi-2028-2028-01-30",
+    "year": 2028,
+    "title": {
+      "mr": "चतुर्थी व्रत"
+    },
+    "message": {
+      "mr": "गणेश पूजन व चतुर्थी व्रत"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/चतुर्थी-व्रते",
+    "startDate": "2028-01-30",
+    "endDate": "2028-01-30",
+    "showFromDate": "2028-01-28"
+  },
+  {
+    "id": "vasant-panchami-shri-panchami",
+    "key": "vasant-panchami-shri-panchami-2028-2028-02-01",
+    "year": 2028,
+    "title": {
+      "mr": "वसंत पंचमी"
+    },
+    "message": {
+      "mr": "सरस्वती पूजन, विद्याभ्यास आणि पीत वस्त्र"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/vasant-panchami",
+    "startDate": "2028-02-01",
+    "endDate": "2028-02-01",
+    "showFromDate": "2028-01-30"
+  },
+  {
+    "id": "shukla-chaturthi",
+    "key": "shukla-chaturthi-2028-2028-02-01",
+    "year": 2028,
+    "title": {
+      "mr": "शुक्ल चतुर्थी"
+    },
+    "message": {
+      "mr": "गणेश पूजन व चतुर्थी व्रत"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/चतुर्थी-व्रते",
+    "startDate": "2028-02-01",
+    "endDate": "2028-02-01",
+    "showFromDate": "2028-01-30"
+  },
+  {
+    "id": "jaya-ekadashi",
+    "key": "jaya-ekadashi-2028-2028-02-07",
+    "year": 2028,
+    "title": {
+      "mr": "जय एकादशी"
+    },
+    "message": {
+      "mr": "विष्णू पूजन व एकादशी उपवास"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/jaya-ekadashi",
+    "startDate": "2028-02-07",
+    "endDate": "2028-02-07",
+    "showFromDate": "2028-02-05"
+  },
+  {
+    "id": "pradosham-shukla",
+    "key": "pradosham-shukla-2028-2028-02-08",
+    "year": 2028,
+    "title": {
+      "mr": "शुक्ल प्रदोष व्रत"
+    },
+    "message": {
+      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/शास्त्रार्थ",
+    "startDate": "2028-02-08",
+    "endDate": "2028-02-08",
+    "showFromDate": "2028-02-06"
+  },
+  {
+    "id": "purnima",
+    "key": "purnima-2028-2028-02-11",
+    "year": 2028,
+    "title": {
+      "mr": "पौर्णिमा"
+    },
+    "message": {
+      "mr": "पौर्णिमा उत्सव व विशेष पूजा"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/शास्त्रार्थ",
+    "startDate": "2028-02-11",
+    "endDate": "2028-02-11",
+    "showFromDate": "2028-02-09"
+  },
+  {
+    "id": "sankashti-chaturthi",
+    "key": "sankashti-chaturthi-2028-2028-02-13",
+    "year": 2028,
+    "title": {
+      "mr": "संकष्टी चतुर्थी"
+    },
+    "message": {
+      "mr": "गणेश उपवास व चंद्रदर्शनपूर्व पूजन"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/Sankashti-Chaturthi",
+    "startDate": "2028-02-13",
+    "endDate": "2028-02-13",
+    "showFromDate": "2028-02-11"
+  },
+  {
+    "id": "vijaya-ekadashi",
+    "key": "vijaya-ekadashi-2028-2028-02-20",
+    "year": 2028,
+    "title": {
+      "mr": "विजया एकादशी"
+    },
+    "message": {
+      "mr": "विजयप्राप्तीसाठी विष्णू उपवास"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/vijaya-ekadashi",
+    "startDate": "2028-02-20",
+    "endDate": "2028-02-20",
+    "showFromDate": "2028-02-18"
+  },
+  {
+    "id": "ekadashi-parana",
+    "key": "ekadashi-parana-2028-2028-02-22",
+    "year": 2028,
+    "title": {
+      "mr": "एकादशी व्रत"
+    },
+    "message": {
+      "mr": "विष्णू पूजन व एकादशी उपवास"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/एकादशी-व्रते-व-संबंधित-उत्सव",
+    "startDate": "2028-02-22",
+    "endDate": "2028-02-22",
+    "showFromDate": "2028-02-20"
+  },
+  {
+    "id": "pradosham-krishna",
+    "key": "pradosham-krishna-2028-2028-02-23",
+    "year": 2028,
+    "title": {
+      "mr": "कृष्ण प्रदोष व्रत"
+    },
+    "message": {
+      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/शास्त्रार्थ",
+    "startDate": "2028-02-23",
+    "endDate": "2028-02-23",
+    "showFromDate": "2028-02-21"
+  },
+  {
+    "id": "maha-shivaratri",
+    "key": "maha-shivaratri-2028-2028-02-23",
+    "year": 2028,
+    "title": {
+      "mr": "महाशिवरात्रि"
+    },
+    "message": {
+      "mr": "रात्रभर शिवपूजन, बिल्वपत्र अर्पण व उपवास"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/maha-shivaratri",
+    "startDate": "2028-02-23",
+    "endDate": "2028-02-23",
+    "showFromDate": "2028-02-21"
+  },
+  {
+    "id": "vinayaka-chaturthi",
+    "key": "vinayaka-chaturthi-2028-2028-02-29",
+    "year": 2028,
+    "title": {
+      "mr": "चतुर्थी व्रत"
+    },
+    "message": {
+      "mr": "गणेश पूजन व चतुर्थी व्रत"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/चतुर्थी-व्रते",
+    "startDate": "2028-02-29",
+    "endDate": "2028-02-29",
+    "showFromDate": "2028-02-27"
+  },
+  {
+    "id": "amalaki-ekadashi",
+    "key": "amalaki-ekadashi-2028-2028-03-07",
+    "year": 2028,
+    "title": {
+      "mr": "आमलकी एकादशी"
+    },
+    "message": {
+      "mr": "आमलकी वृक्षपूजन व विष्णू पूजा"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/amalaki-ekadashi",
+    "startDate": "2028-03-07",
+    "endDate": "2028-03-07",
+    "showFromDate": "2028-03-05"
+  },
+  {
+    "id": "pradosham-shukla",
+    "key": "pradosham-shukla-2028-2028-03-09",
+    "year": 2028,
+    "title": {
+      "mr": "शुक्ल प्रदोष व्रत"
+    },
+    "message": {
+      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/शास्त्रार्थ",
+    "startDate": "2028-03-09",
+    "endDate": "2028-03-09",
+    "showFromDate": "2028-03-07"
+  },
+  {
+    "id": "purnima",
+    "key": "purnima-2028-2028-03-11",
+    "year": 2028,
+    "title": {
+      "mr": "पौर्णिमा"
+    },
+    "message": {
+      "mr": "पौर्णिमा उत्सव व विशेष पूजा"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/शास्त्रार्थ",
+    "startDate": "2028-03-11",
+    "endDate": "2028-03-11",
+    "showFromDate": "2028-03-09"
+  },
+  {
+    "id": "sankashti-chaturthi",
+    "key": "sankashti-chaturthi-2028-2028-03-14",
+    "year": 2028,
+    "title": {
+      "mr": "संकष्टी चतुर्थी"
+    },
+    "message": {
+      "mr": "गणेश उपवास व चंद्रदर्शनपूर्व पूजन"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/Sankashti-Chaturthi",
+    "startDate": "2028-03-14",
+    "endDate": "2028-03-14",
+    "showFromDate": "2028-03-12"
+  },
+  {
+    "id": "papmochani-ekadashi",
+    "key": "papmochani-ekadashi-2028-2028-03-21",
+    "year": 2028,
+    "title": {
+      "mr": "पापमोचनी एकादशी"
+    },
+    "message": {
+      "mr": "पापक्षालनार्थ विष्णू पूजन आणि उपवास"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/papamochani-ekadashi",
+    "startDate": "2028-03-21",
+    "endDate": "2028-03-21",
+    "showFromDate": "2028-03-19"
+  },
+  {
+    "id": "pradosham-krishna",
+    "key": "pradosham-krishna-2028-2028-03-23",
+    "year": 2028,
+    "title": {
+      "mr": "कृष्ण प्रदोष व्रत"
+    },
+    "message": {
+      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/शास्त्रार्थ",
+    "startDate": "2028-03-23",
+    "endDate": "2028-03-23",
+    "showFromDate": "2028-03-21"
+  },
+  {
+    "id": "vinayaka-chaturthi",
+    "key": "vinayaka-chaturthi-2028-2028-03-30",
+    "year": 2028,
+    "title": {
+      "mr": "चतुर्थी व्रत"
+    },
+    "message": {
+      "mr": "गणेश पूजन व चतुर्थी व्रत"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/चतुर्थी-व्रते",
+    "startDate": "2028-03-30",
+    "endDate": "2028-03-30",
+    "showFromDate": "2028-03-28"
+  },
+  {
+    "id": "rama-navami",
+    "key": "rama-navami-2028-2028-04-03",
+    "year": 2028,
+    "title": {
+      "mr": "राम नवमी"
+    },
+    "message": {
+      "mr": "श्रीराम जन्मोत्सव आणि मध्याह्न पूजा"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/ram-navami",
+    "startDate": "2028-04-03",
+    "endDate": "2028-04-03",
+    "showFromDate": "2028-04-01"
+  },
+  {
+    "id": "kamada-ekadashi",
+    "key": "kamada-ekadashi-2028-2028-04-05",
+    "year": 2028,
+    "title": {
+      "mr": "कामदा एकादशी"
+    },
+    "message": {
+      "mr": "कामनापूर्ति व विष्णू उपवासव्रत"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/kamada-ekadashi",
+    "startDate": "2028-04-05",
+    "endDate": "2028-04-05",
+    "showFromDate": "2028-04-03"
+  },
+  {
+    "id": "pradosham-shukla",
+    "key": "pradosham-shukla-2028-2028-04-07",
+    "year": 2028,
+    "title": {
+      "mr": "शुक्ल प्रदोष व्रत"
+    },
+    "message": {
+      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/शास्त्रार्थ",
+    "startDate": "2028-04-07",
+    "endDate": "2028-04-07",
+    "showFromDate": "2028-04-05"
+  },
+  {
+    "id": "purnima",
+    "key": "purnima-2028-2028-04-10",
+    "year": 2028,
+    "title": {
+      "mr": "पौर्णिमा"
+    },
+    "message": {
+      "mr": "पौर्णिमा उत्सव व विशेष पूजा"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/शास्त्रार्थ",
+    "startDate": "2028-04-10",
+    "endDate": "2028-04-10",
+    "showFromDate": "2028-04-08"
+  },
+  {
+    "id": "sankashti-chaturthi",
+    "key": "sankashti-chaturthi-2028-2028-04-13",
+    "year": 2028,
+    "title": {
+      "mr": "संकष्टी चतुर्थी"
+    },
+    "message": {
+      "mr": "गणेश उपवास व चंद्रदर्शनपूर्व पूजन"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/Sankashti-Chaturthi",
+    "startDate": "2028-04-13",
+    "endDate": "2028-04-13",
+    "showFromDate": "2028-04-11"
+  },
+  {
+    "id": "varuthini-ekadashi",
+    "key": "varuthini-ekadashi-2028-2028-04-20",
+    "year": 2028,
+    "title": {
+      "mr": "वरूथिनी एकादशी"
+    },
+    "message": {
+      "mr": "विष्णू व्रत आणि संरक्षणासाठी पूजा"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/varuthini-ekadashi",
+    "startDate": "2028-04-20",
+    "endDate": "2028-04-20",
+    "showFromDate": "2028-04-18"
+  },
+  {
+    "id": "pradosham-krishna",
+    "key": "pradosham-krishna-2028-2028-04-22",
+    "year": 2028,
+    "title": {
+      "mr": "कृष्ण प्रदोष व्रत"
+    },
+    "message": {
+      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/शास्त्रार्थ",
+    "startDate": "2028-04-22",
+    "endDate": "2028-04-22",
+    "showFromDate": "2028-04-20"
+  },
+  {
+    "id": "parashurama-jayanti",
+    "key": "parashurama-jayanti-2028-2028-04-27",
+    "year": 2028,
+    "title": {
+      "mr": "परशुराम जयंती"
+    },
+    "message": {
+      "mr": "भगवान परशुराम जन्मोत्सव व विष्णू पूजन"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/parashurama-jayanti",
+    "startDate": "2028-04-27",
+    "endDate": "2028-04-27",
+    "showFromDate": "2028-04-25"
+  },
+  {
+    "id": "vinayaka-chaturthi",
+    "key": "vinayaka-chaturthi-2028-2028-04-28",
+    "year": 2028,
+    "title": {
+      "mr": "चतुर्थी व्रत"
+    },
+    "message": {
+      "mr": "गणेश पूजन व चतुर्थी व्रत"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/चतुर्थी-व्रते",
+    "startDate": "2028-04-28",
+    "endDate": "2028-04-28",
+    "showFromDate": "2028-04-26"
+  },
+  {
+    "id": "mohini-ekadashi",
+    "key": "mohini-ekadashi-2028-2028-05-05",
+    "year": 2028,
+    "title": {
+      "mr": "मोहिनी एकादशी"
+    },
+    "message": {
+      "mr": "विष्णूच्या मोहीनी रूपाची पूजा व उपवास"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/mohini-ekadashi",
+    "startDate": "2028-05-05",
+    "endDate": "2028-05-05",
+    "showFromDate": "2028-05-03"
+  },
+  {
+    "id": "pradosham-shukla",
+    "key": "pradosham-shukla-2028-2028-05-07",
+    "year": 2028,
+    "title": {
+      "mr": "शुक्ल प्रदोष व्रत"
+    },
+    "message": {
+      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/शास्त्रार्थ",
+    "startDate": "2028-05-07",
+    "endDate": "2028-05-07",
+    "showFromDate": "2028-05-05"
+  },
+  {
+    "id": "narasimha-jayanti",
+    "key": "narasimha-jayanti-2028-2028-05-07",
+    "year": 2028,
+    "title": {
+      "mr": "नृसिंह जयंती"
+    },
+    "message": {
+      "mr": "भगवान नरसिंह अवताराची जयंती पूजा"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/narasimha-jayanti",
+    "startDate": "2028-05-07",
+    "endDate": "2028-05-07",
+    "showFromDate": "2028-05-05"
+  },
+  {
+    "id": "kurma-jayanti",
+    "key": "kurma-jayanti-2028-2028-05-08",
+    "year": 2028,
+    "title": {
+      "mr": "कूर्म जयंती"
+    },
+    "message": {
+      "mr": "भगवान कूर्म अवताराचा स्मरणोत्सव"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/kurma-jayanti",
+    "startDate": "2028-05-08",
+    "endDate": "2028-05-08",
+    "showFromDate": "2028-05-06"
+  },
+  {
+    "id": "purnima",
+    "key": "purnima-2028-2028-05-09",
+    "year": 2028,
+    "title": {
+      "mr": "पौर्णिमा"
+    },
+    "message": {
+      "mr": "पौर्णिमा उत्सव व विशेष पूजा"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/शास्त्रार्थ",
+    "startDate": "2028-05-09",
+    "endDate": "2028-05-09",
+    "showFromDate": "2028-05-07"
+  },
+  {
+    "id": "sankashti-chaturthi",
+    "key": "sankashti-chaturthi-2028-2028-05-12",
+    "year": 2028,
+    "title": {
+      "mr": "संकष्टी चतुर्थी"
+    },
+    "message": {
+      "mr": "गणेश उपवास व चंद्रदर्शनपूर्व पूजन"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/Sankashti-Chaturthi",
+    "startDate": "2028-05-12",
+    "endDate": "2028-05-12",
+    "showFromDate": "2028-05-10"
+  },
+  {
+    "id": "apara-ekadashi",
+    "key": "apara-ekadashi-2028-2028-05-20",
+    "year": 2028,
+    "title": {
+      "mr": "अपरा एकादशी"
+    },
+    "message": {
+      "mr": "पापक्षालनार्थ विष्णू उपवास"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/apara-ekadashi",
+    "startDate": "2028-05-20",
+    "endDate": "2028-05-20",
+    "showFromDate": "2028-05-18"
+  },
+  {
+    "id": "pradosham-krishna",
+    "key": "pradosham-krishna-2028-2028-05-22",
+    "year": 2028,
+    "title": {
+      "mr": "कृष्ण प्रदोष व्रत"
+    },
+    "message": {
+      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/शास्त्रार्थ",
+    "startDate": "2028-05-22",
+    "endDate": "2028-05-22",
+    "showFromDate": "2028-05-20"
+  },
+  {
+    "id": "vinayaka-chaturthi",
+    "key": "vinayaka-chaturthi-2028-2028-05-28",
+    "year": 2028,
+    "title": {
+      "mr": "चतुर्थी व्रत"
+    },
+    "message": {
+      "mr": "गणेश पूजन व चतुर्थी व्रत"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/चतुर्थी-व्रते",
+    "startDate": "2028-05-28",
+    "endDate": "2028-05-28",
+    "showFromDate": "2028-05-26"
+  },
+  {
+    "id": "nirjala-ekadashi",
+    "key": "nirjala-ekadashi-2028-2028-06-03",
+    "year": 2028,
+    "title": {
+      "mr": "निर्जला एकादशी"
+    },
+    "message": {
+      "mr": "जलमात्राविरहित कठोर विष्णू व्रत"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/nirjala-ekadashi",
+    "startDate": "2028-06-03",
+    "endDate": "2028-06-03",
+    "showFromDate": "2028-06-01"
+  },
+  {
+    "id": "pradosham-shukla",
+    "key": "pradosham-shukla-2028-2028-06-05",
+    "year": 2028,
+    "title": {
+      "mr": "शुक्ल प्रदोष व्रत"
+    },
+    "message": {
+      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/शास्त्रार्थ",
+    "startDate": "2028-06-05",
+    "endDate": "2028-06-05",
+    "showFromDate": "2028-06-03"
+  },
+  {
+    "id": "purnima",
+    "key": "purnima-2028-2028-06-08",
+    "year": 2028,
+    "title": {
+      "mr": "पौर्णिमा"
+    },
+    "message": {
+      "mr": "पौर्णिमा उत्सव व विशेष पूजा"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/शास्त्रार्थ",
+    "startDate": "2028-06-08",
+    "endDate": "2028-06-08",
+    "showFromDate": "2028-06-06"
+  },
+  {
+    "id": "sankashti-chaturthi",
+    "key": "sankashti-chaturthi-2028-2028-06-11",
+    "year": 2028,
+    "title": {
+      "mr": "संकष्टी चतुर्थी"
+    },
+    "message": {
+      "mr": "गणेश उपवास व चंद्रदर्शनपूर्व पूजन"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/Sankashti-Chaturthi",
+    "startDate": "2028-06-11",
+    "endDate": "2028-06-11",
+    "showFromDate": "2028-06-09"
+  },
+  {
+    "id": "yogini-ekadashi",
+    "key": "yogini-ekadashi-2028-2028-06-18",
+    "year": 2028,
+    "title": {
+      "mr": "योगिनी एकादशी"
+    },
+    "message": {
+      "mr": "योगिनी व्रत व विष्णू उपवास"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/yogini-ekadashi",
+    "startDate": "2028-06-18",
+    "endDate": "2028-06-18",
+    "showFromDate": "2028-06-16"
+  },
+  {
+    "id": "pradosham-krishna",
+    "key": "pradosham-krishna-2028-2028-06-20",
+    "year": 2028,
+    "title": {
+      "mr": "कृष्ण प्रदोष व्रत"
+    },
+    "message": {
+      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/शास्त्रार्थ",
+    "startDate": "2028-06-20",
+    "endDate": "2028-06-20",
+    "showFromDate": "2028-06-18"
+  },
+  {
+    "id": "vat-savitri-vrat",
+    "key": "vat-savitri-vrat-2028-2028-06-22",
+    "year": 2028,
+    "title": {
+      "mr": "वट सावित्री व्रत"
+    },
+    "message": {
+      "mr": "वटवृक्ष पूजा आणि सावित्री-सत्यवान कथा"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/vat-savitri-vrat",
+    "startDate": "2028-06-22",
+    "endDate": "2028-06-22",
+    "showFromDate": "2028-06-20"
+  },
+  {
+    "id": "vinayaka-chaturthi",
+    "key": "vinayaka-chaturthi-2028-2028-06-26",
+    "year": 2028,
+    "title": {
+      "mr": "चतुर्थी व्रत"
+    },
+    "message": {
+      "mr": "गणेश पूजन व चतुर्थी व्रत"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/चतुर्थी-व्रते",
+    "startDate": "2028-06-26",
+    "endDate": "2028-06-26",
+    "showFromDate": "2028-06-24"
+  },
+  {
+    "id": "devshayani-ekadashi",
+    "key": "devshayani-ekadashi-2028-2028-07-02",
+    "year": 2028,
+    "title": {
+      "mr": "देवशयनी एकादशी"
+    },
+    "message": {
+      "mr": "चातुर्मास्याची सुरुवात आणि विष्णू उपवास"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/devshayani-ekadashi",
+    "startDate": "2028-07-02",
+    "endDate": "2028-07-02",
+    "showFromDate": "2028-06-30"
+  },
+  {
+    "id": "pradosham-shukla",
+    "key": "pradosham-shukla-2028-2028-07-04",
+    "year": 2028,
+    "title": {
+      "mr": "शुक्ल प्रदोष व्रत"
+    },
+    "message": {
+      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/शास्त्रार्थ",
+    "startDate": "2028-07-04",
+    "endDate": "2028-07-04",
+    "showFromDate": "2028-07-02"
+  },
+  {
+    "id": "purnima",
+    "key": "purnima-2028-2028-07-07",
+    "year": 2028,
+    "title": {
+      "mr": "पौर्णिमा"
+    },
+    "message": {
+      "mr": "पौर्णिमा उत्सव व विशेष पूजा"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/शास्त्रार्थ",
+    "startDate": "2028-07-07",
+    "endDate": "2028-07-07",
+    "showFromDate": "2028-07-05"
+  },
+  {
+    "id": "sankashti-chaturthi",
+    "key": "sankashti-chaturthi-2028-2028-07-10",
+    "year": 2028,
+    "title": {
+      "mr": "संकष्टी चतुर्थी"
+    },
+    "message": {
+      "mr": "गणेश उपवास व चंद्रदर्शनपूर्व पूजन"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/Sankashti-Chaturthi",
+    "startDate": "2028-07-10",
+    "endDate": "2028-07-10",
+    "showFromDate": "2028-07-08"
+  },
+  {
+    "id": "sankashti-chaturthi",
+    "key": "sankashti-chaturthi-2028-2028-07-12",
+    "year": 2028,
+    "title": {
+      "mr": "संकष्टी चतुर्थी"
+    },
+    "message": {
+      "mr": "चंद्रदर्शनपूर्वी गणेश उपवास व व्रत"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/Sankashti-Chaturthi",
+    "startDate": "2028-07-12",
+    "endDate": "2028-07-12",
+    "showFromDate": "2028-07-10"
+  },
+  {
+    "id": "kamika-ekadashi",
+    "key": "kamika-ekadashi-2028-2028-07-18",
+    "year": 2028,
+    "title": {
+      "mr": "कामिका एकादशी"
+    },
+    "message": {
+      "mr": "तुलसी पूजन व विष्णू उपवास"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/kamika-ekadashi",
+    "startDate": "2028-07-18",
+    "endDate": "2028-07-18",
+    "showFromDate": "2028-07-16"
+  },
+  {
+    "id": "pradosham-krishna",
+    "key": "pradosham-krishna-2028-2028-07-20",
+    "year": 2028,
+    "title": {
+      "mr": "कृष्ण प्रदोष व्रत"
+    },
+    "message": {
+      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/शास्त्रार्थ",
+    "startDate": "2028-07-20",
+    "endDate": "2028-07-20",
+    "showFromDate": "2028-07-18"
+  },
+  {
+    "id": "vinayaka-chaturthi",
+    "key": "vinayaka-chaturthi-2028-2028-07-25",
+    "year": 2028,
+    "title": {
+      "mr": "चतुर्थी व्रत"
+    },
+    "message": {
+      "mr": "गणेश पूजन व चतुर्थी व्रत"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/चतुर्थी-व्रते",
+    "startDate": "2028-07-25",
+    "endDate": "2028-07-25",
+    "showFromDate": "2028-07-23"
+  },
+  {
+    "id": "kalki-jayanti",
+    "key": "kalki-jayanti-2028-2028-07-27",
+    "year": 2028,
+    "title": {
+      "mr": "कल्कि जयंती"
+    },
+    "message": {
+      "mr": "भगवान कल्कि अवताराची स्मरण पूजा"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/kalki-jayanti",
+    "startDate": "2028-07-27",
+    "endDate": "2028-07-27",
+    "showFromDate": "2028-07-25"
+  },
+  {
+    "id": "shravana-putrada-ekadashi",
+    "key": "shravana-putrada-ekadashi-2028-2028-08-01",
+    "year": 2028,
+    "title": {
+      "mr": "एकादशी व्रत"
+    },
+    "message": {
+      "mr": "विष्णू पूजन व एकादशी उपवास"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/एकादशी-व्रते-व-संबंधित-उत्सव",
+    "startDate": "2028-08-01",
+    "endDate": "2028-08-01",
+    "showFromDate": "2028-07-30"
+  },
+  {
+    "id": "pradosham-shukla",
+    "key": "pradosham-shukla-2028-2028-08-03",
+    "year": 2028,
+    "title": {
+      "mr": "शुक्ल प्रदोष व्रत"
+    },
+    "message": {
+      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/शास्त्रार्थ",
+    "startDate": "2028-08-03",
+    "endDate": "2028-08-03",
+    "showFromDate": "2028-08-01"
+  },
+  {
+    "id": "raksha-bandhan",
+    "key": "raksha-bandhan-2028-2028-08-04",
+    "year": 2028,
+    "title": {
+      "mr": "रक्षाबंधन"
+    },
+    "message": {
+      "mr": "बहिणीची राखी व भावाचे संरक्षणासाठी संकल्प"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/raksha-bandhan",
+    "startDate": "2028-08-04",
+    "endDate": "2028-08-04",
+    "showFromDate": "2028-08-02"
+  },
+  {
+    "id": "purnima",
+    "key": "purnima-2028-2028-08-06",
+    "year": 2028,
+    "title": {
+      "mr": "पौर्णिमा"
+    },
+    "message": {
+      "mr": "पौर्णिमा उत्सव व विशेष पूजा"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/शास्त्रार्थ",
+    "startDate": "2028-08-06",
+    "endDate": "2028-08-06",
+    "showFromDate": "2028-08-04"
+  },
+  {
+    "id": "sankashti-chaturthi",
+    "key": "sankashti-chaturthi-2028-2028-08-09",
+    "year": 2028,
+    "title": {
+      "mr": "संकष्टी चतुर्थी"
+    },
+    "message": {
+      "mr": "गणेश उपवास व चंद्रदर्शनपूर्व पूजन"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/Sankashti-Chaturthi",
+    "startDate": "2028-08-09",
+    "endDate": "2028-08-09",
+    "showFromDate": "2028-08-07"
+  },
+  {
+    "id": "janmashtami-smarta",
+    "key": "janmashtami-smarta-2028-2028-08-13",
+    "year": 2028,
+    "title": {
+      "mr": "जन्माष्टमी"
+    },
+    "message": {
+      "mr": "श्रीकृष्ण जन्मोत्सव आणि मध्यरात्रि पूजन"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/janmashtami",
+    "startDate": "2028-08-13",
+    "endDate": "2028-08-13",
+    "showFromDate": "2028-08-11"
+  },
+  {
+    "id": "janmashtami-vaishnava",
+    "key": "janmashtami-vaishnava-2028-2028-08-13",
+    "year": 2028,
+    "title": {
+      "mr": "जन्माष्टमी"
+    },
+    "message": {
+      "mr": "श्रीकृष्ण जन्मोत्सव आणि मध्यरात्रि पूजन"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/janmashtami",
+    "startDate": "2028-08-13",
+    "endDate": "2028-08-13",
+    "showFromDate": "2028-08-11"
+  },
+  {
+    "id": "aja-ekadashi",
+    "key": "aja-ekadashi-2028-2028-08-16",
+    "year": 2028,
+    "title": {
+      "mr": "अजा एकादशी"
+    },
+    "message": {
+      "mr": "विष्णूंचे स्मरण व उपवासाचे व्रत"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/aja-ekadashi",
+    "startDate": "2028-08-16",
+    "endDate": "2028-08-16",
+    "showFromDate": "2028-08-14"
+  },
+  {
+    "id": "pradosham-krishna",
+    "key": "pradosham-krishna-2028-2028-08-18",
+    "year": 2028,
+    "title": {
+      "mr": "कृष्ण प्रदोष व्रत"
+    },
+    "message": {
+      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/शास्त्रार्थ",
+    "startDate": "2028-08-18",
+    "endDate": "2028-08-18",
+    "showFromDate": "2028-08-16"
+  },
+  {
+    "id": "hartalika-teej",
+    "key": "hartalika-teej-2028-2028-08-22",
+    "year": 2028,
+    "title": {
+      "mr": "हरितालिका तीज"
+    },
+    "message": {
+      "mr": "पार्वती पूजा, स्त्रीसौभाग्य व्रत आणि कथा"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/haritalika-vrat",
+    "startDate": "2028-08-22",
+    "endDate": "2028-08-22",
+    "showFromDate": "2028-08-20"
+  },
+  {
+    "id": "ganesh-chaturthi",
+    "key": "ganesh-chaturthi-2028-2028-08-23",
+    "year": 2028,
+    "title": {
+      "mr": "गणेश चतुर्थी"
+    },
+    "message": {
+      "mr": "श्रीगणेश स्थापना, पूजा आणि नैवैद्य"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/ganesh-chaturthi",
+    "startDate": "2028-08-23",
+    "endDate": "2028-08-23",
+    "showFromDate": "2028-08-21"
+  },
+  {
+    "id": "rishi-panchami",
+    "key": "rishi-panchami-2028-2028-08-24",
+    "year": 2028,
+    "title": {
+      "mr": "ऋषि पंचमी"
+    },
+    "message": {
+      "mr": "सप्तऋषींची पूजा व पंचमी स्नानव्रत"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/rishi-panchami",
+    "startDate": "2028-08-24",
+    "endDate": "2028-08-24",
+    "showFromDate": "2028-08-22"
+  },
+  {
+    "id": "shashthi-day-3",
+    "key": "shashthi-day-3-2028-2028-08-25",
+    "year": 2028,
+    "title": {
+      "mr": "चंपा षष्ठी"
+    },
+    "message": {
+      "mr": "खांडोबा/मार्तंडभैरव षष्ठी पूजा"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/champa-shashthi",
+    "startDate": "2028-08-25",
+    "endDate": "2028-08-25",
+    "showFromDate": "2028-08-23"
+  },
+  {
+    "id": "saptami-day-4",
+    "key": "saptami-day-4-2028-2028-08-26",
+    "year": 2028,
+    "title": {
+      "mr": "रथसप्तमी"
+    },
+    "message": {
+      "mr": "सूर्यपूजन, स्नानदान आणि रथारूढ सूर्य स्मरण"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/ratha-saptami",
+    "startDate": "2028-08-26",
+    "endDate": "2028-08-26",
+    "showFromDate": "2028-08-24"
+  },
+  {
+    "id": "ashtami-day-5",
+    "key": "ashtami-day-5-2028-2028-08-27",
+    "year": 2028,
+    "title": {
+      "mr": "भीष्माष्टमी"
+    },
+    "message": {
+      "mr": "भीष्मांचे तर्पण आणि जलदान"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/bhishma-ashtami",
+    "startDate": "2028-08-27",
+    "endDate": "2028-08-27",
+    "showFromDate": "2028-08-25"
+  },
+  {
+    "id": "navami-day-6",
+    "key": "navami-day-6-2028-2028-08-28",
+    "year": 2028,
+    "title": {
+      "mr": "राम नवमी"
+    },
+    "message": {
+      "mr": "श्रीराम जन्मोत्सव आणि मध्याह्न पूजा"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/ram-navami",
+    "startDate": "2028-08-28",
+    "endDate": "2028-08-28",
+    "showFromDate": "2028-08-26"
+  },
+  {
+    "id": "parsva-ekadashi-parivartini",
+    "key": "parsva-ekadashi-parivartini-2028-2028-08-30",
+    "year": 2028,
+    "title": {
+      "mr": "परिवर्तिनी एकादशी"
+    },
+    "message": {
+      "mr": "वामन/विष्णू योगनिद्रा पूजा आणि व्रत"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/parivartini-ekadashi",
+    "startDate": "2028-08-30",
+    "endDate": "2028-08-30",
+    "showFromDate": "2028-08-28"
+  },
+  {
+    "id": "vamana-jayanti",
+    "key": "vamana-jayanti-2028-2028-08-31",
+    "year": 2028,
+    "title": {
+      "mr": "वामन जयंती"
+    },
+    "message": {
+      "mr": "भगवान वामन अवताराचा जन्मोत्सव"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/vamana-jayanti",
+    "startDate": "2028-08-31",
+    "endDate": "2028-08-31",
+    "showFromDate": "2028-08-29"
+  },
+  {
+    "id": "dwadashi-day-9",
+    "key": "dwadashi-day-9-2028-2028-08-31",
+    "year": 2028,
+    "title": {
+      "mr": "गोवत्स द्वादशी"
+    },
+    "message": {
+      "mr": "गाय-बछडा पूजन आणि धेनू व्रत"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/govatsa-dwadashi",
+    "startDate": "2028-08-31",
+    "endDate": "2028-08-31",
+    "showFromDate": "2028-08-29"
+  },
+  {
+    "id": "pradosham-shukla",
+    "key": "pradosham-shukla-2028-2028-09-01",
+    "year": 2028,
+    "title": {
+      "mr": "शुक्ल प्रदोष व्रत"
+    },
+    "message": {
+      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/शास्त्रार्थ",
+    "startDate": "2028-09-01",
+    "endDate": "2028-09-01",
+    "showFromDate": "2028-08-30"
+  },
+  {
+    "id": "anant-chaturdashi-day-10",
+    "key": "anant-chaturdashi-day-10-2028-2028-09-01",
+    "year": 2028,
+    "title": {
+      "mr": "अनंत चतुर्दशी"
+    },
+    "message": {
+      "mr": "अनंत सूत्र बांधणे आणि विष्णू पूजा"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/anant-chaturdashi",
+    "startDate": "2028-09-01",
+    "endDate": "2028-09-01",
+    "showFromDate": "2028-08-30"
+  },
+  {
+    "id": "anant-chaturdashi",
+    "key": "anant-chaturdashi-2028-2028-09-02",
+    "year": 2028,
+    "title": {
+      "mr": "अनंत चतुर्दशी"
+    },
+    "message": {
+      "mr": "अनंतसूत्र बांधणे आणि विष्णू पूजा"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/anant-chaturdashi",
+    "startDate": "2028-09-02",
+    "endDate": "2028-09-02",
+    "showFromDate": "2028-08-31"
+  },
+  {
+    "id": "pitru-paksha",
+    "title": {
+      "mr": "पितृपक्ष"
+    },
+    "message": {
+      "mr": "आरंभ"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/pitrupaksha",
+    "startRule": {
+      "masa": "Bhadrapada",
+      "paksha": "Krishna",
+      "tithi": "Pratipada"
+    },
+    "endRule": {
+      "masa": "Bhadrapada",
+      "paksha": "Krishna",
+      "tithi": "Amavasya"
+    },
+    "key": "pitru-paksha-2028",
+    "year": 2028,
+    "startDate": "2028-09-04",
+    "endDate": "2028-09-18",
+    "showFromDate": "2028-09-02"
+  },
+  {
+    "id": "purnima",
+    "key": "purnima-2028-2028-09-04",
+    "year": 2028,
+    "title": {
+      "mr": "पौर्णिमा"
+    },
+    "message": {
+      "mr": "पौर्णिमा उत्सव व विशेष पूजा"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/शास्त्रार्थ",
+    "startDate": "2028-09-04",
+    "endDate": "2028-09-04",
+    "showFromDate": "2028-09-02"
+  },
+  {
+    "id": "sankashti-chaturthi",
+    "key": "sankashti-chaturthi-2028-2028-09-08",
+    "year": 2028,
+    "title": {
+      "mr": "संकष्टी चतुर्थी"
+    },
+    "message": {
+      "mr": "गणेश उपवास व चंद्रदर्शनपूर्व पूजन"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/Sankashti-Chaturthi",
+    "startDate": "2028-09-08",
+    "endDate": "2028-09-08",
+    "showFromDate": "2028-09-06"
+  },
+  {
+    "id": "indira-ekadashi",
+    "key": "indira-ekadashi-2028-2028-09-15",
+    "year": 2028,
+    "title": {
+      "mr": "इंदिरा एकादशी"
+    },
+    "message": {
+      "mr": "पितरांची शांति व विष्णू उपवास"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/indira-ekadashi",
+    "startDate": "2028-09-15",
+    "endDate": "2028-09-15",
+    "showFromDate": "2028-09-13"
+  },
+  {
+    "id": "pradosham-krishna",
+    "key": "pradosham-krishna-2028-2028-09-17",
+    "year": 2028,
+    "title": {
+      "mr": "कृष्ण प्रदोष व्रत"
+    },
+    "message": {
+      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/शास्त्रार्थ",
+    "startDate": "2028-09-17",
+    "endDate": "2028-09-17",
+    "showFromDate": "2028-09-15"
+  },
+  {
+    "id": "sharad-navaratri",
+    "title": {
+      "mr": "शारदीय नवरात्र"
+    },
+    "message": {
+      "mr": "आरंभ"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/sharad-navaratri",
+    "startRule": {
+      "festival": "Navaratri Ghatasthapana"
+    },
+    "endRule": {
+      "masa": "Ashwina",
+      "paksha": "Shukla",
+      "tithi": "Dashami"
+    },
+    "key": "sharad-navaratri-2028",
+    "year": 2028,
+    "startDate": "2028-09-19",
+    "endDate": "2028-09-28",
+    "showFromDate": "2028-09-17"
+  },
+  {
+    "id": "navaratri-ghatasthapana",
+    "key": "navaratri-ghatasthapana-2028-2028-09-19",
+    "year": 2028,
+    "title": {
+      "mr": "शारदीय नवरात्र"
+    },
+    "message": {
+      "mr": "घटस्थापना, देवी पूजन आणि नवरात्र आरंभ"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/sharad-navaratri",
+    "startDate": "2028-09-19",
+    "endDate": "2028-09-19",
+    "showFromDate": "2028-09-17"
+  },
+  {
+    "id": "vinayaka-chaturthi",
+    "key": "vinayaka-chaturthi-2028-2028-09-22",
+    "year": 2028,
+    "title": {
+      "mr": "चतुर्थी व्रत"
+    },
+    "message": {
+      "mr": "गणेश पूजन व चतुर्थी व्रत"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/चतुर्थी-व्रते",
+    "startDate": "2028-09-22",
+    "endDate": "2028-09-22",
+    "showFromDate": "2028-09-20"
+  },
+  {
+    "id": "panchami-day-5",
+    "key": "panchami-day-5-2028-2028-09-23",
+    "year": 2028,
+    "title": {
+      "mr": "नागपंचमी"
+    },
+    "message": {
+      "mr": "नागदेवतेची पूजा आणि क्षीर-फुले अर्पण"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/nag-panchami",
+    "startDate": "2028-09-23",
+    "endDate": "2028-09-23",
+    "showFromDate": "2028-09-21"
+  },
+  {
+    "id": "shashthi-day-6",
+    "key": "shashthi-day-6-2028-2028-09-24",
+    "year": 2028,
+    "title": {
+      "mr": "चंपा षष्ठी"
+    },
+    "message": {
+      "mr": "खांडोबा/मार्तंडभैरव षष्ठी पूजा"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/champa-shashthi",
+    "startDate": "2028-09-24",
+    "endDate": "2028-09-24",
+    "showFromDate": "2028-09-22"
+  },
+  {
+    "id": "saptami-day-7",
+    "key": "saptami-day-7-2028-2028-09-25",
+    "year": 2028,
+    "title": {
+      "mr": "रथसप्तमी"
+    },
+    "message": {
+      "mr": "सूर्यपूजन, स्नानदान आणि रथारूढ सूर्य स्मरण"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/ratha-saptami",
+    "startDate": "2028-09-25",
+    "endDate": "2028-09-25",
+    "showFromDate": "2028-09-23"
+  },
+  {
+    "id": "papankusha-ekadashi",
+    "key": "papankusha-ekadashi-2028-2028-09-29",
+    "year": 2028,
+    "title": {
+      "mr": "पापांकुशा एकादशी"
+    },
+    "message": {
+      "mr": "पापांपासून मुक्तीसाठी विष्णू पूजन"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/papankusha-ekadashi",
+    "startDate": "2028-09-29",
+    "endDate": "2028-09-29",
+    "showFromDate": "2028-09-27"
+  },
+  {
+    "id": "pradosham-shukla",
+    "key": "pradosham-shukla-2028-2028-10-01",
+    "year": 2028,
+    "title": {
+      "mr": "शुक्ल प्रदोष व्रत"
+    },
+    "message": {
+      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/शास्त्रार्थ",
+    "startDate": "2028-10-01",
+    "endDate": "2028-10-01",
+    "showFromDate": "2028-09-29"
+  },
+  {
+    "id": "purnima",
+    "key": "purnima-2028-2028-10-04",
+    "year": 2028,
+    "title": {
+      "mr": "पौर्णिमा"
+    },
+    "message": {
+      "mr": "पौर्णिमा उत्सव व विशेष पूजा"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/शास्त्रार्थ",
+    "startDate": "2028-10-04",
+    "endDate": "2028-10-04",
+    "showFromDate": "2028-10-02"
+  },
+  {
+    "id": "sankashti-chaturthi",
+    "key": "sankashti-chaturthi-2028-2028-10-07",
+    "year": 2028,
+    "title": {
+      "mr": "संकष्टी चतुर्थी"
+    },
+    "message": {
+      "mr": "गणेश उपवास व चंद्रदर्शनपूर्व पूजन"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/Sankashti-Chaturthi",
+    "startDate": "2028-10-07",
+    "endDate": "2028-10-07",
+    "showFromDate": "2028-10-05"
+  },
+  {
+    "id": "rama-ekadashi",
+    "key": "rama-ekadashi-2028-2028-10-14",
+    "year": 2028,
+    "title": {
+      "mr": "रमा एकादशी"
+    },
+    "message": {
+      "mr": "विष्णू पूजन व एकादशी उपवास"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/rama-ekadashi",
+    "startDate": "2028-10-14",
+    "endDate": "2028-10-14",
+    "showFromDate": "2028-10-12"
+  },
+  {
+    "id": "pradosham-krishna",
+    "key": "pradosham-krishna-2028-2028-10-16",
+    "year": 2028,
+    "title": {
+      "mr": "कृष्ण प्रदोष व्रत"
+    },
+    "message": {
+      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/शास्त्रार्थ",
+    "startDate": "2028-10-16",
+    "endDate": "2028-10-16",
+    "showFromDate": "2028-10-14"
+  },
+  {
+    "id": "naraka-chaturdashi-choti-diwali",
+    "key": "naraka-chaturdashi-choti-diwali-2028-2028-10-17",
+    "year": 2028,
+    "title": {
+      "mr": "नरक चतुर्दशी"
+    },
+    "message": {
+      "mr": "अभ्यंग स्नान, दिव्यांची प्रज्वलना व दीपावलीपूर्व कृत्ये"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/deepavali",
+    "startDate": "2028-10-17",
+    "endDate": "2028-10-17",
+    "showFromDate": "2028-10-15"
+  },
+  {
+    "id": "diwali-lakshmi-puja",
+    "key": "diwali-lakshmi-puja-2028-2028-10-17",
+    "year": 2028,
+    "title": {
+      "mr": "दिवाळी / लक्ष्मीपूजन"
+    },
+    "message": {
+      "mr": "लक्ष्मी-गणेश पूजन, दिवे व मिठाईचे आदानप्रदान"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/deepavali",
+    "startDate": "2028-10-17",
+    "endDate": "2028-10-17",
+    "showFromDate": "2028-10-15"
+  },
+  {
+    "id": "govardhan-puja",
+    "key": "govardhan-puja-2028-2028-10-18",
+    "year": 2028,
+    "title": {
+      "mr": "गोवर्धन पूजा"
+    },
+    "message": {
+      "mr": "गोवर्धन महाराज आणि अन्नकूट पूजा"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/govardhan-puja",
+    "startDate": "2028-10-18",
+    "endDate": "2028-10-18",
+    "showFromDate": "2028-10-16"
+  },
+  {
+    "id": "bali-pratipada",
+    "key": "bali-pratipada-2028-2028-10-18",
+    "year": 2028,
+    "title": {
+      "mr": "बलिप्रतिपदा"
+    },
+    "message": {
+      "mr": "राजा बलीची पूजा व पाडवा नववर्षाचा उत्सव"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/deepavali",
+    "startDate": "2028-10-18",
+    "endDate": "2028-10-18",
+    "showFromDate": "2028-10-16"
+  },
+  {
+    "id": "bhai-dooj-yama-dwitiya",
+    "key": "bhai-dooj-yama-dwitiya-2028-2028-10-19",
+    "year": 2028,
+    "title": {
+      "mr": "भाऊबीज"
+    },
+    "message": {
+      "mr": "भाऊ-बहिणीचा प्रेम दिवस व यम द्वितीयाची पूजा"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/deepavali",
+    "startDate": "2028-10-19",
+    "endDate": "2028-10-19",
+    "showFromDate": "2028-10-17"
+  },
+  {
+    "id": "vinayaka-chaturthi",
+    "key": "vinayaka-chaturthi-2028-2028-10-21",
+    "year": 2028,
+    "title": {
+      "mr": "चतुर्थी व्रत"
+    },
+    "message": {
+      "mr": "गणेश पूजन व चतुर्थी व्रत"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/चतुर्थी-व्रते",
+    "startDate": "2028-10-21",
+    "endDate": "2028-10-21",
+    "showFromDate": "2028-10-19"
+  },
+  {
+    "id": "devutthana-ekadashi-prabodhini",
+    "key": "devutthana-ekadashi-prabodhini-2028-2028-10-28",
+    "year": 2028,
+    "title": {
+      "mr": "प्रबोधिनी एकादशी"
+    },
+    "message": {
+      "mr": "विष्णू जागरण आणि तुलसीविवाह पूर्वव्रत"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/prabodhini-ekadashi",
+    "startDate": "2028-10-28",
+    "endDate": "2028-10-28",
+    "showFromDate": "2028-10-26"
+  },
+  {
+    "id": "ekadashi-parana",
+    "key": "ekadashi-parana-2028-2028-10-30",
+    "year": 2028,
+    "title": {
+      "mr": "एकादशी व्रत"
+    },
+    "message": {
+      "mr": "विष्णू पूजन व एकादशी उपवास"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/एकादशी-व्रते-व-संबंधित-उत्सव",
+    "startDate": "2028-10-30",
+    "endDate": "2028-10-30",
+    "showFromDate": "2028-10-28"
+  },
+  {
+    "id": "pradosham-shukla",
+    "key": "pradosham-shukla-2028-2028-10-31",
+    "year": 2028,
+    "title": {
+      "mr": "शुक्ल प्रदोष व्रत"
+    },
+    "message": {
+      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/शास्त्रार्थ",
+    "startDate": "2028-10-31",
+    "endDate": "2028-10-31",
+    "showFromDate": "2028-10-29"
+  },
+  {
+    "id": "purnima",
+    "key": "purnima-2028-2028-11-03",
+    "year": 2028,
+    "title": {
+      "mr": "पौर्णिमा"
+    },
+    "message": {
+      "mr": "पौर्णिमा उत्सव व विशेष पूजा"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/शास्त्रार्थ",
+    "startDate": "2028-11-03",
+    "endDate": "2028-11-03",
+    "showFromDate": "2028-11-01"
+  },
+  {
+    "id": "sankashti-chaturthi",
+    "key": "sankashti-chaturthi-2028-2028-11-06",
+    "year": 2028,
+    "title": {
+      "mr": "संकष्टी चतुर्थी"
+    },
+    "message": {
+      "mr": "गणेश उपवास व चंद्रदर्शनपूर्व पूजन"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/Sankashti-Chaturthi",
+    "startDate": "2028-11-06",
+    "endDate": "2028-11-06",
+    "showFromDate": "2028-11-04"
+  },
+  {
+    "id": "utpanna-ekadashi",
+    "key": "utpanna-ekadashi-2028-2028-11-13",
+    "year": 2028,
+    "title": {
+      "mr": "उत्पन्ना एकादशी"
+    },
+    "message": {
+      "mr": "एकादशी व्रताची सुरुवात व विष्णू पूजन"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/utpanna-ekadashi",
+    "startDate": "2028-11-13",
+    "endDate": "2028-11-13",
+    "showFromDate": "2028-11-11"
+  },
+  {
+    "id": "pradosham-krishna",
+    "key": "pradosham-krishna-2028-2028-11-14",
+    "year": 2028,
+    "title": {
+      "mr": "कृष्ण प्रदोष व्रत"
+    },
+    "message": {
+      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/शास्त्रार्थ",
+    "startDate": "2028-11-14",
+    "endDate": "2028-11-14",
+    "showFromDate": "2028-11-12"
+  },
+  {
+    "id": "vinayaka-chaturthi",
+    "key": "vinayaka-chaturthi-2028-2028-11-20",
+    "year": 2028,
+    "title": {
+      "mr": "चतुर्थी व्रत"
+    },
+    "message": {
+      "mr": "गणेश पूजन व चतुर्थी व्रत"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/चतुर्थी-व्रते",
+    "startDate": "2028-11-20",
+    "endDate": "2028-11-20",
+    "showFromDate": "2028-11-18"
+  },
+  {
+    "id": "mokshada-ekadashi",
+    "key": "mokshada-ekadashi-2028-2028-11-27",
+    "year": 2028,
+    "title": {
+      "mr": "मोक्षदा एकादशी"
+    },
+    "message": {
+      "mr": "गीता जयंतीच्या निमित्ताने विष्णू उपवास"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/mokshada-ekadashi",
+    "startDate": "2028-11-27",
+    "endDate": "2028-11-27",
+    "showFromDate": "2028-11-25"
+  },
+  {
+    "id": "pradosham-shukla",
+    "key": "pradosham-shukla-2028-2028-11-29",
+    "year": 2028,
+    "title": {
+      "mr": "शुक्ल प्रदोष व्रत"
+    },
+    "message": {
+      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/शास्त्रार्थ",
+    "startDate": "2028-11-29",
+    "endDate": "2028-11-29",
+    "showFromDate": "2028-11-27"
+  },
+  {
+    "id": "purnima",
+    "key": "purnima-2028-2028-12-03",
+    "year": 2028,
+    "title": {
+      "mr": "पौर्णिमा"
+    },
+    "message": {
+      "mr": "पौर्णिमा उत्सव व विशेष पूजा"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/शास्त्रार्थ",
+    "startDate": "2028-12-03",
+    "endDate": "2028-12-03",
+    "showFromDate": "2028-12-01"
+  },
+  {
+    "id": "sankashti-chaturthi",
+    "key": "sankashti-chaturthi-2028-2028-12-05",
+    "year": 2028,
+    "title": {
+      "mr": "संकष्टी चतुर्थी"
+    },
+    "message": {
+      "mr": "गणेश उपवास व चंद्रदर्शनपूर्व पूजन"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/Sankashti-Chaturthi",
+    "startDate": "2028-12-05",
+    "endDate": "2028-12-05",
+    "showFromDate": "2028-12-03"
+  },
+  {
+    "id": "saphala-ekadashi",
+    "key": "saphala-ekadashi-2028-2028-12-12",
+    "year": 2028,
+    "title": {
+      "mr": "सफला एकादशी"
+    },
+    "message": {
+      "mr": "सफलतेकरिता विष्णू पूजन व उपवास"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/saphala-ekadashi",
+    "startDate": "2028-12-12",
+    "endDate": "2028-12-12",
+    "showFromDate": "2028-12-10"
+  },
+  {
+    "id": "pradosham-krishna",
+    "key": "pradosham-krishna-2028-2028-12-14",
+    "year": 2028,
+    "title": {
+      "mr": "कृष्ण प्रदोष व्रत"
+    },
+    "message": {
+      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/शास्त्रार्थ",
+    "startDate": "2028-12-14",
+    "endDate": "2028-12-14",
+    "showFromDate": "2028-12-12"
+  },
+  {
+    "id": "vinayaka-chaturthi",
+    "key": "vinayaka-chaturthi-2028-2028-12-19",
+    "year": 2028,
+    "title": {
+      "mr": "चतुर्थी व्रत"
+    },
+    "message": {
+      "mr": "गणेश पूजन व चतुर्थी व्रत"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/चतुर्थी-व्रते",
+    "startDate": "2028-12-19",
+    "endDate": "2028-12-19",
+    "showFromDate": "2028-12-17"
+  },
+  {
+    "id": "shukla-chaturthi",
+    "key": "shukla-chaturthi-2028-2028-12-21",
+    "year": 2028,
+    "title": {
+      "mr": "शुक्ल चतुर्थी"
+    },
+    "message": {
+      "mr": "गणेश पूजन व चतुर्थी व्रत"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/चतुर्थी-व्रते",
+    "startDate": "2028-12-21",
+    "endDate": "2028-12-21",
+    "showFromDate": "2028-12-19"
+  },
+  {
+    "id": "pausha-putrada-ekadashi",
+    "key": "pausha-putrada-ekadashi-2028-2028-12-27",
+    "year": 2028,
+    "title": {
+      "mr": "एकादशी व्रत"
+    },
+    "message": {
+      "mr": "विष्णू पूजन व एकादशी उपवास"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/एकादशी-व्रते-व-संबंधित-उत्सव",
+    "startDate": "2028-12-27",
+    "endDate": "2028-12-27",
+    "showFromDate": "2028-12-25"
+  },
+  {
+    "id": "pradosham-shukla",
+    "key": "pradosham-shukla-2028-2028-12-29",
+    "year": 2028,
+    "title": {
+      "mr": "शुक्ल प्रदोष व्रत"
+    },
+    "message": {
+      "mr": "सायंकाळी शिवपूजन व प्रदोष व्रत"
+    },
+    "linkLabel": {
+      "mr": "माहिती पहा"
+    },
+    "href": "/category/शास्त्रार्थ",
+    "startDate": "2028-12-29",
+    "endDate": "2028-12-29",
+    "showFromDate": "2028-12-27"
   }
 ]

@@ -14,7 +14,7 @@ import styles from './styles.module.css';
 
 function translateCountdown(remainingDays) {
   if (remainingDays < 0) return 'सध्या सुरू';
-  if (remainingDays === 0) return 'आज आहे';
+  if (remainingDays === 0) return 'आज';
   if (remainingDays === 1) return '१ दिवसात';
   if (remainingDays === 2) return '२ दिवसांत';
 
@@ -89,10 +89,13 @@ export default function FestivalBanner() {
       <aside className={styles.banner} aria-labelledby={`festival-banner-title-${activeBanner.key}`}>
         <div className={styles.copy}>
           <strong id={`festival-banner-title-${activeBanner.key}`}>{activeBanner.title.mr}</strong>
-          <span>
-            {activeBanner.message.mr} · {translateCountdown(
+          <span className={styles.countdown} role="status">
+            {translateCountdown(
               Math.round((new Date(`${activeBanner.startDate}T00:00:00Z`) - new Date(`${todayKey}T00:00:00Z`)) / 86400000),
-            )} · {new Intl.DateTimeFormat('mr-IN', {
+            )}
+          </span>
+          <span>
+            {activeBanner.message.mr} · {new Intl.DateTimeFormat('mr-IN', {
               day: 'numeric',
               month: 'short',
               year: 'numeric',

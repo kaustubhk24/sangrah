@@ -41,12 +41,27 @@
   font-weight: 700;
 }
 
+.countdown {
+  align-self: flex-start;
+  padding: 3px 10px;
+  border-radius: 99px;
+  background: rgba(230, 81, 0, 0.12);
+  color: #bf360c;
+  font-size: 0.8125rem;
+  font-weight: 700;
+}
+
 [data-theme='dark'] .copy strong {
   color: transparent;
   background-image: var(--app-orange-text-gradient);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
+}
+
+[data-theme='dark'] .countdown {
+  background: rgba(255, 167, 38, 0.16);
+  color: #ffb74d;
 }
 
 .copy span {
