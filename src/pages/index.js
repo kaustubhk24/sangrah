@@ -400,6 +400,12 @@ export default function HomePage() {
             <h2>{t('categorySection')}</h2>
           </div>
           <div className={styles.categoryGrid}>
+            <Link className={styles.categoryCard} to="/deities">
+              <span className={styles.categoryIcon} aria-hidden="true">
+                <DeityIcon name="ganpati" size={32} />
+              </span>
+              <span className={styles.categoryName}>{t('deitySection')}</span>
+            </Link>
             {categories.map((item) => (
               <Link key={item.label} className={styles.categoryCard} to={item.to}>
                 <span className={styles.categoryIcon}>{item.icon}</span>

@@ -11,6 +11,7 @@ const primaryRoutes = [
   { path: '/updates', level: 1 },
   { path: '/mahalaya', level: 1 },
   { path: '/categories', level: 1 },
+  { path: '/deities', heading: 'देवानुसार वाचा', level: 1 },
 ];
 
 function createPdf(pageCount) {
@@ -53,6 +54,24 @@ for (const route of primaryRoutes) {
     await expect(heading.first()).toBeVisible();
   });
 }
+
+test('deity browser groups matching documents by category', async ({ page }) => {
+  await page.goto('/deities');
+  await page.getByRole('button', { name: /श्रीराम/ }).click();
+
+  const pothiGroup = page.getByRole('heading', { name: 'पोथी' });
+  await expect(pothiGroup).toBeVisible();
+  await expect(page.getByRole('link', { name: 'बालकाण्डः' })).toHaveAttribute(
+    'href',
+    '/nama-ramayan-balakand',
+  );
+});
+
+test('homepage opens the deity browser from its compact category card', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.locator('main').getByRole('link', { name: 'देवानुसार वाचा' }))
+    .toHaveAttribute('href', '/deities');
+});
 
 async function expectNotificationPanelToFollowTheme(panel) {
   const colors = await panel.evaluate((element) => {

@@ -275,6 +275,11 @@ const config = {
         },
         items: [
           {
+            to: '/deities',
+            label: 'देवानुसार वाचा',
+            position: 'right',
+          },
+          {
             to: '/search',
             label: 'शोधा',
             position: 'right',
