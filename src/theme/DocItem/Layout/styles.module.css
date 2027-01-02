@@ -202,7 +202,7 @@
   bottom: 80px;
   left: 50%;
   transform: translateX(-50%);
-  background: #C75D00;
+  background: linear-gradient(135deg, #C75D00 0%, #803B00 100%);
   color: white;
   border-radius: 12px;
   padding: 10px 18px;
@@ -222,27 +222,40 @@
 }
 
 .resumeBtn {
-  background: none;
+  background: transparent !important;
   border: none;
-  color: white;
+  color: white !important;
   font-weight: 700;
   font-size: 14px;
   cursor: pointer;
   flex: 1;
   text-align: left;
+  box-shadow: none !important;
+  transform: none;
+}
+
+.resumeBtn:hover:not(:disabled) {
+  background: transparent !important;
+  box-shadow: none !important;
+  transform: none;
 }
 
 .resumeClose {
-  background: none;
+  background: transparent !important;
   border: none;
-  color: rgba(255, 255, 255, 0.7);
+  color: rgba(255, 255, 255, 0.7) !important;
   font-size: 16px;
   cursor: pointer;
   padding: 2px;
+  box-shadow: none !important;
+  transform: none;
 }
 
 .resumeClose:hover {
-  color: white;
+  background: transparent !important;
+  color: white !important;
+  box-shadow: none !important;
+  transform: none;
 }
 
 /* Playlist bar */

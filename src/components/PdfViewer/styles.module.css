@@ -43,13 +43,51 @@
   opacity: 0.6;
 }
 
-.frame {
-  display: block;
-  width: 100%;
-  height: min(78vh, 1000px);
-  min-height: 520px;
+.pageControls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 0.75rem 1rem;
   background: var(--ifm-background-color);
-  border: 0;
+  border-bottom: 1px solid var(--ifm-color-emphasis-300);
+}
+
+.pageButton {
+  padding: 0.55rem 0.9rem;
+  color: var(--ifm-font-color-base);
+  font: inherit;
+  font-weight: 700;
+  background: var(--ifm-background-surface-color);
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.pageButton:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.pageCount {
+  min-width: 6rem;
+  text-align: center;
+}
+
+.canvasContainer {
+  display: flex;
+  justify-content: center;
+  min-height: 420px;
+  padding: 1rem;
+  overflow: auto;
+  background: var(--ifm-background-color);
+}
+
+.canvas {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.18);
 }
 
 .viewerMessage,
@@ -79,8 +117,17 @@
     width: 100%;
   }
 
-  .frame {
-    height: 72vh;
-    min-height: 420px;
+  .pageControls {
+    gap: 0.5rem;
+    padding: 0.75rem 0.5rem;
+  }
+
+  .pageButton {
+    padding: 0.55rem 0.65rem;
+  }
+
+  .canvasContainer {
+    min-height: 320px;
+    padding: 0.5rem;
   }
 }

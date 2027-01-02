@@ -218,7 +218,7 @@ const config = {
           {
             tagName: 'meta',
             name: 'theme-color',
-            content: '#bf43bb',
+            content: '#e06b00',
           },
           {
             tagName: 'meta',
@@ -228,7 +228,7 @@ const config = {
           {
             tagName: 'meta',
             name: 'apple-mobile-web-app-status-bar-style',
-            content: '#bf43bb',
+            content: 'default',
           },
         ],
       },

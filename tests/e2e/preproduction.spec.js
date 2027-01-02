@@ -13,6 +13,36 @@ const primaryRoutes = [
   { path: '/categories', level: 1 },
 ];
 
+function createPdf(pageCount) {
+  const objects = [
+    '<< /Type /Catalog /Pages 2 0 R >>',
+    `<< /Type /Pages /Kids [${Array.from(
+      { length: pageCount },
+      (_, index) => `${3 + index * 2} 0 R`,
+    ).join(' ')}] /Count ${pageCount} >>`,
+  ];
+
+  for (let index = 0; index < pageCount; index += 1) {
+    const pageObjectId = 3 + index * 2;
+    objects.push(
+      `<< /Type /Page /Parent 2 0 R /MediaBox [0 0 200 200] /Resources << >> /Contents ${pageObjectId + 1} 0 R >>`,
+      '<< /Length 0 >>\nstream\n\nendstream',
+    );
+  }
+
+  let pdf = '%PDF-1.4\n';
+  const offsets = objects.map((object, index) => {
+    const offset = pdf.length;
+    pdf += `${index + 1} 0 obj\n${object}\nendobj\n`;
+    return offset;
+  });
+  const xrefOffset = pdf.length;
+  pdf += `xref\n0 ${objects.length + 1}\n0000000000 65535 f \n`;
+  pdf += offsets.map((offset) => `${String(offset).padStart(10, '0')} 00000 n \n`).join('');
+  pdf += `trailer\n<< /Size ${objects.length + 1} /Root 1 0 R >>\nstartxref\n${xrefOffset}\n%%EOF`;
+  return pdf;
+}
+
 for (const route of primaryRoutes) {
   test(`production route ${route.path} renders`, async ({ page }) => {
     const response = await page.goto(route.path, { waitUntil: 'domcontentloaded' });
@@ -254,12 +284,18 @@ test('PDF is cached only on request and can be removed', async ({ page }) => {
       status: 200,
       contentType: 'application/pdf',
       headers: { 'Access-Control-Allow-Origin': '*' },
-      body: '%PDF-1.4\n%%EOF',
+      body: createPdf(2),
     }),
   );
 
   await page.goto('/bhagvatgeeta');
-  await expect(page.getByTitle('श्रीमद् - भगवद् -गीता')).toBeVisible();
+  await expect(page.getByRole('region', { name: 'PDF पान नियंत्रण' })).toBeVisible();
+  await expect(page.getByText('पान 1 / 2')).toBeVisible();
+  await page.getByRole('button', { name: 'पुढील पान' }).click();
+  await expect(page.getByText('पान 2 / 2')).toBeVisible();
+  await expect(page.getByRole('button', { name: 'पुढील पान' })).toBeDisabled();
+  await page.getByRole('button', { name: 'मागील पान' }).click();
+  await expect(page.getByText('पान 1 / 2')).toBeVisible();
   const hasCachedPdf = () => page.evaluate(async () => (
     Boolean(await caches.match(new URL(
       '/__sangrah_offline_pdfs/bhagvadgita.pdf',

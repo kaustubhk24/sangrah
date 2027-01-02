@@ -482,17 +482,17 @@ export default function DocItemLayoutWrapper(props) {
       {playlistBar(false)}
 
       <CustomAudioPlayer />
-      <Layout {...props} />
-      {frontMatter?.pdfUrl && frontMatter?.pdfCacheId && (
-        <div className="container">
+      <Layout {...props}>
+        {props.children}
+        {frontMatter?.pdfUrl && frontMatter?.pdfCacheId && (
           <PdfViewer
             key={frontMatter.pdfCacheId}
             cacheId={frontMatter.pdfCacheId}
             title={metadata?.title || 'PDF'}
             url={frontMatter.pdfUrl}
           />
-        </div>
-      )}
+        )}
+      </Layout>
 
       {playlistBar(true)}
 
