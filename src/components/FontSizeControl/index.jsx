@@ -9,7 +9,7 @@ const fontSizePixels = {
   xlarge: 30,
 };
 
-export default function FontSizeControl() {
+export default function FontSizeControl({ compact = false }) {
   const [fontSize, setFontSize] = useState('medium');
 
   useEffect(() => {
@@ -32,7 +32,7 @@ export default function FontSizeControl() {
   const fontSizeIndex = fontSizes.indexOf(fontSize);
 
   return (
-    <div className={styles.container} aria-label="अक्षरांचा आकार">
+    <div className={`${styles.container} ${compact ? styles.compact : ''}`} aria-label="अक्षरांचा आकार">
       <button
         type="button"
         className={styles.btn}

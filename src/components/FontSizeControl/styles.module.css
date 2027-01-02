@@ -11,6 +11,23 @@
   user-select: none;
 }
 
+.compact {
+  gap: 4px;
+  padding: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.compact .btn {
+  min-width: 32px;
+  min-height: 32px;
+}
+
+.compact .label {
+  padding: 0 2px;
+  font-size: 12px;
+}
+
 .btn {
   background: rgba(255,255,255,0.12);
   border: none;
