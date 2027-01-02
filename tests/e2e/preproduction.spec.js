@@ -12,6 +12,7 @@ const primaryRoutes = [
   { path: '/mahalaya', level: 1 },
   { path: '/categories', level: 1 },
   { path: '/deities', heading: 'देवानुसार वाचा', level: 1 },
+  { path: '/deity-image-credits', heading: 'प्रतिमा स्रोत आणि परवाना', level: 1 },
 ];
 
 function createPdf(pageCount) {
@@ -65,6 +66,65 @@ test('deity browser groups matching documents by category', async ({ page }) => 
     'href',
     '/nama-ramayan-balakand',
   );
+});
+
+test('selecting a deity scrolls its results into view on mobile', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto('/deities');
+
+  const anantImage = page.getByRole('button', { name: /अनंत/ }).locator('img');
+  await expect(anantImage).toHaveAttribute('src', '/img/deity/portraits/vishnu.jpg');
+  await expect.poll(() => anantImage.evaluate((image) => (
+    image.complete && image.naturalWidth > 0
+  ))).toBe(true);
+
+  await page.getByRole('button', { name: /श्रीराम/ }).click();
+
+  const resultsHeading = page.getByRole('heading', { name: 'श्रीराम', level: 2 });
+  await expect(resultsHeading).toBeVisible();
+  await expect.poll(() => resultsHeading.evaluate((heading) => (
+    heading.getBoundingClientRect().top
+  ))).toBeGreaterThanOrEqual(0);
+  await expect.poll(() => resultsHeading.evaluate((heading) => (
+    heading.getBoundingClientRect().top
+  ))).toBeLessThan(200);
+});
+
+test('deity cards show portraits without boxes and keep the existing column counts', async ({ page }) => {
+  await page.goto('/deities');
+  const grid = page.locator('section[aria-label="देवता निवडा"]');
+
+  await expect(grid.getByRole('button')).toHaveCount(23);
+  await expect(grid.locator('img')).toHaveCount(23);
+  await expect.poll(() => grid.locator('img').evaluateAll((images) => (
+    images.every((image) => image.complete && image.naturalWidth > 0)
+  ))).toBe(true);
+
+  for (const viewport of [
+    { width: 390, columns: 2 },
+    { width: 700, columns: 4 },
+    { width: 1024, columns: 6 },
+  ]) {
+    await page.setViewportSize({ width: viewport.width, height: 844 });
+    await expect.poll(() => grid.evaluate((element) => (
+      getComputedStyle(element).gridTemplateColumns.split(' ').length
+    ))).toBe(viewport.columns);
+  }
+
+  const card = grid.getByRole('button').first();
+  const image = card.locator('img');
+  await expect.poll(() => image.evaluate((element) => (
+    Number.parseFloat(getComputedStyle(element).width)
+  ))).toBeGreaterThanOrEqual(100);
+  await expect.poll(() => card.evaluate((element) => (
+    getComputedStyle(element).borderTopWidth
+  ))).toBe('0px');
+  await expect.poll(() => card.evaluate((element) => (
+    getComputedStyle(element).backgroundColor
+  ))).toBe('rgba(0, 0, 0, 0)');
+  const imageBounds = await image.boundingBox();
+  const nameBounds = await card.locator('span').nth(1).boundingBox();
+  expect(nameBounds.y).toBeGreaterThan(imageBounds.y + imageBounds.height - 1);
 });
 
 test('homepage opens the deity browser from its compact category card', async ({ page }) => {

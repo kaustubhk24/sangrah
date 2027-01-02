@@ -1,0 +1,168 @@
+{
+  "images": [
+    {
+      "deity": "श्री गणपती",
+      "file": "ganpati.jpg",
+      "creator": "Anonymous",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Ganesha_Basohli_miniature_circa_1730_Dubost_p73.jpg"
+    },
+    {
+      "deity": "श्रीराम",
+      "file": "ram.jpg",
+      "creator": "Gita Press Gorakhpur",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Rama_in_Adhyatma_Ramayana.jpg"
+    },
+    {
+      "deity": "श्री हनुमान",
+      "file": "hanuman.jpg",
+      "creator": "Ravi Varma Press",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Ravivarmapress.jpg"
+    },
+    {
+      "deity": "शिवशंकर",
+      "file": "shiv.jpg",
+      "creator": "Indianhilbilly",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Bangalore_Shiva.jpg"
+    },
+    {
+      "deity": "देवी दुर्गा",
+      "file": "devi.jpg",
+      "creator": "Shivajidesai29",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:IMG_1697_Durga_Temple.jpg"
+    },
+    {
+      "deity": "महालक्ष्मी",
+      "file": "lakshmi.jpg",
+      "creator": "Raja Ravi Varma",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma,_Goddess_Lakshmi,_1896.jpg"
+    },
+    {
+      "deity": "सरस्वती",
+      "file": "saraswati.jpg",
+      "creator": "Raja Ravi Varma",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Saraswati.jpg"
+    },
+    {
+      "deity": "श्रीकृष्ण",
+      "file": "krishna.png",
+      "creator": "Miskin",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Krishna_Holds_Up_Mount_Govardhan_(MET_70694)_cropped.png"
+    },
+    {
+      "deity": "विठ्ठल",
+      "file": "vitthal.jpg",
+      "creator": "Balkrishna Kulkarni",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Syayambhuvithoba.jpg"
+    },
+    {
+      "deity": "श्री दत्त",
+      "file": "datta.jpg",
+      "creator": "Raja Ravi Varma",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Ravi_Varma-Dattatreya.jpg"
+    },
+    {
+      "deity": "श्रीविष्णू (अनंत)",
+      "file": "vishnu.jpg",
+      "creator": "Manaku of Guler",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Vishnu_from_Gita_Govinda.jpg"
+    },
+    {
+      "deity": "सूर्यनारायण",
+      "file": "surya.jpg",
+      "creator": "Unknown",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Surya_with_Adityas_and_attendants.jpg"
+    },
+    {
+      "deity": "शनिदेव",
+      "file": "shani.jpg",
+      "creator": "Vaikoovery",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Bennanje_Sri_Shaneeswara_23_feet_Statue_Udupi_(cropped).JPG"
+    },
+    {
+      "deity": "खंडोबा",
+      "file": "khandoba.jpg",
+      "creator": "Raja Ravi Varma",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Khandoba.jpg"
+    },
+    {
+      "deity": "स्वामी समर्थ",
+      "file": "swami-samarth.jpg",
+      "creator": "Ameyadhamankar",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Shri_Swami_Samarth.jpg"
+    },
+    {
+      "deity": "भैरवनाथ",
+      "file": "bhairav.jpg",
+      "creator": "Los Angeles County Museum of Art",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Shiva_as_Bhairava_LACMA_M.70.42.4_(2_of_7).jpg"
+    },
+    {
+      "deity": "नृसिंह",
+      "file": "narasimha.jpg",
+      "creator": "Cleveland Museum of Art",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:South_India,_late_Chola_Period_-_Yoga_Narashimha,_Vishnu_in_his_Man-Lion_Avatar_-_1973.187_-_Cleveland_Museum_of_Art.tif"
+    },
+    {
+      "deity": "अन्नपूर्णा",
+      "file": "annapurna.jpg",
+      "creator": "Ravi Varma Press",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Goddess_Annapurna_1.jpeg"
+    },
+    {
+      "deity": "गंगा",
+      "file": "ganga.jpg",
+      "creator": "Jean-Pierre Dalbéra",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:17th_to_18th-century_goddess_Ganga_sculpture,_Mus%C3%A9e_Rodin,_Paris.jpg"
+    },
+    {
+      "deity": "ब्रह्मदेव",
+      "file": "brahma.jpg",
+      "creator": "Sailko",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Brahma,_dal_soffitto_del_tempio_di_huchchappaiyya_gudi,_aihole_(balgakot),_karnataka,_VII_secolo_(cropped).jpg"
+    },
+    {
+      "deity": "व्यंकटेश",
+      "file": "venkatesh.jpg",
+      "creator": "Karsolene",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Malekallu_Tirupathi-balaji,_Arsikere.jpg"
+    },
+    {
+      "deity": "अय्यप्पा",
+      "file": "ayyappa.jpg",
+      "creator": "Unknown",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Ayyappa_Swamy_bazaar_art,_c.1950%27s.jpg"
+    }
+  ]
+}

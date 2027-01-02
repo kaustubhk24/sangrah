@@ -49,36 +49,28 @@
 .deityCard {
   display: flex;
   min-width: 0;
-  min-height: 120px;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
-  gap: 6px;
-  padding: 12px 8px;
-  border: 1px solid var(--ifm-color-emphasis-200) !important;
-  border-radius: 18px;
-  background: var(--ifm-background-surface-color, #fff) !important;
+  gap: 8px;
+  padding: 8px 4px 12px;
+  border: 0 !important;
+  border-radius: 12px;
+  background: transparent !important;
   color: var(--ifm-font-color-base) !important;
   box-shadow: none !important;
   cursor: pointer;
   text-align: center;
-  transition: border-color 0.2s ease, transform 0.2s ease;
+  transition: transform 0.2s ease;
 }
 
 .deityCard:hover:not(:disabled) {
-  border-color: var(--ifm-color-primary) !important;
-  background: var(--ifm-background-surface-color, #fff) !important;
+  background: transparent !important;
   box-shadow: none !important;
   transform: translateY(-2px);
 }
 
 .deityCard[aria-pressed='true'] {
-  border-color: var(--ifm-color-primary) !important;
-  background: #fff4e5 !important;
-}
-
-[data-theme='dark'] .deityCard[aria-pressed='true'] {
-  background: #2b221a !important;
+  color: var(--ifm-color-primary) !important;
 }
 
 .deityCard:focus-visible {
@@ -87,22 +79,29 @@
 }
 
 .deityIcon {
-  display: grid;
-  width: 52px;
-  height: 52px;
-  place-items: center;
+  display: block;
+  width: 112px;
+  height: 112px;
   overflow: hidden;
   border-radius: 50%;
-  background: #fff3e0;
+  transition: outline-color 0.2s ease, transform 0.2s ease;
 }
 
-[data-theme='dark'] .deityIcon {
-  background: #3a2e24;
+.deityIcon img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 30%;
 }
 
-.deityEmoji {
-  font-size: 28px;
-  line-height: 1;
+.deityCard:hover .deityIcon {
+  transform: scale(1.04);
+}
+
+.deityCard[aria-pressed='true'] .deityIcon {
+  outline: 3px solid var(--ifm-color-primary);
+  outline-offset: 3px;
 }
 
 .deityName {
@@ -115,8 +114,15 @@
   font-size: 0.75rem;
 }
 
+.imageCredits {
+  margin: 12px 0 0;
+  text-align: center;
+  font-size: 0.75rem;
+}
+
 .results {
   margin-top: 28px;
+  scroll-margin-top: 5rem;
 }
 
 .resultsHeader {

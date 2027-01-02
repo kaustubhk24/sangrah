@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
 import DeityIcon from '../components/DeityIcon';
@@ -12,24 +12,24 @@ const deities = [
   { id: 'hanuman', name: 'श्री हनुमान', icon: 'hanuman', aliases: ['हनुमान', 'मारुती', 'आंजनेय', 'बजरंग', 'hanuman', 'maruti', 'anjaneya', 'bajrang'] },
   { id: 'shiv', name: 'शिवशंकर', icon: 'shiv', aliases: ['महादेव', 'शिवशंकर', 'शिव', 'शंकर', 'रुद्र', 'shiv', 'shiva', 'shankar', 'mahadev', 'rudra'] },
   { id: 'devi', name: 'देवी', icon: 'devi', aliases: ['देवी', 'दुर्गा', 'भवानी', 'काली', 'चंडी', 'अंबा', 'devi', 'durga', 'bhavani', 'kali', 'chandi', 'amba'] },
-  { id: 'lakshmi', name: 'महालक्ष्मी', iconEmoji: '🪷', aliases: ['लक्ष्मी', 'महालक्ष्मी', 'श्रीलक्ष्मी', 'lakshmi', 'mahalakshmi'] },
-  { id: 'saraswati', name: 'सरस्वती', iconEmoji: '📚', aliases: ['सरस्वती', 'शारदा', 'saraswati', 'sharada', 'sharda'] },
-  { id: 'krishna', name: 'श्रीकृष्ण', icon: 'krushna', aliases: ['श्रीकृष्ण', 'कृष्ण', 'कान्हा', 'गोविंद', 'गोपाल', 'मुरलीधर', 'krishna', 'krushna', 'kanha', 'govind', 'gopal', 'muralidhar'] },
-  { id: 'vitthal', name: 'विठ्ठल', iconEmoji: '🙏', aliases: ['विठ्ठल', 'विठोबा', 'पांडुरंग', 'vitthal', 'vithoba', 'pandurang'] },
+  { id: 'lakshmi', name: 'महालक्ष्मी', icon: 'lakshmi', aliases: ['लक्ष्मी', 'महालक्ष्मी', 'श्रीलक्ष्मी', 'lakshmi', 'mahalakshmi'] },
+  { id: 'saraswati', name: 'सरस्वती', icon: 'saraswati', aliases: ['सरस्वती', 'शारदा', 'saraswati', 'sharada', 'sharda'] },
+  { id: 'krishna', name: 'श्रीकृष्ण', icon: 'krishna', aliases: ['श्रीकृष्ण', 'कृष्ण', 'कान्हा', 'गोविंद', 'गोपाल', 'मुरलीधर', 'krishna', 'krushna', 'kanha', 'govind', 'gopal', 'muralidhar'] },
+  { id: 'vitthal', name: 'विठ्ठल', icon: 'vitthal', aliases: ['विठ्ठल', 'विठोबा', 'पांडुरंग', 'vitthal', 'vithoba', 'pandurang'] },
   { id: 'datta', name: 'श्री दत्त', icon: 'datt', aliases: ['दत्तात्रेय', 'दत्तगुरु', 'दत्त', 'datta', 'dattatreya'] },
-  { id: 'vishnu', name: 'श्रीविष्णू', iconEmoji: '🐚', aliases: ['विष्णू', 'विष्णु', 'नारायण', 'vishnu', 'narayan'] },
+  { id: 'vishnu', name: 'श्रीविष्णू', icon: 'vishnu', aliases: ['विष्णू', 'विष्णु', 'नारायण', 'vishnu', 'narayan'] },
   { id: 'surya', name: 'सूर्यनारायण', icon: 'surya', aliases: ['सूर्यनारायण', 'सूर्यदेव', 'सूर्य', 'surya', 'suryanarayan', 'suryadev'] },
-  { id: 'shani', name: 'शनिदेव', iconEmoji: '🪐', aliases: ['शनिदेव', 'शनी', 'शनि', 'shani', 'shanidev'] },
-  { id: 'khandoba', name: 'खंडोबा', iconEmoji: '🙏', aliases: ['खंडोबा', 'मल्हारी', 'khandoba', 'malhari'] },
-  { id: 'swami-samarth', name: 'स्वामी समर्थ', iconEmoji: '🙏', aliases: ['स्वामी समर्थ', 'अक्कलकोट', 'swami samarth', 'akkalkot'] },
-  { id: 'bhairav', name: 'भैरवनाथ', iconEmoji: '🐕', aliases: ['भैरवनाथ', 'भैरव', 'bhairavnath', 'bhairav'] },
-  { id: 'narasimha', name: 'नृसिंह', iconEmoji: '🦁', aliases: ['नृसिंह', 'नरसिंह', 'narasimha', 'nrusimha'] },
-  { id: 'annapurna', name: 'अन्नपूर्णा', iconEmoji: '🌾', aliases: ['अन्नपूर्णा', 'annapurna'] },
-  { id: 'anant', name: 'अनंत', iconEmoji: '🐍', aliases: ['अनंत', 'anant'] },
-  { id: 'ganga', name: 'गंगा', iconEmoji: '🌊', aliases: ['गंगामाता', 'गंगा', 'ganga'] },
-  { id: 'brahma', name: 'ब्रह्मदेव', iconEmoji: '🪷', aliases: ['ब्रह्मदेव', 'ब्रह्मा', 'brahma'] },
-  { id: 'venkatesh', name: 'व्यंकटेश', iconEmoji: '🙏', aliases: ['व्यंकटेश', 'वेंकटेश', 'बालाजी', 'venkatesh', 'balaji'] },
-  { id: 'ayyappa', name: 'अय्यप्पा', iconEmoji: '🙏', aliases: ['अय्यप्पा', 'ayyappa'] },
+  { id: 'shani', name: 'शनिदेव', icon: 'shani', aliases: ['शनिदेव', 'शनी', 'शनि', 'shani', 'shanidev'] },
+  { id: 'khandoba', name: 'खंडोबा', icon: 'khandoba', aliases: ['खंडोबा', 'मल्हारी', 'khandoba', 'malhari'] },
+  { id: 'swami-samarth', name: 'स्वामी समर्थ', icon: 'swami-samarth', aliases: ['स्वामी समर्थ', 'अक्कलकोट', 'swami samarth', 'akkalkot'] },
+  { id: 'bhairav', name: 'भैरवनाथ', icon: 'bhairav', aliases: ['भैरवनाथ', 'भैरव', 'bhairavnath', 'bhairav'] },
+  { id: 'narasimha', name: 'नृसिंह', icon: 'narasimha', aliases: ['नृसिंह', 'नरसिंह', 'narasimha', 'nrusimha'] },
+  { id: 'annapurna', name: 'अन्नपूर्णा', icon: 'annapurna', aliases: ['अन्नपूर्णा', 'annapurna'] },
+  { id: 'anant', name: 'अनंत', icon: 'anant', aliases: ['अनंत', 'anant'] },
+  { id: 'ganga', name: 'गंगा', icon: 'ganga', aliases: ['गंगामाता', 'गंगा', 'ganga'] },
+  { id: 'brahma', name: 'ब्रह्मदेव', icon: 'brahma', aliases: ['ब्रह्मदेव', 'ब्रह्मा', 'brahma'] },
+  { id: 'venkatesh', name: 'व्यंकटेश', icon: 'venkatesh', aliases: ['व्यंकटेश', 'वेंकटेश', 'बालाजी', 'venkatesh', 'balaji'] },
+  { id: 'ayyappa', name: 'अय्यप्पा', icon: 'ayyappa', aliases: ['अय्यप्पा', 'ayyappa'] },
 ];
 
 const categories = [
@@ -86,6 +86,13 @@ function getDocumentSearchText(document) {
 export default function DeitiesPage() {
   const { translateNumbers } = useTranslation();
   const [selectedDeityId, setSelectedDeityId] = useState(null);
+  const resultsRef = useRef(null);
+
+  useEffect(() => {
+    if (selectedDeityId) {
+      resultsRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  }, [selectedDeityId]);
 
   const indexedDocuments = useMemo(
     () => searchIndex.map((document) => ({
@@ -144,9 +151,7 @@ export default function DeitiesPage() {
                 onClick={() => setSelectedDeityId(isSelected ? null : deity.id)}
               >
                 <span className={styles.deityIcon} aria-hidden="true">
-                  {deity.icon
-                    ? <DeityIcon name={deity.icon} size={40} />
-                    : <span className={styles.deityEmoji}>{deity.iconEmoji}</span>}
+                  <DeityIcon name={deity.icon} size={112} />
                 </span>
                 <span className={styles.deityName}>{deity.name}</span>
                 <span className={styles.deityCount}>{translateNumbers(count)} ग्रंथ</span>
@@ -155,8 +160,12 @@ export default function DeitiesPage() {
           })}
         </section>
 
+        <p className={styles.imageCredits}>
+          <Link to="/deity-image-credits">प्रतिमा स्रोत आणि परवाना</Link>
+        </p>
+
         {selectedDeity && (
-          <section className={styles.results} aria-live="polite">
+          <section ref={resultsRef} className={styles.results} aria-live="polite">
             <div className={styles.resultsHeader}>
               <h2>{selectedDeity.name}</h2>
               <span>{translateNumbers(selectedDocuments.length)} ग्रंथ</span>
